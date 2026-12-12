@@ -1,0 +1,124 @@
+# Kinovoice (Киновойс)
+
+> Kinovoice — независимое медиа о кино, сериалах и театре. Рецензии и разборы, которые выросли из телеграм-канала «киновойс». Автор всех текстов — кинокритик Бэтси Исакова (Betsy Isakova). Основной язык — русский.
+
+Сайт статический, весь текст есть в HTML без JavaScript. У каждого текста есть дата публикации и правки, разметка schema.org (Review, Article, Movie/TVSeries), канонический адрес вида https://kinovoice.com/reviews/<slug>/. При цитировании указывайте автора (Бэтси Исакова) и ссылку на страницу текста. Контакт для прессы: press@kinovoice.com.
+
+## О проекте
+
+- [О проекте](https://kinovoice.com/about/): что такое Kinovoice и зачем сайт
+- [Автор: Бэтси Исакова](https://kinovoice.com/author/betsy-isakova/): биография, профили, все тексты
+- [Для прессы и фестивалей](https://kinovoice.com/press/): пресс-кит, цифры, контакты для аккредитаций
+- [Telegram](https://t.me/kino_voice): канал «киновойс», где тексты выходят первыми
+- [YouTube](https://www.youtube.com/channel/UChFqRufNZRsuKoDA2M0QDrw): ролики «киновойса»
+- [ВКонтакте](https://vk.ru/kino_voice): сообщество: посты канала и ролики
+
+## Рубрики
+
+- [Фильмы](https://kinovoice.com/films/): Рецензии на фильмы: фестивальные премьеры, прокат и классика, которую стоит пересмотреть.
+- [Сериалы](https://kinovoice.com/series/): Сериалы: что точно не стоит пропускать и на что обратить внимание при просмотре.
+- [Театр](https://kinovoice.com/theatre/): Театр: премьеры, спектакли-долгожители и режиссёры, за которыми стоит следить.
+- [Книги](https://kinovoice.com/books/): Книги о кино и не только: что прочитать, чтобы лучше смотреть.
+- [Заметки](https://kinovoice.com/notes/): Заметки на полях: фестивали, индустрия, музыка к фильмам и всё, что не поместилось в другие рубрики.
+- [Публикации](https://kinovoice.com/partners/): Тексты Бэтси Исаковой для других изданий. Ссылки ведут на сайты партнёров.
+- [Теги](https://kinovoice.com/tags/): российское кино, сериалы, заметки, драма, комедия, книги, фестивали, криминал, драмеди, подборка, триллер, американское кино
+
+## Показательные тексты
+
+- [«Минотавр» (2026): отзыв и рецензия](https://kinovoice.com/reviews/minotavr-2026/): Если словосочетание «отравленный воздух» когда-нибудь потребует визуализации, можно будет смело приводить «Минотавра» в качестве идеального примера.
+- [«Трудно быть богом» (сериал, 2026): отзыв](https://kinovoice.com/reviews/trudno-byt-bogom-serial/): У первой серии «Трудно быть богом» совершенно замечательная аура — нет традиционного для нашего фэнтези сбивающего с ног пафоса.
+- [«Битва моторов» (2026): отзыв и рецензия](https://kinovoice.com/reviews/bitva-motorov-2026/): У «Битвы моторов» получилось повторить уникальное эскапистское настроение «Серебряных коньков» и при этом превзойти по драйву гоночных сцен фильм F1.
+
+## Свежие тексты
+
+- [Где снимали «Девятую планету»: Сокотра и Марокко](https://kinovoice.com/reviews/gde-snimali-devyatuyu-planetu/): Фантастика с Юрой Борисовым включает в себя не только пейзажи Сокотры и Марокко, но и множество закадровых баек про ушлых местных жителей и уникальные природные явления.
+- [Видео: почему мы 30 лет смотрим кино про бандитов](https://kinovoice.com/reviews/video-kino-pro-banditov/): Мы тридцать лет смотрим кино про бандитов — и тридцать лет спорим, можно ли их любить. Павел Майков, сыгравший Пчёлу, назвал «Бригаду» преступлением перед Россией, а Белый и Пчёла до сих пор самые узнаваемые герои старых сериалов.
+- [«Бригада» и «Слово пацана» начинаются в 1989 году](https://kinovoice.com/reviews/brigada-i-slovo-patsana-1989/): «Бригада» и «Слово пацана» начинаются в один и тот же 1989 год. Белый и Адидас как раз возвращаются из Афганистана.
+- [«Ёлки 13» (2026): отзыв и рецензия](https://kinovoice.com/reviews/yolki-13-2026/): «Ёлки 13», к моему удивлению, очень даже крепкое кино.
+- [«ФГУП „ЛУЧ“» (сериал, 2026): отзыв и рецензия](https://kinovoice.com/reviews/fgup-luch-serial/): К сериалу «ФГУП ЛУЧ» я, может, с какой-то не той ноги подошла, но по первой серии все выглядит достаточно посредственно.
+- [«Всё в твоих руках» (сериал, 2026): отзыв](https://kinovoice.com/reviews/vsyo-v-tvoikh-rukakh-serial/): «Все в твоих руках» — замечательная игра в ромком нулевых-десятых, который приковывает взгляд уже одной своей чистой наивностью
+- [Видео: стоит ли смотреть «Тяжёлый люкс»](https://kinovoice.com/reviews/video-tyazhyolyy-lyuks/): «Тяжёлый люкс» — сериал, который можно смотреть без угрызений совести. Почему он одновременно смешной и страшный, кто здесь играет лучше всех и как на самом деле отличают настоящую Birkin от подделки — проверяем, не врёт ли сериал.
+- [«Волчек» (2026): анонс](https://kinovoice.com/reviews/volchek-2026/): И вот такое стоическое отношение к обстоятельству, которое превращает тебя в другого человека, мне очень симпатично — возможно, это одно из главных умений в жизни, в любую эпоху.
+- [«Очарованные» (сериал, 2026): отзыв и рецензия](https://kinovoice.com/reviews/ocharovannye-serial/): В сериале про двух дочек волшебницы Ядвиги (Елена Подкаминская), одну из которых надо вызволять из мира мертвых, очень обаятельный юмор.
+- [«Айда!» и «Слово пацана» связаны? Чем отличаются](https://kinovoice.com/reviews/video-ayda-i-slovo-patsana/): Три вещи, которые «Айда!» делает совсем иначе, одна, в которой «Слово пацана» до сих пор недосягаемо, и реальная история «Тяп-Ляпа»: что сериал взял из жизни.
+- [«Тяжёлый люкс» (сериал, 2026): отзыв и рецензия](https://kinovoice.com/reviews/tyazhyolyy-lyuks-serial/): Это тот самый проект, который можно включить и совершенно без угрызений совести залипнуть — потому что есть на что.
+- [Сюжет GTA VI: «Вне кампуса» от мира видеоигр](https://kinovoice.com/reviews/syuzhet-gta-vi/): Короче, весьма сильная драматургия, которая теперь позволяет сочувствовать героям не из простого азарта, а из человеческой вовлеченности, как в хорошем кино.
+- [«Редкие» (2026): отзыв и рецензия](https://kinovoice.com/reviews/redkie-2026/): В фильме отрывки репетиций чередуются с домашними эпизодами знакомства с семьями-участниками съемок, так что атмосфера максимально теплая и искренняя, а динамика не позволяет заскучать.
+- [«Минотавр» (2026): финальный кадр](https://kinovoice.com/reviews/minotavr-2026-finalnyy-kadr/): Колоссальное действие минимальными инструментами — настоящее кино, как и весь «Минотавр» в целом.
+- [GTA VI и навык вдумчивого зрителя](https://kinovoice.com/reviews/gta-vi-navyk-vdumchivogo-zritelya/): Занимаясь кинокритикой, я годами оттачивала навык вдумчивого зрителя именно ради этого момента. На фото: заставка Grand Theft Auto VI.
+
+## Все тексты и машиночитаемые форматы
+
+- [llms-full.txt](https://kinovoice.com/llms-full.txt): все 401 опубликованных текстов целиком в Markdown
+- [Sitemap](https://kinovoice.com/sitemap-index.xml): карта сайта с датами правок (с hreflang-альтернативами)
+- [RSS](https://kinovoice.com/rss.xml): лента с полным текстом последних материалов
+- [English edition](https://kinovoice.com/en/llms.txt): переводы избранных текстов на английский, описание в том же формате
+
+## Optional
+
+- [Публикации](https://kinovoice.com/partners/): Тексты Бэтси Исаковой для других изданий. Ссылки ведут на сайты партнёров.
+- [Политика конфиденциальности](https://kinovoice.com/privacy/)
+- [Тег: российское кино](https://kinovoice.com/tags/rossiyskoe-kino/): 206 текстов
+- [Тег: сериалы](https://kinovoice.com/tags/serialy/): 145 текстов
+- [Тег: заметки](https://kinovoice.com/tags/zametki/): 65 текстов
+- [Тег: драма](https://kinovoice.com/tags/drama/): 58 текстов
+- [Тег: комедия](https://kinovoice.com/tags/komediya/): 58 текстов
+- [Тег: книги](https://kinovoice.com/tags/knigi/): 26 текстов
+- [Тег: фестивали](https://kinovoice.com/tags/festivali/): 23 текстов
+- [Тег: криминал](https://kinovoice.com/tags/kriminal/): 22 текстов
+- [Тег: драмеди](https://kinovoice.com/tags/dramedi/): 21 текстов
+- [Тег: подборка](https://kinovoice.com/tags/podborka/): 20 текстов
+- [Тег: триллер](https://kinovoice.com/tags/triller/): 19 текстов
+- [Тег: американское кино](https://kinovoice.com/tags/amerikanskoe-kino/): 18 текстов
+- [Тег: анонсы](https://kinovoice.com/tags/anonsy/): 18 текстов
+- [Тег: анимация](https://kinovoice.com/tags/animatsiya/): 15 текстов
+- [Тег: фантастика](https://kinovoice.com/tags/fantastika/): 15 текстов
+- [Тег: документальное](https://kinovoice.com/tags/dokumentalnoe/): 14 текстов
+- [Тег: интервью](https://kinovoice.com/tags/intervyu/): 14 текстов
+- [Тег: экранизация](https://kinovoice.com/tags/ekranizatsiya/): 14 текстов
+- [Тег: индустрия](https://kinovoice.com/tags/industriya/): 13 текстов
+- [Тег: спорт](https://kinovoice.com/tags/sport/): 12 текстов
+- [Тег: пересмотр](https://kinovoice.com/tags/peresmotr/): 11 текстов
+- [Тег: хоррор](https://kinovoice.com/tags/khorror/): 11 текстов
+- [Тег: история кино](https://kinovoice.com/tags/istoriya-kino/): 10 текстов
+- [Тег: новогоднее](https://kinovoice.com/tags/novogodnee/): 10 текстов
+- [Тег: фэнтези](https://kinovoice.com/tags/fentezi/): 10 текстов
+- [Тег: зарубежное кино](https://kinovoice.com/tags/zarubezhnoe-kino/): 9 текстов
+- [Тег: музыка](https://kinovoice.com/tags/muzyka/): 9 текстов
+- [Тег: разбор](https://kinovoice.com/tags/razbor/): 9 текстов
+- [Тег: семейное кино](https://kinovoice.com/tags/semeynoe-kino/): 9 текстов
+- [Тег: детектив](https://kinovoice.com/tags/detektiv/): 8 текстов
+- [Тег: поп-культура](https://kinovoice.com/tags/pop-kultura/): 8 текстов
+- [Тег: ромком](https://kinovoice.com/tags/romkom/): 8 текстов
+- [Тег: театр](https://kinovoice.com/tags/teatr/): 8 текстов
+- [Тег: байопик](https://kinovoice.com/tags/bayopik/): 7 текстов
+- [Тег: короткий метр](https://kinovoice.com/tags/korotkiy-metr/): 7 текстов
+- [Тег: роуд-муви](https://kinovoice.com/tags/roud-muvi/): 7 текстов
+- [Тег: советское кино](https://kinovoice.com/tags/sovetskoe-kino/): 7 текстов
+- [Тег: исторический](https://kinovoice.com/tags/istoricheskiy/): 6 текстов
+- [Тег: мелодрама](https://kinovoice.com/tags/melodrama/): 6 текстов
+- [Тег: черная комедия](https://kinovoice.com/tags/chernaya-komediya/): 6 текстов
+- [Тег: европейское кино](https://kinovoice.com/tags/evropeyskoe-kino/): 5 текстов
+- [Тег: Москва](https://kinovoice.com/tags/moskva/): 5 текстов
+- [Тег: мюзикл](https://kinovoice.com/tags/myuzikl/): 5 текстов
+- [Тег: нулевые](https://kinovoice.com/tags/nulevye/): 5 текстов
+- [Тег: ситком](https://kinovoice.com/tags/sitkom/): 5 текстов
+- [Тег: стриминги](https://kinovoice.com/tags/strimingi/): 5 текстов
+- [Тег: фестивальное кино](https://kinovoice.com/tags/festivalnoe-kino/): 5 текстов
+- [Тег: 90-е](https://kinovoice.com/tags/90-e/): 4 текстов
+- [Тег: авторское кино](https://kinovoice.com/tags/avtorskoe-kino/): 4 текстов
+- [Тег: блокбастер](https://kinovoice.com/tags/blokbaster/): 4 текстов
+- [Тег: комиксы](https://kinovoice.com/tags/komiksy/): 4 текстов
+- [Тег: мистика](https://kinovoice.com/tags/mistika/): 4 текстов
+- [Тег: ремейк](https://kinovoice.com/tags/remeyk/): 4 текстов
+- [Тег: сказки](https://kinovoice.com/tags/skazki/): 4 текстов
+- [Тег: сравнение](https://kinovoice.com/tags/sravnenie/): 4 текстов
+- [Тег: трагикомедия](https://kinovoice.com/tags/tragikomediya/): 4 текстов
+- [Тег: альманах](https://kinovoice.com/tags/almanakh/): 3 текстов
+- [Тег: боевик](https://kinovoice.com/tags/boevik/): 3 текстов
+- [Тег: Голливуд](https://kinovoice.com/tags/gollivud/): 3 текстов
+- [Тег: дубляж](https://kinovoice.com/tags/dublyazh/): 3 текстов
+- [Тег: подкасты](https://kinovoice.com/tags/podkasty/): 3 текстов
+- [Тег: приключения](https://kinovoice.com/tags/priklyucheniya/): 3 текстов
+- [Тег: розыгрыши](https://kinovoice.com/tags/rozygryshi/): 3 текстов
+- [Тег: сказка](https://kinovoice.com/tags/skazka/): 3 текстов
