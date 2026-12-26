@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Живая книга»
+X-WR-CALNAME:«Живая книга»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zhivaya-kniga-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:«Живая книга» — в кино
+DESCRIPTION:Где смотреть: Кинопоиск\nДаты и под
+ робности: https://kinovoice.com/coming-soon/zhivaya-kniga-2026/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=zhivaya-kniga-2026
+URL:https://kinovoice.com/coming-soon/zhivaya-kniga-2026/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=zhivaya-kniga-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Живая книга» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

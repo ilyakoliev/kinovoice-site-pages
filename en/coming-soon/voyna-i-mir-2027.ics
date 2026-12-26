@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“War and Peace”
+X-WR-CALNAME:“War and Peace”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:voyna-i-mir-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:“War and Peace” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/voyna-i
+ -mir-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=voyna-i-mi
+ r-2027
+URL:https://kinovoice.com/en/coming-soon/voyna-i-mir-2027/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=voyna-i-mir-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“War and Peace” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

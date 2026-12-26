@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Angel Street”
+X-WR-CALNAME:“Angel Street”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ulitsa-angela-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:“Angel Street” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/ulitsa-
+ angela-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=ulitsa-a
+ ngela-2027
+URL:https://kinovoice.com/en/coming-soon/ulitsa-angela-2027/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=ulitsa-angela-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Angel Street” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

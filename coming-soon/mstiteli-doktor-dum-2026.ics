@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Мстители: Доктор Дум»
+X-WR-CALNAME:«Мстители: Доктор Дум»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mstiteli-doktor-dum-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:«Мстители: Доктор Дум» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/mstiteli-doktor-dum-2026/?utm_source=calendar&utm_medium=reminder&u
+ tm_campaign=mstiteli-doktor-dum-2026
+URL:https://kinovoice.com/coming-soon/mstiteli-doktor-dum-2026/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=mstiteli-doktor-dum-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мстители: Доктор Дум» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

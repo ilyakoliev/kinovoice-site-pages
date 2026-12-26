@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Cunk on Cinema”
+X-WR-CALNAME:“Cunk on Cinema”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kank-o-kino-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:“Cunk on Cinema”: episode 3
+DESCRIPTION:Where to watch: BBC Two\nDates and details: https://kinovoice.c
+ om/en/coming-soon/kank-o-kino-serial/?utm_source=calendar&utm_medium=remin
+ der&utm_campaign=kank-o-kino-serial
+URL:https://kinovoice.com/en/coming-soon/kank-o-kino-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=kank-o-kino-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Cunk on Cinema”: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

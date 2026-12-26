@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“November 1963”
+X-WR-CALNAME:“November 1963”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:noyabr-63-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:“November 1963” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/noyabr-
+ 63-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=noyabr-63-20
+ 26
+URL:https://kinovoice.com/en/coming-soon/noyabr-63-2026/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=noyabr-63-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“November 1963” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

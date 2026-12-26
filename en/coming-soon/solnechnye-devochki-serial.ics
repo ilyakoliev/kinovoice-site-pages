@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Sunshine Girls”
+X-WR-CALNAME:“Sunshine Girls”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:solnechnye-devochki-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:“Sunshine Girls”: episodes 1–10
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/solnechnye-devochki-serial/?utm_source=calendar&utm_medi
+ um=reminder&utm_campaign=solnechnye-devochki-serial
+URL:https://kinovoice.com/en/coming-soon/solnechnye-devochki-serial/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=solnechnye-devochki-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sunshine Girls”: episodes 1–10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

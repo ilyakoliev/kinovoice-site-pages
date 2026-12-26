@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Далёкий город»\, 3 сезон
+X-WR-CALNAME:«Далёкий город»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dalekiy-gorod-serial-sezon-3-16@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:«Далёкий город»\, 3 сезон: 16 серия
+DESCRIPTION:Где смотреть: Kanal D\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/dalekiy-gorod-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=dalekiy-gorod-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/dalekiy-gorod-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=dalekiy-gorod-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Далёкий город»\, 3 сезон: 16 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

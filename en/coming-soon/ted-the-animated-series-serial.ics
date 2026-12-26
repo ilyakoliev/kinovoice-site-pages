@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“ted: the animated series”
+X-WR-CALNAME:“ted: the animated series”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ted-the-animated-series-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:“ted: the animated series”: episodes 1–8
+DESCRIPTION:Where to watch: Peacock\nDates and details: https://kinovoice.c
+ om/en/coming-soon/ted-the-animated-series-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=ted-the-animated-series-serial
+URL:https://kinovoice.com/en/coming-soon/ted-the-animated-series-serial/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=ted-the-animated-series
+ -serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“ted: the animated series”: episodes 1–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

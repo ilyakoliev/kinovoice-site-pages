@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Камбэк. В лето»
+X-WR-CALNAME:«Камбэк. В лето»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kambek-v-leto-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:«Камбэк. В лето» — на Кинопоиске
+DESCRIPTION:Где смотреть: Кинопоиск\nДаты и под
+ робности: https://kinovoice.com/coming-soon/kambek-v-leto-2026/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=kambek-v-leto-2026
+URL:https://kinovoice.com/coming-soon/kambek-v-leto-2026/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=kambek-v-leto-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Камбэк. В лето» — на Кинопоиске
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

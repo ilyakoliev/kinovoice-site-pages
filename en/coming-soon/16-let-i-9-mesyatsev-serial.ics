@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“16 let i 9 mesyatsev”
+X-WR-CALNAME:“16 let i 9 mesyatsev”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:16-let-i-9-mesyatsev-serial-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:“16 let i 9 mesyatsev”: episodes 11–12
+DESCRIPTION:Where to watch: Premier\nDates and details: https://kinovoice.c
+ om/en/coming-soon/16-let-i-9-mesyatsev-serial/?utm_source=calendar&utm_med
+ ium=reminder&utm_campaign=16-let-i-9-mesyatsev-serial
+URL:https://kinovoice.com/en/coming-soon/16-let-i-9-mesyatsev-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=16-let-i-9-mesyatsev-seria
+ l
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“16 let i 9 mesyatsev”: episodes 11–12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

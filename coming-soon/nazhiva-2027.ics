@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Нажива»
+X-WR-CALNAME:«Нажива»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nazhiva-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:«Нажива» — онлайн
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/nazhiva-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=
+ nazhiva-2027
+URL:https://kinovoice.com/coming-soon/nazhiva-2027/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=nazhiva-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Нажива» — онлайн
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

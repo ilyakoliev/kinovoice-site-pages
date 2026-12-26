@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Welsh & Shedar”
+X-WR-CALNAME:“Welsh & Shedar”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lazurnye-skazaniya-uelsha-i-shedara-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:“Welsh & Shedar”: episode 12
+DESCRIPTION:Where to watch: TOKYO MX\nDates and details: https://kinovoice.
+ com/en/coming-soon/lazurnye-skazaniya-uelsha-i-shedara-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=lazurnye-skazaniya-uelsha-i-shed
+ ara-serial
+URL:https://kinovoice.com/en/coming-soon/lazurnye-skazaniya-uelsha-i-shedar
+ a-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=lazurnye-sk
+ azaniya-uelsha-i-shedara-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Welsh & Shedar”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

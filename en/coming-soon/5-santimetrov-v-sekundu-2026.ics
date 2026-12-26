@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“5 Centimeters per Second”
+X-WR-CALNAME:“5 Centimeters per Second”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:5-santimetrov-v-sekundu-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:“5 Centimeters per Second” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/5-santi
+ metrov-v-sekundu-2026/?utm_source=calendar&utm_medium=reminder&utm_campaig
+ n=5-santimetrov-v-sekundu-2026
+URL:https://kinovoice.com/en/coming-soon/5-santimetrov-v-sekundu-2026/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=5-santimetrov-v-sekundu-2
+ 026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“5 Centimeters per Second” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

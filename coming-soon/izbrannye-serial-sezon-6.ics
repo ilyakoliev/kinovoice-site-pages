@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Избранные»\, 6 сезон
+X-WR-CALNAME:«Избранные»\, 6 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:izbrannye-serial-sezon-6-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:«Избранные»\, 6 сезон: 6 серия
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/izbrannye-serial-sezon-6/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=izbrannye-serial-sezon-
+ 6
+URL:https://kinovoice.com/coming-soon/izbrannye-serial-sezon-6/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=izbrannye-serial-sezon-6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Избранные»\, 6 сезон: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

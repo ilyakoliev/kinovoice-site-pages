@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«МосГаз»\, 12 сезон
+X-WR-CALNAME:«МосГаз»\, 12 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mosgaz-serial-sezon-12-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:«МосГаз»\, 12 сезон: 5–8 серии
+DESCRIPTION:Где смотреть: Первый канал\nДаты и 
+ подробности: https://kinovoice.com/coming-soon/mosgaz-serial-se
+ zon-12/?utm_source=calendar&utm_medium=reminder&utm_campaign=mosgaz-serial
+ -sezon-12
+URL:https://kinovoice.com/coming-soon/mosgaz-serial-sezon-12/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=mosgaz-serial-sezon-12
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«МосГаз»\, 12 сезон: 5–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

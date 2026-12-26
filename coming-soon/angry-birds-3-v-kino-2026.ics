@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Angry Birds 3 в кино»
+X-WR-CALNAME:«Angry Birds 3 в кино»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:angry-birds-3-v-kino-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:«Angry Birds 3 в кино» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/angry-birds-3-v-kino-2026/?utm_source=calendar&utm_medium=reminder&
+ utm_campaign=angry-birds-3-v-kino-2026
+URL:https://kinovoice.com/coming-soon/angry-birds-3-v-kino-2026/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=angry-birds-3-v-kino-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Angry Birds 3 в кино» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

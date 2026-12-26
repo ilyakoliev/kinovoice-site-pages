@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Vremena lyubvi”
+X-WR-CALNAME:“Vremena lyubvi”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vremena-lyubvi-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:“Vremena lyubvi” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/vremena
+ -lyubvi-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=vremena
+ -lyubvi-2026
+URL:https://kinovoice.com/en/coming-soon/vremena-lyubvi-2026/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=vremena-lyubvi-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Vremena lyubvi” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

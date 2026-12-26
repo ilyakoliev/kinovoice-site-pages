@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Родная кровь»
+X-WR-CALNAME:«Родная кровь»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rodnaya-krov-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:«Родная кровь» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/rodnaya-krov-2026/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=rodnaya-krov-2026
+URL:https://kinovoice.com/coming-soon/rodnaya-krov-2026/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=rodnaya-krov-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Родная кровь» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

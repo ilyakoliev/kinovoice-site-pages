@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Master Omur”
+X-WR-CALNAME:“Master Omur”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:master-omyur-serial-14@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:“Master Omur”: episode 14
+DESCRIPTION:Where to watch: NOW\nDates and details: https://kinovoice.com/e
+ n/coming-soon/master-omyur-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=master-omyur-serial
+URL:https://kinovoice.com/en/coming-soon/master-omyur-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=master-omyur-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Master Omur”: episode 14
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

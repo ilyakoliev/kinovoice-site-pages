@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Man I Love”
+X-WR-CALNAME:“The Man I Love”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:muzhchina-kotorogo-ya-lyublyu-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:“The Man I Love” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/muzhchi
+ na-kotorogo-ya-lyublyu-2027/?utm_source=calendar&utm_medium=reminder&utm_c
+ ampaign=muzhchina-kotorogo-ya-lyublyu-2027
+URL:https://kinovoice.com/en/coming-soon/muzhchina-kotorogo-ya-lyublyu-2027
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=muzhchina-kotorogo-
+ ya-lyublyu-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Man I Love” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

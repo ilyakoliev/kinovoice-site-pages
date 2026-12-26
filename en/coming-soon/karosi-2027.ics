@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Karōshi”
+X-WR-CALNAME:“Karōshi”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:karosi-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:“Karōshi” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/karosi-
+ 2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=karosi-2027
+URL:https://kinovoice.com/en/coming-soon/karosi-2027/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=karosi-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Karōshi” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«ДримКвил. Корпорация грез»
+X-WR-CALNAME:«ДримКвил. Корпорация грез»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:drimkvil-korporatsiya-grez-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:«ДримКвил. Корпорация грез» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/drimkvil-korporatsiya-grez-2026/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=drimkvil-korporatsiya-grez-2026
+URL:https://kinovoice.com/coming-soon/drimkvil-korporatsiya-grez-2026/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=drimkvil-korporatsiya-gre
+ z-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«ДримКвил. Корпорация грез» — в ки
+ но
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

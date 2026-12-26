@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Bridgerton”\, season 5
+X-WR-CALNAME:“Bridgerton”\, season 5
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bridzhertony-serial-sezon-5-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:“Bridgerton”\, season 5: episodes 1–8
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bridzhertony-serial-sezon-5/?utm_source=calendar&utm_med
+ ium=reminder&utm_campaign=bridzhertony-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/bridzhertony-serial-sezon-5/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=bridzhertony-serial-sezon-
+ 5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Bridgerton”\, season 5: episodes 1–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

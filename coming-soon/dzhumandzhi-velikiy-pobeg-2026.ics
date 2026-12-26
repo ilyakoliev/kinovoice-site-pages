@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Джуманджи: Великий побег»
+X-WR-CALNAME:«Джуманджи: Великий побег»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dzhumandzhi-velikiy-pobeg-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:«Джуманджи: Великий побег» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/dzhumandzhi-velikiy-pobeg-2026/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=dzhumandzhi-velikiy-pobeg-2026
+URL:https://kinovoice.com/coming-soon/dzhumandzhi-velikiy-pobeg-2026/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=dzhumandzhi-velikiy-pobeg-
+ 2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Джуманджи: Великий побег» — в кин
+ о
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

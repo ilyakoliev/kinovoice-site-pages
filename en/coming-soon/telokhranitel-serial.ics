@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Telokhranitel”
+X-WR-CALNAME:“Telokhranitel”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:telokhranitel-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:“Telokhranitel”: episode 12
+DESCRIPTION:Where to watch: Smotrim\nDates and details: https://kinovoice.c
+ om/en/coming-soon/telokhranitel-serial/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=telokhranitel-serial
+URL:https://kinovoice.com/en/coming-soon/telokhranitel-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=telokhranitel-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Telokhranitel”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Альтруисты»
+X-WR-CALNAME:«Альтруисты»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:altruisty-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:«Альтруисты»: 1–8 серии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/altruisty-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=altruisty-serial
+URL:https://kinovoice.com/coming-soon/altruisty-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=altruisty-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Альтруисты»: 1–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

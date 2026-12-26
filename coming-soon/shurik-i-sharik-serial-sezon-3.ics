@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Шурик и Шарик»\, 3 сезон
+X-WR-CALNAME:«Шурик и Шарик»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:shurik-i-sharik-serial-sezon-3-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Шурик и Шарик»\, 3 сезон: 5 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/shurik-i-sharik-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=shurik-i-sharik-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/shurik-i-sharik-serial-sezon-3/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=shurik-i-sharik-serial-sez
+ on-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Шурик и Шарик»\, 3 сезон: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shurik-i-sharik-serial-sezon-3-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:«Шурик и Шарик»\, 3 сезон: 6 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/shurik-i-sharik-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=shurik-i-sharik-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/shurik-i-sharik-serial-sezon-3/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=shurik-i-sharik-serial-sez
+ on-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Шурик и Шарик»\, 3 сезон: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shurik-i-sharik-serial-sezon-3-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:«Шурик и Шарик»\, 3 сезон: 7 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/shurik-i-sharik-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=shurik-i-sharik-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/shurik-i-sharik-serial-sezon-3/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=shurik-i-sharik-serial-sez
+ on-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Шурик и Шарик»\, 3 сезон: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shurik-i-sharik-serial-sezon-3-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:«Шурик и Шарик»\, 3 сезон: 8 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/shurik-i-sharik-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=shurik-i-sharik-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/shurik-i-sharik-serial-sezon-3/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=shurik-i-sharik-serial-sez
+ on-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Шурик и Шарик»\, 3 сезон: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

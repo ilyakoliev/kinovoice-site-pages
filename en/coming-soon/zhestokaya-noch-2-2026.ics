@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Violent Night 2”
+X-WR-CALNAME:“Violent Night 2”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zhestokaya-noch-2-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:“Violent Night 2” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/zhestok
+ aya-noch-2-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=zhes
+ tokaya-noch-2-2026
+URL:https://kinovoice.com/en/coming-soon/zhestokaya-noch-2-2026/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=zhestokaya-noch-2-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Violent Night 2” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Family Guy”\, season 25
+X-WR-CALNAME:“Family Guy”\, season 25
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:griffiny-serial-sezon-25-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:“Family Guy”\, season 25: episode 1
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/griffiny-serial-sezon-25/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=griffiny-serial-sezon-25
+URL:https://kinovoice.com/en/coming-soon/griffiny-serial-sezon-25/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=griffiny-serial-sezon-25
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Guy”\, season 25: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:griffiny-serial-sezon-25-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:“Family Guy”\, season 25: episode 2
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/griffiny-serial-sezon-25/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=griffiny-serial-sezon-25
+URL:https://kinovoice.com/en/coming-soon/griffiny-serial-sezon-25/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=griffiny-serial-sezon-25
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Guy”\, season 25: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:griffiny-serial-sezon-25-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:“Family Guy”\, season 25: episodes 3–4
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/griffiny-serial-sezon-25/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=griffiny-serial-sezon-25
+URL:https://kinovoice.com/en/coming-soon/griffiny-serial-sezon-25/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=griffiny-serial-sezon-25
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Guy”\, season 25: episodes 3–4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

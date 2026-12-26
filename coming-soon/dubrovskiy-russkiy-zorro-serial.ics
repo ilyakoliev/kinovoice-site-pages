@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Дубровский. Русский Зорро»
+X-WR-CALNAME:«Дубровский. Русский Зорро»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dubrovskiy-russkiy-zorro-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:«Дубровский. Русский Зорро»: 8 серия
+DESCRIPTION:Где смотреть: PREMIER\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/dubrovskiy-russkiy-zorro-serial/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=dubrovskiy-russkiy-z
+ orro-serial
+URL:https://kinovoice.com/coming-soon/dubrovskiy-russkiy-zorro-serial/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=dubrovskiy-russkiy-zorro-
+ serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Дубровский. Русский Зорро»: 8 сери
+ я
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,199 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Большой потенциал»\, 3 сезон
+X-WR-CALNAME:«Большой потенциал»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bolshoy-potentsial-serial-sezon-3-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:«Большой потенциал»\, 3 сезон: 1 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-ser
+ ial-sezon-3
+URL:https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-seri
+ al-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Большой потенциал»\, 3 сезон: 1 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolshoy-potentsial-serial-sezon-3-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:«Большой потенциал»\, 3 сезон: 2 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-ser
+ ial-sezon-3
+URL:https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-seri
+ al-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Большой потенциал»\, 3 сезон: 2 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolshoy-potentsial-serial-sezon-3-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:«Большой потенциал»\, 3 сезон: 3 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-ser
+ ial-sezon-3
+URL:https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-seri
+ al-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Большой потенциал»\, 3 сезон: 3 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolshoy-potentsial-serial-sezon-3-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:«Большой потенциал»\, 3 сезон: 4 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-ser
+ ial-sezon-3
+URL:https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-seri
+ al-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Большой потенциал»\, 3 сезон: 4 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolshoy-potentsial-serial-sezon-3-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:«Большой потенциал»\, 3 сезон: 5 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-ser
+ ial-sezon-3
+URL:https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-seri
+ al-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Большой потенциал»\, 3 сезон: 5 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolshoy-potentsial-serial-sezon-3-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:«Большой потенциал»\, 3 сезон: 6 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-ser
+ ial-sezon-3
+URL:https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-seri
+ al-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Большой потенциал»\, 3 сезон: 6 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolshoy-potentsial-serial-sezon-3-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:«Большой потенциал»\, 3 сезон: 7 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-ser
+ ial-sezon-3
+URL:https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-seri
+ al-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Большой потенциал»\, 3 сезон: 7 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolshoy-potentsial-serial-sezon-3-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:«Большой потенциал»\, 3 сезон: 8 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-ser
+ ial-sezon-3
+URL:https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-seri
+ al-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Большой потенциал»\, 3 сезон: 8 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolshoy-potentsial-serial-sezon-3-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:«Большой потенциал»\, 3 сезон: 9 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-ser
+ ial-sezon-3
+URL:https://kinovoice.com/coming-soon/bolshoy-potentsial-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolshoy-potentsial-seri
+ al-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Большой потенциал»\, 3 сезон: 9 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Аквафина: Не в своей тарелке»
+X-WR-CALNAME:«Аквафина: Не в своей тарелке»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:akvafina-ne-v-svoey-tarelke-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:«Аквафина: Не в своей тарелке»: 8 сери
+ я
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/akvafina-ne-v-svoey-tarelke-seri
+ al/?utm_source=calendar&utm_medium=reminder&utm_campaign=akvafina-ne-v-svo
+ ey-tarelke-serial
+URL:https://kinovoice.com/coming-soon/akvafina-ne-v-svoey-tarelke-serial/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=akvafina-ne-v-svoey-ta
+ relke-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Аквафина: Не в своей тарелке»: 8 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

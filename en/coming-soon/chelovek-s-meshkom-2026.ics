@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Man with the Bag”
+X-WR-CALNAME:“The Man with the Bag”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:chelovek-s-meshkom-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:“The Man with the Bag” — online
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/chelove
+ k-s-meshkom-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=che
+ lovek-s-meshkom-2026
+URL:https://kinovoice.com/en/coming-soon/chelovek-s-meshkom-2026/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=chelovek-s-meshkom-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Man with the Bag” — online
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

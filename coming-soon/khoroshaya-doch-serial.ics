@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Хорошая дочь»
+X-WR-CALNAME:«Хорошая дочь»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:khoroshaya-doch-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:«Хорошая дочь»: 1–6 серии
+DESCRIPTION:Где смотреть: Peacock\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/khoroshaya-doch-serial/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=khoroshaya-doch-serial
+URL:https://kinovoice.com/coming-soon/khoroshaya-doch-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=khoroshaya-doch-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Хорошая дочь»: 1–6 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Новая эра»
+X-WR-CALNAME:«Новая эра»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:novaya-era-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Новая эра» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/novaya-era-2027/?utm_source=calendar&utm_medium=reminder&utm_campai
+ gn=novaya-era-2027
+URL:https://kinovoice.com/coming-soon/novaya-era-2027/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=novaya-era-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Новая эра» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

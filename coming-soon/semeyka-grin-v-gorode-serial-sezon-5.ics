@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Семейка Грин в городе»\, 5 сезон
+X-WR-CALNAME:«Семейка Грин в городе»\, 5 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:semeyka-grin-v-gorode-serial-sezon-5-17@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:«Семейка Грин в городе»\, 5 сезон: 17–18
+  серии
+DESCRIPTION:Где смотреть: Disney Channel\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/semeyka-grin-v-gorode-seri
+ al-sezon-5/?utm_source=calendar&utm_medium=reminder&utm_campaign=semeyka-g
+ rin-v-gorode-serial-sezon-5
+URL:https://kinovoice.com/coming-soon/semeyka-grin-v-gorode-serial-sezon-5/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=semeyka-grin-v-gorod
+ e-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Семейка Грин в городе»\, 5 сезон: 17
+ –18 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

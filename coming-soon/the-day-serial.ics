@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«The Day»
+X-WR-CALNAME:«The Day»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-day-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:«The Day»: 1–4 серии
+DESCRIPTION:Где смотреть: Paramount+\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/the-day-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=the-day-serial
+URL:https://kinovoice.com/coming-soon/the-day-serial/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=the-day-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«The Day»: 1–4 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-day-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:«The Day»: 5–8 серии
+DESCRIPTION:Где смотреть: Paramount+\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/the-day-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=the-day-serial
+URL:https://kinovoice.com/coming-soon/the-day-serial/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=the-day-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«The Day»: 5–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

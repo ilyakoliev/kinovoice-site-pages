@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Dom khodunom”
+X-WR-CALNAME:“Dom khodunom”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dom-khodunom-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:“Dom khodunom” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/dom-kho
+ dunom-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=dom-khodu
+ nom-2027
+URL:https://kinovoice.com/en/coming-soon/dom-khodunom-2027/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=dom-khodunom-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dom khodunom” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

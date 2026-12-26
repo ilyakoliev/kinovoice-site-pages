@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“MosGaz”\, season 12
+X-WR-CALNAME:“MosGaz”\, season 12
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mosgaz-serial-sezon-12-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:“MosGaz”\, season 12: episodes 5–8
+DESCRIPTION:Where to watch: Channel One\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/mosgaz-serial-sezon-12/?utm_source=calendar&utm_medi
+ um=reminder&utm_campaign=mosgaz-serial-sezon-12
+URL:https://kinovoice.com/en/coming-soon/mosgaz-serial-sezon-12/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=mosgaz-serial-sezon-12
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“MosGaz”\, season 12: episodes 5–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

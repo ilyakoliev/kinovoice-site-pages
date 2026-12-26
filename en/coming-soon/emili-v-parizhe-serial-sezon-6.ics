@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Emily in Paris”\, season 6
+X-WR-CALNAME:“Emily in Paris”\, season 6
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:emili-v-parizhe-serial-sezon-6-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:“Emily in Paris”\, season 6: episodes 1–10
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/emili-v-parizhe-serial-sezon-6/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=emili-v-parizhe-serial-sezon-6
+URL:https://kinovoice.com/en/coming-soon/emili-v-parizhe-serial-sezon-6/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=emili-v-parizhe-serial-
+ sezon-6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Emily in Paris”\, season 6: episodes 1–10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

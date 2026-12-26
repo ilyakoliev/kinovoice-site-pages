@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Road House 2”
+X-WR-CALNAME:“Road House 2”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:road-house-2-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:“Road House 2” — online
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/road-ho
+ use-2-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=road-hous
+ e-2-2027
+URL:https://kinovoice.com/en/coming-soon/road-house-2-2027/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=road-house-2-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Road House 2” — online
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

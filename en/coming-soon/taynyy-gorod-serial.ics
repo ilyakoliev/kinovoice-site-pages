@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Secret City”
+X-WR-CALNAME:“The Secret City”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:taynyy-gorod-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:“The Secret City”: episode 8
+DESCRIPTION:Where to watch: TNT\nDates and details: https://kinovoice.com/e
+ n/coming-soon/taynyy-gorod-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=taynyy-gorod-serial
+URL:https://kinovoice.com/en/coming-soon/taynyy-gorod-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=taynyy-gorod-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Secret City”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

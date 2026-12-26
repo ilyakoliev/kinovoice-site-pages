@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Housemaid's Secret”
+X-WR-CALNAME:“The Housemaid's Secret”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gornichnaya-2-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:“The Housemaid's Secret” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/gornich
+ naya-2-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=gornichn
+ aya-2-2027
+URL:https://kinovoice.com/en/coming-soon/gornichnaya-2-2027/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=gornichnaya-2-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Housemaid's Secret” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

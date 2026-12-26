@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Три кота. Дальние страны»
+X-WR-CALNAME:«Три кота. Дальние страны»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tri-kota-dalnie-strany-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:«Три кота. Дальние страны» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/tri-kota-dalnie-strany-2026/?utm_source=calendar&utm_medium=reminde
+ r&utm_campaign=tri-kota-dalnie-strany-2026
+URL:https://kinovoice.com/coming-soon/tri-kota-dalnie-strany-2026/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=tri-kota-dalnie-strany-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Три кота. Дальние страны» — в кин
+ о
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«ИИнга»
+X-WR-CALNAME:«ИИнга»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:iinga-serial-17@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:«ИИнга»: 17 серия
+DESCRIPTION:Где смотреть: START\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/iinga-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=iinga-serial
+URL:https://kinovoice.com/coming-soon/iinga-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=iinga-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«ИИнга»: 17 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

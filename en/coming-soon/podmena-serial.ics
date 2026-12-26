@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Phony”
+X-WR-CALNAME:“Phony”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:podmena-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:“Phony”: episode 8
+DESCRIPTION:Where to watch: Hulu\nDates and details: https://kinovoice.com/
+ en/coming-soon/podmena-serial/?utm_source=calendar&utm_medium=reminder&utm
+ _campaign=podmena-serial
+URL:https://kinovoice.com/en/coming-soon/podmena-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=podmena-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Phony”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

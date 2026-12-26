@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Грабитель»
+X-WR-CALNAME:«Грабитель»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:grabitel-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:«Грабитель»: 1–4 серии
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/grabitel-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=grabitel-serial
+URL:https://kinovoice.com/coming-soon/grabitel-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=grabitel-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Грабитель»: 1–4 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grabitel-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:«Грабитель»: 5–8 серии
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/grabitel-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=grabitel-serial
+URL:https://kinovoice.com/coming-soon/grabitel-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=grabitel-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Грабитель»: 5–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grabitel-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:«Грабитель»: 9–12 серии
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/grabitel-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=grabitel-serial
+URL:https://kinovoice.com/coming-soon/grabitel-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=grabitel-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Грабитель»: 9–12 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

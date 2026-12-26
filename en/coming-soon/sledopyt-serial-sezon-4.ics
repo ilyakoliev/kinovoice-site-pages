@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Tracker”\, season 4
+X-WR-CALNAME:“Tracker”\, season 4
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sledopyt-serial-sezon-4-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:“Tracker”\, season 4: episode 10
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/sledopyt-serial-sezon-4/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=sledopyt-serial-sezon-4
+URL:https://kinovoice.com/en/coming-soon/sledopyt-serial-sezon-4/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=sledopyt-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Tracker”\, season 4: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sledopyt-serial-sezon-4-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:“Tracker”\, season 4: episode 11
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/sledopyt-serial-sezon-4/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=sledopyt-serial-sezon-4
+URL:https://kinovoice.com/en/coming-soon/sledopyt-serial-sezon-4/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=sledopyt-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Tracker”\, season 4: episode 11
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

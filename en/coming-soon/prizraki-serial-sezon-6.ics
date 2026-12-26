@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Ghosts”\, season 6
+X-WR-CALNAME:“Ghosts”\, season 6
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:prizraki-serial-sezon-6-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:“Ghosts”\, season 6: episode 5
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/prizraki-serial-sezon-6/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=prizraki-serial-sezon-6
+URL:https://kinovoice.com/en/coming-soon/prizraki-serial-sezon-6/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=prizraki-serial-sezon-6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ghosts”\, season 6: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prizraki-serial-sezon-6-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:“Ghosts”\, season 6: episode 6
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/prizraki-serial-sezon-6/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=prizraki-serial-sezon-6
+URL:https://kinovoice.com/en/coming-soon/prizraki-serial-sezon-6/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=prizraki-serial-sezon-6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ghosts”\, season 6: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prizraki-serial-sezon-6-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:“Ghosts”\, season 6: episode 7
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/prizraki-serial-sezon-6/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=prizraki-serial-sezon-6
+URL:https://kinovoice.com/en/coming-soon/prizraki-serial-sezon-6/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=prizraki-serial-sezon-6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ghosts”\, season 6: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

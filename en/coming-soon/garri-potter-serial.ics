@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Harry Potter”
+X-WR-CALNAME:“Harry Potter”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:garri-potter-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:“Harry Potter”: episodes 1–2
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/garri-potter-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=garri-potter-serial
+URL:https://kinovoice.com/en/coming-soon/garri-potter-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=garri-potter-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Harry Potter”: episodes 1–2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garri-potter-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:“Harry Potter”: episode 3
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/garri-potter-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=garri-potter-serial
+URL:https://kinovoice.com/en/coming-soon/garri-potter-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=garri-potter-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Harry Potter”: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garri-potter-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:“Harry Potter”: episode 4
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/garri-potter-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=garri-potter-serial
+URL:https://kinovoice.com/en/coming-soon/garri-potter-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=garri-potter-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Harry Potter”: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garri-potter-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:“Harry Potter”: episode 5
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/garri-potter-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=garri-potter-serial
+URL:https://kinovoice.com/en/coming-soon/garri-potter-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=garri-potter-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Harry Potter”: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garri-potter-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:“Harry Potter”: episode 6
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/garri-potter-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=garri-potter-serial
+URL:https://kinovoice.com/en/coming-soon/garri-potter-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=garri-potter-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Harry Potter”: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garri-potter-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:“Harry Potter”: episode 7
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/garri-potter-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=garri-potter-serial
+URL:https://kinovoice.com/en/coming-soon/garri-potter-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=garri-potter-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Harry Potter”: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garri-potter-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:“Harry Potter”: episode 8
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/garri-potter-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=garri-potter-serial
+URL:https://kinovoice.com/en/coming-soon/garri-potter-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=garri-potter-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Harry Potter”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

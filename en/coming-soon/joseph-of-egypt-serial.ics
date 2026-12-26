@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Joseph of Egypt”
+X-WR-CALNAME:“Joseph of Egypt”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:joseph-of-egypt-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:“Joseph of Egypt”: episodes 1–8
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/joseph-of-egypt-serial/?utm_source=calendar&utm_medi
+ um=reminder&utm_campaign=joseph-of-egypt-serial
+URL:https://kinovoice.com/en/coming-soon/joseph-of-egypt-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=joseph-of-egypt-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Joseph of Egypt”: episodes 1–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

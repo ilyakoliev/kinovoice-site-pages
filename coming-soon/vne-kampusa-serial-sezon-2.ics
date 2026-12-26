@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Вне кампуса»\, 2 сезон
+X-WR-CALNAME:«Вне кампуса»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vne-kampusa-serial-sezon-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:«Вне кампуса»\, 2 сезон — премьера
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/vne-kampusa-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=vne-kampusa-serial-se
+ zon-2
+URL:https://kinovoice.com/coming-soon/vne-kampusa-serial-sezon-2/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=vne-kampusa-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Вне кампуса»\, 2 сезон — премьера
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

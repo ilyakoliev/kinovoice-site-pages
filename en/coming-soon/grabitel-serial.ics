@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Grabitel”
+X-WR-CALNAME:“Grabitel”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:grabitel-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:“Grabitel”: episodes 1–4
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/grabitel-serial/?utm_source=calendar&utm_medium=reminder&utm
+ _campaign=grabitel-serial
+URL:https://kinovoice.com/en/coming-soon/grabitel-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=grabitel-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Grabitel”: episodes 1–4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grabitel-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:“Grabitel”: episodes 5–8
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/grabitel-serial/?utm_source=calendar&utm_medium=reminder&utm
+ _campaign=grabitel-serial
+URL:https://kinovoice.com/en/coming-soon/grabitel-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=grabitel-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Grabitel”: episodes 5–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grabitel-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:“Grabitel”: episodes 9–12
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/grabitel-serial/?utm_source=calendar&utm_medium=reminder&utm
+ _campaign=grabitel-serial
+URL:https://kinovoice.com/en/coming-soon/grabitel-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=grabitel-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Grabitel”: episodes 9–12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

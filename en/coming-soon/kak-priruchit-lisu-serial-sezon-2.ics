@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“How to Tame a Fox”\, season 2
+X-WR-CALNAME:“How to Tame a Fox”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kak-priruchit-lisu-serial-sezon-2-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:“How to Tame a Fox”\, season 2: episode 7
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/kak-priruchit-lisu-serial-sezon-2/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=kak-priruchit-lisu-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/kak-priruchit-lisu-serial-sezon-2/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=kak-priruchit-lisu-s
+ erial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“How to Tame a Fox”\, season 2: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kak-priruchit-lisu-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“How to Tame a Fox”\, season 2: episode 8
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/kak-priruchit-lisu-serial-sezon-2/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=kak-priruchit-lisu-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/kak-priruchit-lisu-serial-sezon-2/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=kak-priruchit-lisu-s
+ erial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“How to Tame a Fox”\, season 2: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

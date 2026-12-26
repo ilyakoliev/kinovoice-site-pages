@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Grimsburg”\, season 3
+X-WR-CALNAME:“Grimsburg”\, season 3
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:grimsburg-serial-sezon-3-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:“Grimsburg”\, season 3: episode 13
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/grimsburg-serial-sezon-3/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=grimsburg-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/grimsburg-serial-sezon-3/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=grimsburg-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Grimsburg”\, season 3: episode 13
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,162 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“I Love LA”\, season 2
+X-WR-CALNAME:“I Love LA”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ya-lyublyu-los-andzheles-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:“I Love LA”\, season 2: episode 1
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/ya-lyublyu-los-andzheles-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=ya-lyublyu-los-andzheles-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/ya-lyublyu-los-andzheles-serial-se
+ zon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=ya-lyublyu-los
+ -andzheles-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“I Love LA”\, season 2: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ya-lyublyu-los-andzheles-serial-sezon-2-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:“I Love LA”\, season 2: episode 2
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/ya-lyublyu-los-andzheles-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=ya-lyublyu-los-andzheles-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/ya-lyublyu-los-andzheles-serial-se
+ zon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=ya-lyublyu-los
+ -andzheles-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“I Love LA”\, season 2: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ya-lyublyu-los-andzheles-serial-sezon-2-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:“I Love LA”\, season 2: episode 3
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/ya-lyublyu-los-andzheles-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=ya-lyublyu-los-andzheles-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/ya-lyublyu-los-andzheles-serial-se
+ zon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=ya-lyublyu-los
+ -andzheles-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“I Love LA”\, season 2: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ya-lyublyu-los-andzheles-serial-sezon-2-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:“I Love LA”\, season 2: episode 4
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/ya-lyublyu-los-andzheles-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=ya-lyublyu-los-andzheles-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/ya-lyublyu-los-andzheles-serial-se
+ zon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=ya-lyublyu-los
+ -andzheles-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“I Love LA”\, season 2: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ya-lyublyu-los-andzheles-serial-sezon-2-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:“I Love LA”\, season 2: episode 5
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/ya-lyublyu-los-andzheles-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=ya-lyublyu-los-andzheles-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/ya-lyublyu-los-andzheles-serial-se
+ zon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=ya-lyublyu-los
+ -andzheles-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“I Love LA”\, season 2: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ya-lyublyu-los-andzheles-serial-sezon-2-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:“I Love LA”\, season 2: episode 6
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/ya-lyublyu-los-andzheles-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=ya-lyublyu-los-andzheles-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/ya-lyublyu-los-andzheles-serial-se
+ zon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=ya-lyublyu-los
+ -andzheles-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“I Love LA”\, season 2: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ya-lyublyu-los-andzheles-serial-sezon-2-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:“I Love LA”\, season 2: episode 7
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/ya-lyublyu-los-andzheles-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=ya-lyublyu-los-andzheles-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/ya-lyublyu-los-andzheles-serial-se
+ zon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=ya-lyublyu-los
+ -andzheles-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“I Love LA”\, season 2: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ya-lyublyu-los-andzheles-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:“I Love LA”\, season 2: episode 8
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/ya-lyublyu-los-andzheles-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=ya-lyublyu-los-andzheles-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/ya-lyublyu-los-andzheles-serial-se
+ zon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=ya-lyublyu-los
+ -andzheles-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“I Love LA”\, season 2: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

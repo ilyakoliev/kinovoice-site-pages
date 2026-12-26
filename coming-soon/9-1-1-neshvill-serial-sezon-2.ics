@@ -1,0 +1,230 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«9-1-1: Нэшвилл»\, 2 сезон
+X-WR-CALNAME:«9-1-1: Нэшвилл»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:9-1-1-neshvill-serial-sezon-2-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:«9-1-1: Нэшвилл»\, 2 сезон: 7 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezo
+ n-2
+URL:https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezon
+ -2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«9-1-1: Нэшвилл»\, 2 сезон: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9-1-1-neshvill-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:«9-1-1: Нэшвилл»\, 2 сезон: 8 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezo
+ n-2
+URL:https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezon
+ -2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«9-1-1: Нэшвилл»\, 2 сезон: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9-1-1-neshvill-serial-sezon-2-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:«9-1-1: Нэшвилл»\, 2 сезон: 9 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezo
+ n-2
+URL:https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezon
+ -2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«9-1-1: Нэшвилл»\, 2 сезон: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9-1-1-neshvill-serial-sezon-2-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:«9-1-1: Нэшвилл»\, 2 сезон: 10 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezo
+ n-2
+URL:https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezon
+ -2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«9-1-1: Нэшвилл»\, 2 сезон: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9-1-1-neshvill-serial-sezon-2-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:«9-1-1: Нэшвилл»\, 2 сезон: 11 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezo
+ n-2
+URL:https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezon
+ -2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«9-1-1: Нэшвилл»\, 2 сезон: 11 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9-1-1-neshvill-serial-sezon-2-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:«9-1-1: Нэшвилл»\, 2 сезон: 12 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezo
+ n-2
+URL:https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezon
+ -2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«9-1-1: Нэшвилл»\, 2 сезон: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9-1-1-neshvill-serial-sezon-2-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:«9-1-1: Нэшвилл»\, 2 сезон: 13 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezo
+ n-2
+URL:https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezon
+ -2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«9-1-1: Нэшвилл»\, 2 сезон: 13 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9-1-1-neshvill-serial-sezon-2-15@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:«9-1-1: Нэшвилл»\, 2 сезон: 15 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezo
+ n-2
+URL:https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezon
+ -2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«9-1-1: Нэшвилл»\, 2 сезон: 15 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9-1-1-neshvill-serial-sezon-2-16@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:«9-1-1: Нэшвилл»\, 2 сезон: 16 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezo
+ n-2
+URL:https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezon
+ -2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«9-1-1: Нэшвилл»\, 2 сезон: 16 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9-1-1-neshvill-serial-sezon-2-17@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:«9-1-1: Нэшвилл»\, 2 сезон: 17 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezo
+ n-2
+URL:https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezon
+ -2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«9-1-1: Нэшвилл»\, 2 сезон: 17 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9-1-1-neshvill-serial-sezon-2-18@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:«9-1-1: Нэшвилл»\, 2 сезон: 18 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezo
+ n-2
+URL:https://kinovoice.com/coming-soon/9-1-1-neshvill-serial-sezon-2/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=9-1-1-neshvill-serial-sezon
+ -2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«9-1-1: Нэшвилл»\, 2 сезон: 18 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

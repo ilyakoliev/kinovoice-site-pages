@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Волшебник Изумрудного города. Велики
+ й и Ужасный»
+X-WR-CALNAME:«Волшебник Изумрудного города. Ве
+ ликий и Ужасный»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:volshebnik-izumrudnogo-goroda-velikiy-i-uzhasnyy-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Волшебник Изумрудного города. Вели
+ кий и Ужасный» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/volshebnik-izumrudnogo-goroda-velikiy-i-uzhasnyy-2027/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=volshebnik-izumrudnogo-goroda-vel
+ ikiy-i-uzhasnyy-2027
+URL:https://kinovoice.com/coming-soon/volshebnik-izumrudnogo-goroda-velikiy
+ -i-uzhasnyy-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=vol
+ shebnik-izumrudnogo-goroda-velikiy-i-uzhasnyy-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Волшебник Изумрудного города. Ве
+ ликий и Ужасный» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

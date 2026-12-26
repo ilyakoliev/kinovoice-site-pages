@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“24 Jump Street”
+X-WR-CALNAME:“24 Jump Street”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:macho-i-botan-3-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:“24 Jump Street” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/macho-i
+ -botan-3-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=macho-
+ i-botan-3-2027
+URL:https://kinovoice.com/en/coming-soon/macho-i-botan-3-2027/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=macho-i-botan-3-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“24 Jump Street” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

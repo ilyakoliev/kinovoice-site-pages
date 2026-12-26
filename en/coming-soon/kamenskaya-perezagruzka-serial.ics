@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Kamenskaya. Reboot”
+X-WR-CALNAME:“Kamenskaya. Reboot”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kamenskaya-perezagruzka-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:“Kamenskaya. Reboot”: episode 9
+DESCRIPTION:Where to watch: Premier\nDates and details: https://kinovoice.c
+ om/en/coming-soon/kamenskaya-perezagruzka-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=kamenskaya-perezagruzka-serial
+URL:https://kinovoice.com/en/coming-soon/kamenskaya-perezagruzka-serial/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=kamenskaya-perezagruzka
+ -serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Kamenskaya. Reboot”: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kamenskaya-perezagruzka-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:“Kamenskaya. Reboot”: episode 10
+DESCRIPTION:Where to watch: Premier\nDates and details: https://kinovoice.c
+ om/en/coming-soon/kamenskaya-perezagruzka-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=kamenskaya-perezagruzka-serial
+URL:https://kinovoice.com/en/coming-soon/kamenskaya-perezagruzka-serial/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=kamenskaya-perezagruzka
+ -serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Kamenskaya. Reboot”: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kamenskaya-perezagruzka-serial-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:“Kamenskaya. Reboot”: episode 11
+DESCRIPTION:Where to watch: Premier\nDates and details: https://kinovoice.c
+ om/en/coming-soon/kamenskaya-perezagruzka-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=kamenskaya-perezagruzka-serial
+URL:https://kinovoice.com/en/coming-soon/kamenskaya-perezagruzka-serial/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=kamenskaya-perezagruzka
+ -serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Kamenskaya. Reboot”: episode 11
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kamenskaya-perezagruzka-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:“Kamenskaya. Reboot”: episode 12
+DESCRIPTION:Where to watch: Premier\nDates and details: https://kinovoice.c
+ om/en/coming-soon/kamenskaya-perezagruzka-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=kamenskaya-perezagruzka-serial
+URL:https://kinovoice.com/en/coming-soon/kamenskaya-perezagruzka-serial/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=kamenskaya-perezagruzka
+ -serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Kamenskaya. Reboot”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

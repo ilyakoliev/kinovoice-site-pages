@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Ghostbusters”\, season 2
+X-WR-CALNAME:“Ghostbusters”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:okhotniki-za-prizrakom-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:“Ghostbusters”\, season 2: episodes 1–2
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/okhotniki-za-prizrakom-serial-sezon-2/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=okhotniki-za-prizrakom-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/okhotniki-za-prizrakom-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-pri
+ zrakom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ghostbusters”\, season 2: episodes 1–2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:okhotniki-za-prizrakom-serial-sezon-2-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:“Ghostbusters”\, season 2: episode 3
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/okhotniki-za-prizrakom-serial-sezon-2/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=okhotniki-za-prizrakom-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/okhotniki-za-prizrakom-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-pri
+ zrakom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ghostbusters”\, season 2: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:okhotniki-za-prizrakom-serial-sezon-2-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:“Ghostbusters”\, season 2: episode 4
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/okhotniki-za-prizrakom-serial-sezon-2/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=okhotniki-za-prizrakom-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/okhotniki-za-prizrakom-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-pri
+ zrakom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ghostbusters”\, season 2: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:okhotniki-za-prizrakom-serial-sezon-2-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:“Ghostbusters”\, season 2: episode 5
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/okhotniki-za-prizrakom-serial-sezon-2/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=okhotniki-za-prizrakom-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/okhotniki-za-prizrakom-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-pri
+ zrakom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ghostbusters”\, season 2: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:okhotniki-za-prizrakom-serial-sezon-2-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:“Ghostbusters”\, season 2: episode 6
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/okhotniki-za-prizrakom-serial-sezon-2/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=okhotniki-za-prizrakom-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/okhotniki-za-prizrakom-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-pri
+ zrakom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ghostbusters”\, season 2: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:okhotniki-za-prizrakom-serial-sezon-2-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:“Ghostbusters”\, season 2: episode 7
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/okhotniki-za-prizrakom-serial-sezon-2/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=okhotniki-za-prizrakom-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/okhotniki-za-prizrakom-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-pri
+ zrakom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ghostbusters”\, season 2: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:okhotniki-za-prizrakom-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:“Ghostbusters”\, season 2: episode 8
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/okhotniki-za-prizrakom-serial-sezon-2/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=okhotniki-za-prizrakom-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/okhotniki-za-prizrakom-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-pri
+ zrakom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ghostbusters”\, season 2: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

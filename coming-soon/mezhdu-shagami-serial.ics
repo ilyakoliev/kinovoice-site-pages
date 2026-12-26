@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Между шагами»
+X-WR-CALNAME:«Между шагами»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mezhdu-shagami-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:«Между шагами»: 12 серия
+DESCRIPTION:Где смотреть: ENA\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/mezhdu-shagami-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=mezhdu-shagami-serial
+URL:https://kinovoice.com/coming-soon/mezhdu-shagami-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=mezhdu-shagami-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Между шагами»: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

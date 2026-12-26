@@ -1,0 +1,150 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Presumed Innocent”\, season 2
+X-WR-CALNAME:“Presumed Innocent”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:prezumptsiya-nevinovnosti-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:“Presumed Innocent”\, season 2: episodes 1–2
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/prezumptsiya-nevinovnosti-serial-sezon-2/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=prezumptsiya-nevinovnosti-serial-s
+ ezon-2
+URL:https://kinovoice.com/en/coming-soon/prezumptsiya-nevinovnosti-serial-s
+ ezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiya-
+ nevinovnosti-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Presumed Innocent”\, season 2: episodes 1–2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prezumptsiya-nevinovnosti-serial-sezon-2-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:“Presumed Innocent”\, season 2: episode 3
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/prezumptsiya-nevinovnosti-serial-sezon-2/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=prezumptsiya-nevinovnosti-serial-s
+ ezon-2
+URL:https://kinovoice.com/en/coming-soon/prezumptsiya-nevinovnosti-serial-s
+ ezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiya-
+ nevinovnosti-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Presumed Innocent”\, season 2: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prezumptsiya-nevinovnosti-serial-sezon-2-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:“Presumed Innocent”\, season 2: episode 4
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/prezumptsiya-nevinovnosti-serial-sezon-2/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=prezumptsiya-nevinovnosti-serial-s
+ ezon-2
+URL:https://kinovoice.com/en/coming-soon/prezumptsiya-nevinovnosti-serial-s
+ ezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiya-
+ nevinovnosti-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Presumed Innocent”\, season 2: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prezumptsiya-nevinovnosti-serial-sezon-2-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:“Presumed Innocent”\, season 2: episode 5
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/prezumptsiya-nevinovnosti-serial-sezon-2/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=prezumptsiya-nevinovnosti-serial-s
+ ezon-2
+URL:https://kinovoice.com/en/coming-soon/prezumptsiya-nevinovnosti-serial-s
+ ezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiya-
+ nevinovnosti-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Presumed Innocent”\, season 2: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prezumptsiya-nevinovnosti-serial-sezon-2-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:“Presumed Innocent”\, season 2: episode 6
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/prezumptsiya-nevinovnosti-serial-sezon-2/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=prezumptsiya-nevinovnosti-serial-s
+ ezon-2
+URL:https://kinovoice.com/en/coming-soon/prezumptsiya-nevinovnosti-serial-s
+ ezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiya-
+ nevinovnosti-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Presumed Innocent”\, season 2: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prezumptsiya-nevinovnosti-serial-sezon-2-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:“Presumed Innocent”\, season 2: episode 7
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/prezumptsiya-nevinovnosti-serial-sezon-2/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=prezumptsiya-nevinovnosti-serial-s
+ ezon-2
+URL:https://kinovoice.com/en/coming-soon/prezumptsiya-nevinovnosti-serial-s
+ ezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiya-
+ nevinovnosti-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Presumed Innocent”\, season 2: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prezumptsiya-nevinovnosti-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:“Presumed Innocent”\, season 2: episode 8
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/prezumptsiya-nevinovnosti-serial-sezon-2/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=prezumptsiya-nevinovnosti-serial-s
+ ezon-2
+URL:https://kinovoice.com/en/coming-soon/prezumptsiya-nevinovnosti-serial-s
+ ezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiya-
+ nevinovnosti-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Presumed Innocent”\, season 2: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

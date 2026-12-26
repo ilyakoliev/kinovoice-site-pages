@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Khimki Witches”\, season 2
+X-WR-CALNAME:“Khimki Witches”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:khimkinskie-vedmy-serial-sezon-2-16@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:“Khimki Witches”\, season 2: episode 16
+DESCRIPTION:Where to watch: STS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/khimkinskie-vedmy-serial-sezon-2/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=khimkinskie-vedmy-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/khimkinskie-vedmy-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=khimkinskie-vedmy-ser
+ ial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Khimki Witches”\, season 2: episode 16
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

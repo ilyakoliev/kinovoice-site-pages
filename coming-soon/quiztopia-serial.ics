@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Quiztopia»
+X-WR-CALNAME:«Quiztopia»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:quiztopia-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:«Quiztopia»: 1–8 серии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/quiztopia-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=quiztopia-serial
+URL:https://kinovoice.com/coming-soon/quiztopia-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=quiztopia-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Quiztopia»: 1–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Трудно быть богом»
+X-WR-CALNAME:«Трудно быть богом»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:trudno-byt-bogom-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:«Трудно быть богом»: 10 серия
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/trudno-byt-bogom-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=trudno-byt-bogom-serial
+URL:https://kinovoice.com/coming-soon/trudno-byt-bogom-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=trudno-byt-bogom-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Трудно быть богом»: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

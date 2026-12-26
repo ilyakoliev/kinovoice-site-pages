@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Элсбет»\, 4 сезон
+X-WR-CALNAME:«Элсбет»\, 4 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:elsbet-serial-sezon-4-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:«Элсбет»\, 4 сезон: 9 серия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/elsbet-serial-sezon-4/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=elsbet-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/elsbet-serial-sezon-4/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=elsbet-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Элсбет»\, 4 сезон: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

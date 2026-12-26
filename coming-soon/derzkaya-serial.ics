@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Дерзкая»
+X-WR-CALNAME:«Дерзкая»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:derzkaya-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Дерзкая»: 3–4 серии
+DESCRIPTION:Где смотреть: Смотрим\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/derzkaya-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=derzkaya-serial
+URL:https://kinovoice.com/coming-soon/derzkaya-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=derzkaya-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Дерзкая»: 3–4 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:derzkaya-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:«Дерзкая»: 5–8 серии
+DESCRIPTION:Где смотреть: Смотрим\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/derzkaya-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=derzkaya-serial
+URL:https://kinovoice.com/coming-soon/derzkaya-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=derzkaya-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Дерзкая»: 5–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:derzkaya-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:«Дерзкая»: 9–12 серии
+DESCRIPTION:Где смотреть: Смотрим\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/derzkaya-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=derzkaya-serial
+URL:https://kinovoice.com/coming-soon/derzkaya-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=derzkaya-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Дерзкая»: 9–12 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:derzkaya-serial-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:«Дерзкая»: 13–16 серии
+DESCRIPTION:Где смотреть: Смотрим\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/derzkaya-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=derzkaya-serial
+URL:https://kinovoice.com/coming-soon/derzkaya-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=derzkaya-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Дерзкая»: 13–16 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

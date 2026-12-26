@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Red Ghost 1812”
+X-WR-CALNAME:“Red Ghost 1812”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:krasnyy-prizrak-1812-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:“Red Ghost 1812” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/krasnyy
+ -prizrak-1812-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=k
+ rasnyy-prizrak-1812-2027
+URL:https://kinovoice.com/en/coming-soon/krasnyy-prizrak-1812-2027/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=krasnyy-prizrak-1812-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Red Ghost 1812” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Хороший партнёр»\, 2 сезон
+X-WR-CALNAME:«Хороший партнёр»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:khoroshiy-partnyor-serial-sezon-2-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:«Хороший партнёр»\, 2 сезон: 11 серия
+DESCRIPTION:Где смотреть: SBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/khoroshiy-partnyor-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=khoroshiy-partnyor-ser
+ ial-sezon-2
+URL:https://kinovoice.com/coming-soon/khoroshiy-partnyor-serial-sezon-2/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=khoroshiy-partnyor-seri
+ al-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Хороший партнёр»\, 2 сезон: 11 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:khoroshiy-partnyor-serial-sezon-2-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:«Хороший партнёр»\, 2 сезон: 12 серия
+DESCRIPTION:Где смотреть: SBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/khoroshiy-partnyor-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=khoroshiy-partnyor-ser
+ ial-sezon-2
+URL:https://kinovoice.com/coming-soon/khoroshiy-partnyor-serial-sezon-2/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=khoroshiy-partnyor-seri
+ al-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Хороший партнёр»\, 2 сезон: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:khoroshiy-partnyor-serial-sezon-2-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Хороший партнёр»\, 2 сезон: 13 серия
+DESCRIPTION:Где смотреть: SBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/khoroshiy-partnyor-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=khoroshiy-partnyor-ser
+ ial-sezon-2
+URL:https://kinovoice.com/coming-soon/khoroshiy-partnyor-serial-sezon-2/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=khoroshiy-partnyor-seri
+ al-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Хороший партнёр»\, 2 сезон: 13 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:khoroshiy-partnyor-serial-sezon-2-14@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:«Хороший партнёр»\, 2 сезон: 14 серия
+DESCRIPTION:Где смотреть: SBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/khoroshiy-partnyor-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=khoroshiy-partnyor-ser
+ ial-sezon-2
+URL:https://kinovoice.com/coming-soon/khoroshiy-partnyor-serial-sezon-2/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=khoroshiy-partnyor-seri
+ al-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Хороший партнёр»\, 2 сезон: 14 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:khoroshiy-partnyor-serial-sezon-2-15@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:«Хороший партнёр»\, 2 сезон: 15 серия
+DESCRIPTION:Где смотреть: SBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/khoroshiy-partnyor-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=khoroshiy-partnyor-ser
+ ial-sezon-2
+URL:https://kinovoice.com/coming-soon/khoroshiy-partnyor-serial-sezon-2/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=khoroshiy-partnyor-seri
+ al-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Хороший партнёр»\, 2 сезон: 15 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:khoroshiy-partnyor-serial-sezon-2-16@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:«Хороший партнёр»\, 2 сезон: 16 серия
+DESCRIPTION:Где смотреть: SBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/khoroshiy-partnyor-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=khoroshiy-partnyor-ser
+ ial-sezon-2
+URL:https://kinovoice.com/coming-soon/khoroshiy-partnyor-serial-sezon-2/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=khoroshiy-partnyor-seri
+ al-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Хороший партнёр»\, 2 сезон: 16 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

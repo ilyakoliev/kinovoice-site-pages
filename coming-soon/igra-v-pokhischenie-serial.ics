@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Игра в похищение»
+X-WR-CALNAME:«Игра в похищение»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:igra-v-pokhischenie-serial-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:«Игра в похищение»: 11 серия
+DESCRIPTION:Где смотреть: Fuji TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/igra-v-pokhischenie-serial/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=igra-v-pokhischenie-seria
+ l
+URL:https://kinovoice.com/coming-soon/igra-v-pokhischenie-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=igra-v-pokhischenie-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Игра в похищение»: 11 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Губка Боб Квадратные Штаны»\, 18 сезон
+X-WR-CALNAME:«Губка Боб Квадратные Штаны»\, 18 с
+ езон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gubka-bob-kvadratnye-shtany-serial-sezon-18-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:«Губка Боб Квадратные Штаны»\, 18 сезо
+ н: 2–3 серии
+DESCRIPTION:Где смотреть: Nickelodeon\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/gubka-bob-kvadratnye-shtany-
+ serial-sezon-18/?utm_source=calendar&utm_medium=reminder&utm_campaign=gubk
+ a-bob-kvadratnye-shtany-serial-sezon-18
+URL:https://kinovoice.com/coming-soon/gubka-bob-kvadratnye-shtany-serial-se
+ zon-18/?utm_source=calendar&utm_medium=reminder&utm_campaign=gubka-bob-kva
+ dratnye-shtany-serial-sezon-18
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Губка Боб Квадратные Штаны»\, 18 се
+ зон: 2–3 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gubka-bob-kvadratnye-shtany-serial-sezon-18-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:«Губка Боб Квадратные Штаны»\, 18 сезо
+ н: 4–5 серии
+DESCRIPTION:Где смотреть: Nickelodeon\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/gubka-bob-kvadratnye-shtany-
+ serial-sezon-18/?utm_source=calendar&utm_medium=reminder&utm_campaign=gubk
+ a-bob-kvadratnye-shtany-serial-sezon-18
+URL:https://kinovoice.com/coming-soon/gubka-bob-kvadratnye-shtany-serial-se
+ zon-18/?utm_source=calendar&utm_medium=reminder&utm_campaign=gubka-bob-kva
+ dratnye-shtany-serial-sezon-18
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Губка Боб Квадратные Штаны»\, 18 се
+ зон: 4–5 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

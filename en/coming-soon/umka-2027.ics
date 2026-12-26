@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Oomka the Bear”
+X-WR-CALNAME:“Oomka the Bear”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:umka-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“Oomka the Bear” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/umka-20
+ 27/?utm_source=calendar&utm_medium=reminder&utm_campaign=umka-2027
+URL:https://kinovoice.com/en/coming-soon/umka-2027/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=umka-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Oomka the Bear” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

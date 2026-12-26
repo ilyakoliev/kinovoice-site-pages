@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Романовы: Преданность и предательств
+ о»
+X-WR-CALNAME:«Романовы: Преданность и предател
+ ьство»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:romanovy-predannost-i-predatelstvo-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:«Романовы: Преданность и предательс
+ тво» — в кино
+DESCRIPTION:Где смотреть: Кинопоиск\, Okko\nДаты и
+  подробности: https://kinovoice.com/coming-soon/romanovy-predan
+ nost-i-predatelstvo-2026/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=romanovy-predannost-i-predatelstvo-2026
+URL:https://kinovoice.com/coming-soon/romanovy-predannost-i-predatelstvo-20
+ 26/?utm_source=calendar&utm_medium=reminder&utm_campaign=romanovy-predanno
+ st-i-predatelstvo-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Романовы: Преданность и предател
+ ьство» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

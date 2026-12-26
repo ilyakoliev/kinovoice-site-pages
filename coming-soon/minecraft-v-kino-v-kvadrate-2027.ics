@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Minecraft в кино в квадрате»
+X-WR-CALNAME:«Minecraft в кино в квадрате»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:minecraft-v-kino-v-kvadrate-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:«Minecraft в кино в квадрате» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/minecraft-v-kino-v-kvadrate-2027/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=minecraft-v-kino-v-kvadrate-2027
+URL:https://kinovoice.com/coming-soon/minecraft-v-kino-v-kvadrate-2027/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=minecraft-v-kino-v-kvadr
+ ate-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Minecraft в кино в квадрате» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

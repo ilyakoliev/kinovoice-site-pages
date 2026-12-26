@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“CIA”\, season 2
+X-WR-CALNAME:“CIA”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tsru-serial-sezon-2-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:“CIA”\, season 2: episode 11
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/tsru-serial-sezon-2/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=tsru-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/tsru-serial-sezon-2/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=tsru-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“CIA”\, season 2: episode 11
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

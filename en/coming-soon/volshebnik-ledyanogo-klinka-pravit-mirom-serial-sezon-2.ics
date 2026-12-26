@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Iceblade Sorcerer Shall Rule the World”\, season 2
+X-WR-CALNAME:“The Iceblade Sorcerer Shall Rule the World”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:volshebnik-ledyanogo-klinka-pravit-mirom-serial-sezon-2-12@kinovoice.co
+ m
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:“The Iceblade Sorcerer Shall Rule the World”\, season 2: episod
+ e 12
+DESCRIPTION:Where to watch: TBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/volshebnik-ledyanogo-klinka-pravit-mirom-serial-sezon-2/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=volshebnik-ledyanogo-kli
+ nka-pravit-mirom-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/volshebnik-ledyanogo-klinka-pravit
+ -mirom-serial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaig
+ n=volshebnik-ledyanogo-klinka-pravit-mirom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Iceblade Sorcerer Shall Rule the World”\, season 2: ep
+ isode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

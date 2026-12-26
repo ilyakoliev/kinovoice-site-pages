@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Лазурные сказания Уэлша и Шедара»
+X-WR-CALNAME:«Лазурные сказания Уэлша и Шедара
+ »
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lazurnye-skazaniya-uelsha-i-shedara-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:«Лазурные сказания Уэлша и Шедара»: 1
+ 2 серия
+DESCRIPTION:Где смотреть: TOKYO MX\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/lazurnye-skazaniya-uelsha-i-shed
+ ara-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=lazurnye-
+ skazaniya-uelsha-i-shedara-serial
+URL:https://kinovoice.com/coming-soon/lazurnye-skazaniya-uelsha-i-shedara-s
+ erial/?utm_source=calendar&utm_medium=reminder&utm_campaign=lazurnye-skaza
+ niya-uelsha-i-shedara-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Лазурные сказания Уэлша и Шедара
+ »: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

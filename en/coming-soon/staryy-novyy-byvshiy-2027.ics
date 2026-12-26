@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Old New Former”
+X-WR-CALNAME:“Old New Former”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:staryy-novyy-byvshiy-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:“Old New Former” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/staryy-
+ novyy-byvshiy-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=s
+ taryy-novyy-byvshiy-2027
+URL:https://kinovoice.com/en/coming-soon/staryy-novyy-byvshiy-2027/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=staryy-novyy-byvshiy-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Old New Former” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

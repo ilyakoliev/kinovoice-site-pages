@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Petrov and Vasechkin: Heroes of Our Time”
+X-WR-CALNAME:“Petrov and Vasechkin: Heroes of Our Time”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:petrov-i-vasechkin-geroi-nashego-vremeni-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:“Petrov and Vasechkin: Heroes of Our Time” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/petrov-
+ i-vasechkin-geroi-nashego-vremeni-2027/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=petrov-i-vasechkin-geroi-nashego-vremeni-2027
+URL:https://kinovoice.com/en/coming-soon/petrov-i-vasechkin-geroi-nashego-v
+ remeni-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=petrov-i
+ -vasechkin-geroi-nashego-vremeni-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Petrov and Vasechkin: Heroes of Our Time” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

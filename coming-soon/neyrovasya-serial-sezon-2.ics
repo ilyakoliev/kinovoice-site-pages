@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Нейровася»\, 2 сезон
+X-WR-CALNAME:«Нейровася»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:neyrovasya-serial-sezon-2-16@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:«Нейровася»\, 2 сезон: 16 серия
+DESCRIPTION:Где смотреть: ТНТ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/neyrovasya-serial-sezon-2/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=neyrovasya-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/neyrovasya-serial-sezon-2/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=neyrovasya-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Нейровася»\, 2 сезон: 16 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

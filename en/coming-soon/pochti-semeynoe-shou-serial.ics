@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Pochti semeynoye shou”
+X-WR-CALNAME:“Pochti semeynoye shou”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pochti-semeynoe-shou-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:“Pochti semeynoye shou”: episode 7
+DESCRIPTION:Where to watch: KION\nDates and details: https://kinovoice.com/
+ en/coming-soon/pochti-semeynoe-shou-serial/?utm_source=calendar&utm_medium
+ =reminder&utm_campaign=pochti-semeynoe-shou-serial
+URL:https://kinovoice.com/en/coming-soon/pochti-semeynoe-shou-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=pochti-semeynoe-shou-seria
+ l
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Pochti semeynoye shou”: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pochti-semeynoe-shou-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:“Pochti semeynoye shou”: episode 8
+DESCRIPTION:Where to watch: KION\nDates and details: https://kinovoice.com/
+ en/coming-soon/pochti-semeynoe-shou-serial/?utm_source=calendar&utm_medium
+ =reminder&utm_campaign=pochti-semeynoe-shou-serial
+URL:https://kinovoice.com/en/coming-soon/pochti-semeynoe-shou-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=pochti-semeynoe-shou-seria
+ l
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Pochti semeynoye shou”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

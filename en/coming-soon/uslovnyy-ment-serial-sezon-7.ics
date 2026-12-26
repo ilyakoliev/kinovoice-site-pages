@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Suspended Cop”\, season 7
+X-WR-CALNAME:“Suspended Cop”\, season 7
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:uslovnyy-ment-serial-sezon-7-21@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:“Suspended Cop”\, season 7: episodes 21–24
+DESCRIPTION:Where to watch: Channel Five\nDates and details: https://kinovo
+ ice.com/en/coming-soon/uslovnyy-ment-serial-sezon-7/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=uslovnyy-ment-serial-sezon-7
+URL:https://kinovoice.com/en/coming-soon/uslovnyy-ment-serial-sezon-7/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=uslovnyy-ment-serial-sezo
+ n-7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Suspended Cop”\, season 7: episodes 21–24
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

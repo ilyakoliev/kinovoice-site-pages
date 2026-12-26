@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Война и мир»
+X-WR-CALNAME:«Война и мир»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:voyna-i-mir-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:«Война и мир» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/voyna-i-mir-2027/?utm_source=calendar&utm_medium=reminder&utm_campa
+ ign=voyna-i-mir-2027
+URL:https://kinovoice.com/coming-soon/voyna-i-mir-2027/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=voyna-i-mir-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Война и мир» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Тайны Нортумбрии»
+X-WR-CALNAME:«Тайны Нортумбрии»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tayny-nortumbrii-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:«Тайны Нортумбрии»: 8 серия
+DESCRIPTION:Где смотреть: BBC One\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/tayny-nortumbrii-serial/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=tayny-nortumbrii-serial
+URL:https://kinovoice.com/coming-soon/tayny-nortumbrii-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=tayny-nortumbrii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Тайны Нортумбрии»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

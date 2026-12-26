@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Big City Greens”\, season 5
+X-WR-CALNAME:“Big City Greens”\, season 5
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:semeyka-grin-v-gorode-serial-sezon-5-17@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:“Big City Greens”\, season 5: episodes 17–18
+DESCRIPTION:Where to watch: Disney Channel\nDates and details: https://kino
+ voice.com/en/coming-soon/semeyka-grin-v-gorode-serial-sezon-5/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=semeyka-grin-v-gorode-serial-sez
+ on-5
+URL:https://kinovoice.com/en/coming-soon/semeyka-grin-v-gorode-serial-sezon
+ -5/?utm_source=calendar&utm_medium=reminder&utm_campaign=semeyka-grin-v-go
+ rode-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Big City Greens”\, season 5: episodes 17–18
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

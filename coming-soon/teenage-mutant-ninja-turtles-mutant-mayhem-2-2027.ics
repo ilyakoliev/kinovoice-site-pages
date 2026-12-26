@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Черепашки-ниндзя: Погром мутантов 2»
+X-WR-CALNAME:«Черепашки-ниндзя: Погром мутанто
+ в 2»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:teenage-mutant-ninja-turtles-mutant-mayhem-2-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:«Черепашки-ниндзя: Погром мутантов 2
+ » — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/teenage-mutant-ninja-turtles-mutant-mayhem-2-2027/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=teenage-mutant-ninja-turtles-mutant-m
+ ayhem-2-2027
+URL:https://kinovoice.com/coming-soon/teenage-mutant-ninja-turtles-mutant-m
+ ayhem-2-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=teenage
+ -mutant-ninja-turtles-mutant-mayhem-2-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Черепашки-ниндзя: Погром мутанто
+ в 2» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

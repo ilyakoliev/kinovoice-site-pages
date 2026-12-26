@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Just Friends”
+X-WR-CALNAME:“Just Friends”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:drug-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:“Just Friends” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/drug-20
+ 27/?utm_source=calendar&utm_medium=reminder&utm_campaign=drug-2027
+URL:https://kinovoice.com/en/coming-soon/drug-2027/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=drug-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Just Friends” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

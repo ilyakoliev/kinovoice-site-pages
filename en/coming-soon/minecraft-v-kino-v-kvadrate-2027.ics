@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“A Minecraft Movie Squared”
+X-WR-CALNAME:“A Minecraft Movie Squared”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:minecraft-v-kino-v-kvadrate-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:“A Minecraft Movie Squared” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/minecra
+ ft-v-kino-v-kvadrate-2027/?utm_source=calendar&utm_medium=reminder&utm_cam
+ paign=minecraft-v-kino-v-kvadrate-2027
+URL:https://kinovoice.com/en/coming-soon/minecraft-v-kino-v-kvadrate-2027/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=minecraft-v-kino-v-kv
+ adrate-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“A Minecraft Movie Squared” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

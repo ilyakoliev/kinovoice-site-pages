@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Murder of JonBenét Ramsey”
+X-WR-CALNAME:“The Murder of JonBenét Ramsey”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-murder-of-jonbenet-ramsey-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:“The Murder of JonBenét Ramsey”: episodes 1–6
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/the-murder-of-jonbenet-ramsey-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=the-murder-of-jonbenet-ramsey-serial
+URL:https://kinovoice.com/en/coming-soon/the-murder-of-jonbenet-ramsey-seri
+ al/?utm_source=calendar&utm_medium=reminder&utm_campaign=the-murder-of-jon
+ benet-ramsey-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Murder of JonBenét Ramsey”: episodes 1–6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

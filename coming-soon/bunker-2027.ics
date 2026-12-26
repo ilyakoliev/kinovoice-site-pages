@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Бункер»
+X-WR-CALNAME:«Бункер»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bunker-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:«Бункер» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/bunker-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=b
+ unker-2027
+URL:https://kinovoice.com/coming-soon/bunker-2027/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=bunker-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Бункер» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

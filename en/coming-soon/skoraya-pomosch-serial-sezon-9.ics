@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Dr. Driver”\, season 9
+X-WR-CALNAME:“Dr. Driver”\, season 9
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:skoraya-pomosch-serial-sezon-9-19@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:“Dr. Driver”\, season 9: episodes 19–20
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/skoraya-pomosch-serial-sezon-9/?utm_source=calendar&utm_medi
+ um=reminder&utm_campaign=skoraya-pomosch-serial-sezon-9
+URL:https://kinovoice.com/en/coming-soon/skoraya-pomosch-serial-sezon-9/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=skoraya-pomosch-serial-
+ sezon-9
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dr. Driver”\, season 9: episodes 19–20
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

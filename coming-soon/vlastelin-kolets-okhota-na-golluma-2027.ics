@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Властелин колец: Охота на Голлума»
+X-WR-CALNAME:«Властелин колец: Охота на Голлум
+ а»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vlastelin-kolets-okhota-na-golluma-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:«Властелин колец: Охота на Голлума» 
+ — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/vlastelin-kolets-okhota-na-golluma-2027/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=vlastelin-kolets-okhota-na-golluma-2027
+URL:https://kinovoice.com/coming-soon/vlastelin-kolets-okhota-na-golluma-20
+ 27/?utm_source=calendar&utm_medium=reminder&utm_campaign=vlastelin-kolets-
+ okhota-na-golluma-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Властелин колец: Охота на Голлума
+ » — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

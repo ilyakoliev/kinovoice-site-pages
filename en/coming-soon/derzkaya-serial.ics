@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Derzkaya”
+X-WR-CALNAME:“Derzkaya”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:derzkaya-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“Derzkaya”: episodes 3–4
+DESCRIPTION:Where to watch: Smotrim\nDates and details: https://kinovoice.c
+ om/en/coming-soon/derzkaya-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=derzkaya-serial
+URL:https://kinovoice.com/en/coming-soon/derzkaya-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=derzkaya-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Derzkaya”: episodes 3–4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:derzkaya-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:“Derzkaya”: episodes 5–8
+DESCRIPTION:Where to watch: Smotrim\nDates and details: https://kinovoice.c
+ om/en/coming-soon/derzkaya-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=derzkaya-serial
+URL:https://kinovoice.com/en/coming-soon/derzkaya-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=derzkaya-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Derzkaya”: episodes 5–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:derzkaya-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:“Derzkaya”: episodes 9–12
+DESCRIPTION:Where to watch: Smotrim\nDates and details: https://kinovoice.c
+ om/en/coming-soon/derzkaya-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=derzkaya-serial
+URL:https://kinovoice.com/en/coming-soon/derzkaya-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=derzkaya-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Derzkaya”: episodes 9–12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:derzkaya-serial-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:“Derzkaya”: episodes 13–16
+DESCRIPTION:Where to watch: Smotrim\nDates and details: https://kinovoice.c
+ om/en/coming-soon/derzkaya-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=derzkaya-serial
+URL:https://kinovoice.com/en/coming-soon/derzkaya-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=derzkaya-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Derzkaya”: episodes 13–16
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Avengers: Secret Wars”
+X-WR-CALNAME:“Avengers: Secret Wars”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mstiteli-taynye-voyny-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:“Avengers: Secret Wars” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/mstitel
+ i-taynye-voyny-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=
+ mstiteli-taynye-voyny-2027
+URL:https://kinovoice.com/en/coming-soon/mstiteli-taynye-voyny-2027/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=mstiteli-taynye-voyny-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Avengers: Secret Wars” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,181 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Утреннее шоу»\, 5 сезон
+X-WR-CALNAME:«Утреннее шоу»\, 5 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:«Утреннее шоу»\, 5 сезон: 1–2 серии
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-se
+ zon-5
+URL:https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Утреннее шоу»\, 5 сезон: 1–2 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:«Утреннее шоу»\, 5 сезон: 3 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-se
+ zon-5
+URL:https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Утреннее шоу»\, 5 сезон: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:«Утреннее шоу»\, 5 сезон: 4 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-se
+ zon-5
+URL:https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Утреннее шоу»\, 5 сезон: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:«Утреннее шоу»\, 5 сезон: 5 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-se
+ zon-5
+URL:https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Утреннее шоу»\, 5 сезон: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:«Утреннее шоу»\, 5 сезон: 6 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-se
+ zon-5
+URL:https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Утреннее шоу»\, 5 сезон: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:«Утреннее шоу»\, 5 сезон: 7 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-se
+ zon-5
+URL:https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Утреннее шоу»\, 5 сезон: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:«Утреннее шоу»\, 5 сезон: 8 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-se
+ zon-5
+URL:https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Утреннее шоу»\, 5 сезон: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:«Утреннее шоу»\, 5 сезон: 9 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-se
+ zon-5
+URL:https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Утреннее шоу»\, 5 сезон: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:«Утреннее шоу»\, 5 сезон: 10 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-se
+ zon-5
+URL:https://kinovoice.com/coming-soon/utrennee-shou-serial-sezon-5/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Утреннее шоу»\, 5 сезон: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

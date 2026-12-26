@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Patrick Star Show”\, season 6
+X-WR-CALNAME:“The Patrick Star Show”\, season 6
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:shou-patrika-stara-serial-sezon-6-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:“The Patrick Star Show”\, season 6: episode 9
+DESCRIPTION:Where to watch: Nickelodeon\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/shou-patrika-stara-serial-sezon-6/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=shou-patrika-stara-serial-sezon-6
+URL:https://kinovoice.com/en/coming-soon/shou-patrika-stara-serial-sezon-6/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=shou-patrika-stara-s
+ erial-sezon-6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Patrick Star Show”\, season 6: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

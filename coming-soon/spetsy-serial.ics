@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Спецы»
+X-WR-CALNAME:«Спецы»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:spetsy-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:«Спецы»: 9–16 серии
+DESCRIPTION:Где смотреть: Wink\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/spetsy-serial/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=spetsy-serial
+URL:https://kinovoice.com/coming-soon/spetsy-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=spetsy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Спецы»: 9–16 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

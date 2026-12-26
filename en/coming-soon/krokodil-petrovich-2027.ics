@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Krokodil Petrovich”
+X-WR-CALNAME:“Krokodil Petrovich”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:krokodil-petrovich-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:“Krokodil Petrovich” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/krokodi
+ l-petrovich-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=kro
+ kodil-petrovich-2027
+URL:https://kinovoice.com/en/coming-soon/krokodil-petrovich-2027/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=krokodil-petrovich-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Krokodil Petrovich” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

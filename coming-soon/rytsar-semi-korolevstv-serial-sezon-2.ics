@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Рыцарь Семи Королевств»\, 2 сезон
+X-WR-CALNAME:«Рыцарь Семи Королевств»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rytsar-semi-korolevstv-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:«Рыцарь Семи Королевств»\, 2 сезон: 1 с
+ ерия
+DESCRIPTION:Где смотреть: HBO\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/rytsar-semi-korolevstv-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=rytsar-semi-korole
+ vstv-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/rytsar-semi-korolevstv-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=rytsar-semi-korolev
+ stv-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцарь Семи Королевств»\, 2 сезон: 
+ 1 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsar-semi-korolevstv-serial-sezon-2-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:«Рыцарь Семи Королевств»\, 2 сезон: 2 с
+ ерия
+DESCRIPTION:Где смотреть: HBO\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/rytsar-semi-korolevstv-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=rytsar-semi-korole
+ vstv-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/rytsar-semi-korolevstv-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=rytsar-semi-korolev
+ stv-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцарь Семи Королевств»\, 2 сезон: 
+ 2 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsar-semi-korolevstv-serial-sezon-2-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:«Рыцарь Семи Королевств»\, 2 сезон: 3 с
+ ерия
+DESCRIPTION:Где смотреть: HBO\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/rytsar-semi-korolevstv-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=rytsar-semi-korole
+ vstv-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/rytsar-semi-korolevstv-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=rytsar-semi-korolev
+ stv-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцарь Семи Королевств»\, 2 сезон: 
+ 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsar-semi-korolevstv-serial-sezon-2-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:«Рыцарь Семи Королевств»\, 2 сезон: 4 с
+ ерия
+DESCRIPTION:Где смотреть: HBO\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/rytsar-semi-korolevstv-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=rytsar-semi-korole
+ vstv-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/rytsar-semi-korolevstv-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=rytsar-semi-korolev
+ stv-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцарь Семи Королевств»\, 2 сезон: 
+ 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsar-semi-korolevstv-serial-sezon-2-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:«Рыцарь Семи Королевств»\, 2 сезон: 5 с
+ ерия
+DESCRIPTION:Где смотреть: HBO\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/rytsar-semi-korolevstv-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=rytsar-semi-korole
+ vstv-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/rytsar-semi-korolevstv-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=rytsar-semi-korolev
+ stv-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцарь Семи Королевств»\, 2 сезон: 
+ 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsar-semi-korolevstv-serial-sezon-2-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:«Рыцарь Семи Королевств»\, 2 сезон: 6 с
+ ерия
+DESCRIPTION:Где смотреть: HBO\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/rytsar-semi-korolevstv-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=rytsar-semi-korole
+ vstv-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/rytsar-semi-korolevstv-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=rytsar-semi-korolev
+ stv-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцарь Семи Королевств»\, 2 сезон: 
+ 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

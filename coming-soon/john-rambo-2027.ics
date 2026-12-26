@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«John Rambo»
+X-WR-CALNAME:«John Rambo»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:john-rambo-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:«John Rambo» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/john-rambo-2027/?utm_source=calendar&utm_medium=reminder&utm_campai
+ gn=john-rambo-2027
+URL:https://kinovoice.com/coming-soon/john-rambo-2027/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=john-rambo-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«John Rambo» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

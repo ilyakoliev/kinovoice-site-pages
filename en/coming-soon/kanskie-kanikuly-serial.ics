@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Cannes Holidays”
+X-WR-CALNAME:“Cannes Holidays”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kanskie-kanikuly-serial@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“Cannes Holidays” — premiere
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/kanskie-kanikuly-serial/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=kanskie-kanikuly-serial
+URL:https://kinovoice.com/en/coming-soon/kanskie-kanikuly-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=kanskie-kanikuly-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Cannes Holidays” — premiere
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

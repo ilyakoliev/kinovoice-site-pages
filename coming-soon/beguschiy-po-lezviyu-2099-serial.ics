@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Бегущий по лезвию 2099»
+X-WR-CALNAME:«Бегущий по лезвию 2099»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:beguschiy-po-lezviyu-2099-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:«Бегущий по лезвию 2099»: 1–8 серии
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/beguschiy-po-lezviyu-2099-se
+ rial/?utm_source=calendar&utm_medium=reminder&utm_campaign=beguschiy-po-le
+ zviyu-2099-serial
+URL:https://kinovoice.com/coming-soon/beguschiy-po-lezviyu-2099-serial/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=beguschiy-po-lezviyu-209
+ 9-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Бегущий по лезвию 2099»: 1–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

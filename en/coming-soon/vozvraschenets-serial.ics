@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Vozvrashchenets”
+X-WR-CALNAME:“Vozvrashchenets”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vozvraschenets-serial-15@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:“Vozvrashchenets”: episodes 15–16
+DESCRIPTION:Where to watch: TV-3\nDates and details: https://kinovoice.com/
+ en/coming-soon/vozvraschenets-serial/?utm_source=calendar&utm_medium=remin
+ der&utm_campaign=vozvraschenets-serial
+URL:https://kinovoice.com/en/coming-soon/vozvraschenets-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=vozvraschenets-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Vozvrashchenets”: episodes 15–16
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

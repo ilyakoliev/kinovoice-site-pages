@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Call the Midwife: Sisters in Arms»
+X-WR-CALNAME:«Call the Midwife: Sisters in Arms»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:call-the-midwife-sisters-in-arms-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:«Call the Midwife: Sisters in Arms»: 1 серия
+DESCRIPTION:Где смотреть: BBC One\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/call-the-midwife-sisters-in-arms
+ -serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=call-the-mid
+ wife-sisters-in-arms-serial
+URL:https://kinovoice.com/coming-soon/call-the-midwife-sisters-in-arms-seri
+ al/?utm_source=calendar&utm_medium=reminder&utm_campaign=call-the-midwife-
+ sisters-in-arms-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Call the Midwife: Sisters in Arms»: 1 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:call-the-midwife-sisters-in-arms-serial-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:«Call the Midwife: Sisters in Arms»: 2 серия
+DESCRIPTION:Где смотреть: BBC One\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/call-the-midwife-sisters-in-arms
+ -serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=call-the-mid
+ wife-sisters-in-arms-serial
+URL:https://kinovoice.com/coming-soon/call-the-midwife-sisters-in-arms-seri
+ al/?utm_source=calendar&utm_medium=reminder&utm_campaign=call-the-midwife-
+ sisters-in-arms-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Call the Midwife: Sisters in Arms»: 2 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:call-the-midwife-sisters-in-arms-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:«Call the Midwife: Sisters in Arms»: 3 серия
+DESCRIPTION:Где смотреть: BBC One\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/call-the-midwife-sisters-in-arms
+ -serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=call-the-mid
+ wife-sisters-in-arms-serial
+URL:https://kinovoice.com/coming-soon/call-the-midwife-sisters-in-arms-seri
+ al/?utm_source=calendar&utm_medium=reminder&utm_campaign=call-the-midwife-
+ sisters-in-arms-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Call the Midwife: Sisters in Arms»: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Бумажный тигр»
+X-WR-CALNAME:«Бумажный тигр»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bumazhnyy-tigr-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:«Бумажный тигр» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/bumazhnyy-tigr-2026/?utm_source=calendar&utm_medium=reminder&utm_ca
+ mpaign=bumazhnyy-tigr-2026
+URL:https://kinovoice.com/coming-soon/bumazhnyy-tigr-2026/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=bumazhnyy-tigr-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Бумажный тигр» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

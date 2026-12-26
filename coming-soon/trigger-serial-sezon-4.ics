@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Триггер»\, 4 сезон
+X-WR-CALNAME:«Триггер»\, 4 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:trigger-serial-sezon-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:«Триггер»\, 4 сезон — премьера
+DESCRIPTION:Где смотреть: Кинопоиск\nДаты и под
+ робности: https://kinovoice.com/coming-soon/trigger-serial-sezon-4
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=trigger-serial-sezo
+ n-4
+URL:https://kinovoice.com/coming-soon/trigger-serial-sezon-4/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=trigger-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Триггер»\, 4 сезон — премьера
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Опасный человек»
+X-WR-CALNAME:«Опасный человек»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:razyskivaemyy-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:«Опасный человек»: 1–2 серии
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/razyskivaemyy-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+URL:https://kinovoice.com/coming-soon/razyskivaemyy-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Опасный человек»: 1–2 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:razyskivaemyy-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:«Опасный человек»: 3 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/razyskivaemyy-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+URL:https://kinovoice.com/coming-soon/razyskivaemyy-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Опасный человек»: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:razyskivaemyy-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:«Опасный человек»: 4 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/razyskivaemyy-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+URL:https://kinovoice.com/coming-soon/razyskivaemyy-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Опасный человек»: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:razyskivaemyy-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:«Опасный человек»: 5 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/razyskivaemyy-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+URL:https://kinovoice.com/coming-soon/razyskivaemyy-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Опасный человек»: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:razyskivaemyy-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:«Опасный человек»: 6 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/razyskivaemyy-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+URL:https://kinovoice.com/coming-soon/razyskivaemyy-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Опасный человек»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:razyskivaemyy-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:«Опасный человек»: 7 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/razyskivaemyy-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+URL:https://kinovoice.com/coming-soon/razyskivaemyy-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Опасный человек»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:razyskivaemyy-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:«Опасный человек»: 8 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/razyskivaemyy-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+URL:https://kinovoice.com/coming-soon/razyskivaemyy-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Опасный человек»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

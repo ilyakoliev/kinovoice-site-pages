@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Who the Hell Is Hamish?”
+X-WR-CALNAME:“Who the Hell Is Hamish?”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:who-the-hell-is-hamish-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:“Who the Hell Is Hamish?”: episodes 1–6
+DESCRIPTION:Where to watch: Paramount+\nDates and details: https://kinovoic
+ e.com/en/coming-soon/who-the-hell-is-hamish-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=who-the-hell-is-hamish-serial
+URL:https://kinovoice.com/en/coming-soon/who-the-hell-is-hamish-serial/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=who-the-hell-is-hamish-s
+ erial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Who the Hell Is Hamish?”: episodes 1–6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

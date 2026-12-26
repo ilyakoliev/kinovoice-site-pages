@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Ahsoka”\, season 2
+X-WR-CALNAME:“Ahsoka”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:asoka-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:“Ahsoka”\, season 2: episode 1
+DESCRIPTION:Where to watch: Disney+\nDates and details: https://kinovoice.c
+ om/en/coming-soon/asoka-serial-sezon-2/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=asoka-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/asoka-serial-sezon-2/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=asoka-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ahsoka”\, season 2: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asoka-serial-sezon-2-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:“Ahsoka”\, season 2: episode 2
+DESCRIPTION:Where to watch: Disney+\nDates and details: https://kinovoice.c
+ om/en/coming-soon/asoka-serial-sezon-2/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=asoka-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/asoka-serial-sezon-2/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=asoka-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ahsoka”\, season 2: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

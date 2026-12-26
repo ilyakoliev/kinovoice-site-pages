@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Друг»
+X-WR-CALNAME:«Друг»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:drug-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:«Друг» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/drug-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=dru
+ g-2027
+URL:https://kinovoice.com/coming-soon/drug-2027/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=drug-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Друг» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

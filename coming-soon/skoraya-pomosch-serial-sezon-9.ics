@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Скорая помощь»\, 9 сезон
+X-WR-CALNAME:«Скорая помощь»\, 9 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:skoraya-pomosch-serial-sezon-9-19@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:«Скорая помощь»\, 9 сезон: 19–20 серии
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/skoraya-pomosch-serial-sezon-9/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=skoraya-pomosch-serial-
+ sezon-9
+URL:https://kinovoice.com/coming-soon/skoraya-pomosch-serial-sezon-9/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=skoraya-pomosch-serial-sez
+ on-9
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Скорая помощь»\, 9 сезон: 19–20 сери
+ и
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

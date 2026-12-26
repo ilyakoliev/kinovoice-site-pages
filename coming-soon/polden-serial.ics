@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Полдень»
+X-WR-CALNAME:«Полдень»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:polden-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:«Полдень»: 6 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/polden-serial/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=polden-serial
+URL:https://kinovoice.com/coming-soon/polden-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=polden-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Полдень»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

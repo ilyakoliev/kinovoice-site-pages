@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Жёны на охоте»\, 2 сезон
+X-WR-CALNAME:«Жёны на охоте»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zhyony-na-okhote-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:«Жёны на охоте»\, 2 сезон: 1–8 серии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/zhyony-na-okhote-serial-sezon-2/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=zhyony-na-okhote-ser
+ ial-sezon-2
+URL:https://kinovoice.com/coming-soon/zhyony-na-okhote-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=zhyony-na-okhote-serial-s
+ ezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Жёны на охоте»\, 2 сезон: 1–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

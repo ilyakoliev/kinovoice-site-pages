@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Primetime”
+X-WR-CALNAME:“Primetime”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:praym-taym-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:“Primetime” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/praym-t
+ aym-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=praym-taym-
+ 2026
+URL:https://kinovoice.com/en/coming-soon/praym-taym-2026/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=praym-taym-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Primetime” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

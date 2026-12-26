@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Oswald”
+X-WR-CALNAME:“Oswald”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:oswald-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:“Oswald”: episodes 1–3
+DESCRIPTION:Where to watch: Disney+\nDates and details: https://kinovoice.c
+ om/en/coming-soon/oswald-serial/?utm_source=calendar&utm_medium=reminder&u
+ tm_campaign=oswald-serial
+URL:https://kinovoice.com/en/coming-soon/oswald-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=oswald-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Oswald”: episodes 1–3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

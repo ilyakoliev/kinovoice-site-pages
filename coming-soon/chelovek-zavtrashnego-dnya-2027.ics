@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Человек завтрашнего дня»
+X-WR-CALNAME:«Человек завтрашнего дня»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:chelovek-zavtrashnego-dnya-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:«Человек завтрашнего дня» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/chelovek-zavtrashnego-dnya-2027/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=chelovek-zavtrashnego-dnya-2027
+URL:https://kinovoice.com/coming-soon/chelovek-zavtrashnego-dnya-2027/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=chelovek-zavtrashnego-dny
+ a-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Человек завтрашнего дня» — в кин
+ о
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

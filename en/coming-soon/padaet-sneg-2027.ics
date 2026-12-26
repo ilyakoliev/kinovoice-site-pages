@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“When The Snow Falls”
+X-WR-CALNAME:“When The Snow Falls”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:padaet-sneg-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:“When The Snow Falls” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/padaet-
+ sneg-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=padaet-sne
+ g-2027
+URL:https://kinovoice.com/en/coming-soon/padaet-sneg-2027/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=padaet-sneg-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“When The Snow Falls” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

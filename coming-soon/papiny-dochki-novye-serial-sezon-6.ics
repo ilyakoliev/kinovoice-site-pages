@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Папины дочки. Новые»\, 6 сезон
+X-WR-CALNAME:«Папины дочки. Новые»\, 6 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:papiny-dochki-novye-serial-sezon-6-19@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:«Папины дочки. Новые»\, 6 сезон: 19–20 с
+ ерии
+DESCRIPTION:Где смотреть: СТС\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/papiny-dochki-novye-serial-sezon-6
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=papiny-dochki-novye
+ -serial-sezon-6
+URL:https://kinovoice.com/coming-soon/papiny-dochki-novye-serial-sezon-6/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=papiny-dochki-novye-se
+ rial-sezon-6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Папины дочки. Новые»\, 6 сезон: 19–20
+  серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

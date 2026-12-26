@@ -1,0 +1,172 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Grim Lover”
+X-WR-CALNAME:“The Grim Lover”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-grim-lover-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:“The Grim Lover”: episode 5
+DESCRIPTION:Where to watch: ONE 31\nDates and details: https://kinovoice.co
+ m/en/coming-soon/the-grim-lover-serial/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/en/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Grim Lover”: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:“The Grim Lover”: episode 6
+DESCRIPTION:Where to watch: ONE 31\nDates and details: https://kinovoice.co
+ m/en/coming-soon/the-grim-lover-serial/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/en/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Grim Lover”: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:“The Grim Lover”: episode 7
+DESCRIPTION:Where to watch: ONE 31\nDates and details: https://kinovoice.co
+ m/en/coming-soon/the-grim-lover-serial/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/en/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Grim Lover”: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:“The Grim Lover”: episode 8
+DESCRIPTION:Where to watch: ONE 31\nDates and details: https://kinovoice.co
+ m/en/coming-soon/the-grim-lover-serial/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/en/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Grim Lover”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:“The Grim Lover”: episode 9
+DESCRIPTION:Where to watch: ONE 31\nDates and details: https://kinovoice.co
+ m/en/coming-soon/the-grim-lover-serial/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/en/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Grim Lover”: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:“The Grim Lover”: episode 10
+DESCRIPTION:Where to watch: ONE 31\nDates and details: https://kinovoice.co
+ m/en/coming-soon/the-grim-lover-serial/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/en/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Grim Lover”: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:“The Grim Lover”: episode 11
+DESCRIPTION:Where to watch: ONE 31\nDates and details: https://kinovoice.co
+ m/en/coming-soon/the-grim-lover-serial/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/en/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Grim Lover”: episode 11
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:“The Grim Lover”: episode 12
+DESCRIPTION:Where to watch: ONE 31\nDates and details: https://kinovoice.co
+ m/en/coming-soon/the-grim-lover-serial/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/en/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Grim Lover”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:“The Grim Lover”: episode 13
+DESCRIPTION:Where to watch: ONE 31\nDates and details: https://kinovoice.co
+ m/en/coming-soon/the-grim-lover-serial/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/en/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Grim Lover”: episode 13
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

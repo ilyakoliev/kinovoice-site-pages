@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Slayground”
+X-WR-CALNAME:“Slayground”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sleygraund-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:“Slayground” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/sleygra
+ und-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=sleygraund-
+ 2027
+URL:https://kinovoice.com/en/coming-soon/sleygraund-2027/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=sleygraund-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Slayground” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

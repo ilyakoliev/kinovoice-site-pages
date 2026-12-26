@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Премия центра Кеннеди»\, 49 сезон
+X-WR-CALNAME:«Премия центра Кеннеди»\, 49 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:premiya-tsentra-kennedi-serial-sezon-49@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:«Премия центра Кеннеди»\, 49 сезон — п
+ ремьера
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/premiya-tsentra-kennedi-serial-sezon
+ -49/?utm_source=calendar&utm_medium=reminder&utm_campaign=premiya-tsentra-
+ kennedi-serial-sezon-49
+URL:https://kinovoice.com/coming-soon/premiya-tsentra-kennedi-serial-sezon-
+ 49/?utm_source=calendar&utm_medium=reminder&utm_campaign=premiya-tsentra-k
+ ennedi-serial-sezon-49
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Премия центра Кеннеди»\, 49 сезон 
+ — премьера
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

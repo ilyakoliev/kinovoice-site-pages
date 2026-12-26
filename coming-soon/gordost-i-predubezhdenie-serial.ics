@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Гордость и предубеждение»
+X-WR-CALNAME:«Гордость и предубеждение»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gordost-i-predubezhdenie-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:«Гордость и предубеждение»: 1–6 сери
+ и
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/gordost-i-predubezhdenie-serial/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=gordost-i-predubezhd
+ enie-serial
+URL:https://kinovoice.com/coming-soon/gordost-i-predubezhdenie-serial/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=gordost-i-predubezhdenie-
+ serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Гордость и предубеждение»: 1–6 се
+ рии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

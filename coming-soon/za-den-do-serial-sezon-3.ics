@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«За день до...»\, 3 сезон
+X-WR-CALNAME:«За день до...»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:za-den-do-serial-sezon-3-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:«За день до...»\, 3 сезон: 1–4 серии
+DESCRIPTION:Где смотреть: YouTube\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/za-den-do-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=za-den-do-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/za-den-do-serial-sezon-3/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=za-den-do-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«За день до...»\, 3 сезон: 1–4 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

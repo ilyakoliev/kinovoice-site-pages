@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Дни Сакамото»\, 2 сезон
+X-WR-CALNAME:«Дни Сакамото»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dni-sakamoto-serial-sezon-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:«Дни Сакамото»\, 2 сезон — премьера
+DESCRIPTION:Где смотреть: TV Tokyo\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/dni-sakamoto-serial-sezon-2/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=dni-sakamoto-serial-sezo
+ n-2
+URL:https://kinovoice.com/coming-soon/dni-sakamoto-serial-sezon-2/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=dni-sakamoto-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Дни Сакамото»\, 2 сезон — премьера
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

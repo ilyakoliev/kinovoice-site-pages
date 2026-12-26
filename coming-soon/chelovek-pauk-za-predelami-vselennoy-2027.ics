@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Человек-паук: За пределами вселенных
+ »
+X-WR-CALNAME:«Человек-паук: За пределами вселе
+ нных»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:chelovek-pauk-za-predelami-vselennoy-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:«Человек-паук: За пределами вселенны
+ х» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/chelovek-pauk-za-predelami-vselennoy-2027/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=chelovek-pauk-za-predelami-vselennoy-2027
+URL:https://kinovoice.com/coming-soon/chelovek-pauk-za-predelami-vselennoy-
+ 2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=chelovek-pauk-z
+ a-predelami-vselennoy-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Человек-паук: За пределами вселен
+ ных» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

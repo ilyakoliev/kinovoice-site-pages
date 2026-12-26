@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Шоу Патрика Стара»\, 6 сезон
+X-WR-CALNAME:«Шоу Патрика Стара»\, 6 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:shou-patrika-stara-serial-sezon-6-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:«Шоу Патрика Стара»\, 6 сезон: 9 серия
+DESCRIPTION:Где смотреть: Nickelodeon\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/shou-patrika-stara-serial-se
+ zon-6/?utm_source=calendar&utm_medium=reminder&utm_campaign=shou-patrika-s
+ tara-serial-sezon-6
+URL:https://kinovoice.com/coming-soon/shou-patrika-stara-serial-sezon-6/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=shou-patrika-stara-seri
+ al-sezon-6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Шоу Патрика Стара»\, 6 сезон: 9 сери
+ я
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

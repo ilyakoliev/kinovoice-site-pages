@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Вервульф»
+X-WR-CALNAME:«Вервульф»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vervulf-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:«Вервульф» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/vervulf-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=
+ vervulf-2026
+URL:https://kinovoice.com/coming-soon/vervulf-2026/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=vervulf-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Вервульф» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

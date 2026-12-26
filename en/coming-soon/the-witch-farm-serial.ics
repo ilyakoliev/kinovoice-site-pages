@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Witch Farm”
+X-WR-CALNAME:“The Witch Farm”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-witch-farm-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:“The Witch Farm”: episode 4
+DESCRIPTION:Where to watch: BBC One\nDates and details: https://kinovoice.c
+ om/en/coming-soon/the-witch-farm-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=the-witch-farm-serial
+URL:https://kinovoice.com/en/coming-soon/the-witch-farm-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-witch-farm-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Witch Farm”: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Altruists”
+X-WR-CALNAME:“The Altruists”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:altruisty-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:“The Altruists”: episodes 1–8
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/altruisty-serial/?utm_source=calendar&utm_medium=reminde
+ r&utm_campaign=altruisty-serial
+URL:https://kinovoice.com/en/coming-soon/altruisty-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=altruisty-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Altruists”: episodes 1–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

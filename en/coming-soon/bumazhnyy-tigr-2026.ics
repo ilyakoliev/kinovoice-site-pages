@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Paper Tiger”
+X-WR-CALNAME:“Paper Tiger”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bumazhnyy-tigr-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:“Paper Tiger” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/bumazhn
+ yy-tigr-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=bumazhn
+ yy-tigr-2026
+URL:https://kinovoice.com/en/coming-soon/bumazhnyy-tigr-2026/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=bumazhnyy-tigr-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Paper Tiger” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,262 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Рыцари магии»
+X-WR-CALNAME:«Рыцари магии»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rytsari-magii-serial-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:«Рыцари магии»: 11 серия
+DESCRIPTION:Где смотреть: TV Asahi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+URL:https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцари магии»: 11 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsari-magii-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:«Рыцари магии»: 12 серия
+DESCRIPTION:Где смотреть: TV Asahi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+URL:https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцари магии»: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsari-magii-serial-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:«Рыцари магии»: 13 серия
+DESCRIPTION:Где смотреть: TV Asahi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+URL:https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцари магии»: 13 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsari-magii-serial-14@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:«Рыцари магии»: 14 серия
+DESCRIPTION:Где смотреть: TV Asahi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+URL:https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцари магии»: 14 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsari-magii-serial-15@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:«Рыцари магии»: 15 серия
+DESCRIPTION:Где смотреть: TV Asahi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+URL:https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцари магии»: 15 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsari-magii-serial-16@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:«Рыцари магии»: 16 серия
+DESCRIPTION:Где смотреть: TV Asahi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+URL:https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцари магии»: 16 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsari-magii-serial-17@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:«Рыцари магии»: 17 серия
+DESCRIPTION:Где смотреть: TV Asahi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+URL:https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцари магии»: 17 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsari-magii-serial-18@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:«Рыцари магии»: 18 серия
+DESCRIPTION:Где смотреть: TV Asahi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+URL:https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцари магии»: 18 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsari-magii-serial-19@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:«Рыцари магии»: 19 серия
+DESCRIPTION:Где смотреть: TV Asahi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+URL:https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцари магии»: 19 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsari-magii-serial-20@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:«Рыцари магии»: 20 серия
+DESCRIPTION:Где смотреть: TV Asahi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+URL:https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцари магии»: 20 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsari-magii-serial-21@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:«Рыцари магии»: 21 серия
+DESCRIPTION:Где смотреть: TV Asahi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+URL:https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцари магии»: 21 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsari-magii-serial-22@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:«Рыцари магии»: 22 серия
+DESCRIPTION:Где смотреть: TV Asahi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+URL:https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцари магии»: 22 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsari-magii-serial-23@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:«Рыцари магии»: 23 серия
+DESCRIPTION:Где смотреть: TV Asahi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+URL:https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцари магии»: 23 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rytsari-magii-serial-24@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:«Рыцари магии»: 24 серия
+DESCRIPTION:Где смотреть: TV Asahi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+URL:https://kinovoice.com/coming-soon/rytsari-magii-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=rytsari-magii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рыцари магии»: 24 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

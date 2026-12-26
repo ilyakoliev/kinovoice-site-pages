@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Лучшие блинчики в округе»
+X-WR-CALNAME:«Лучшие блинчики в округе»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:luchshie-blinchiki-v-okruge-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:«Лучшие блинчики в округе» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/luchshie-blinchiki-v-okruge-2027/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=luchshie-blinchiki-v-okruge-2027
+URL:https://kinovoice.com/coming-soon/luchshie-blinchiki-v-okruge-2027/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=luchshie-blinchiki-v-okr
+ uge-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Лучшие блинчики в округе» — в кин
+ о
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

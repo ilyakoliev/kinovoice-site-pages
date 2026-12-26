@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Mighty Nein”\, season 2
+X-WR-CALNAME:“The Mighty Nein”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:moguchaya-devyatka-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:“The Mighty Nein”\, season 2: episodes 1–8
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/moguchaya-devyatka-serial-sezon-2/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=moguchaya-devyatka-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/moguchaya-devyatka-serial-sezon-2/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=moguchaya-devyatka-s
+ erial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Mighty Nein”\, season 2: episodes 1–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

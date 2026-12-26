@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Lonely Snow Widow and the Cursed Ring”
+X-WR-CALNAME:“The Lonely Snow Widow and the Cursed Ring”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:neumeyuschaya-obschatsya-vdova-yuki-onna-i-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:“The Lonely Snow Widow and the Cursed Ring”: episode 8
+DESCRIPTION:Where to watch: BS11\nDates and details: https://kinovoice.com/
+ en/coming-soon/neumeyuschaya-obschatsya-vdova-yuki-onna-i-serial/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=neumeyuschaya-obschatsya-vdov
+ a-yuki-onna-i-serial
+URL:https://kinovoice.com/en/coming-soon/neumeyuschaya-obschatsya-vdova-yuk
+ i-onna-i-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=neum
+ eyuschaya-obschatsya-vdova-yuki-onna-i-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Lonely Snow Widow and the Cursed Ring”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

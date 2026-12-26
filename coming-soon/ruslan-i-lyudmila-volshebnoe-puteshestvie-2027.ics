@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Руслан и Людмила. Волшебное путешест
+ вие»
+X-WR-CALNAME:«Руслан и Людмила. Волшебное путе
+ шествие»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ruslan-i-lyudmila-volshebnoe-puteshestvie-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:«Руслан и Людмила. Волшебное путешес
+ твие» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/ruslan-i-lyudmila-volshebnoe-puteshestvie-2027/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=ruslan-i-lyudmila-volshebnoe-puteshestvi
+ e-2027
+URL:https://kinovoice.com/coming-soon/ruslan-i-lyudmila-volshebnoe-puteshes
+ tvie-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=ruslan-i-l
+ yudmila-volshebnoe-puteshestvie-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Руслан и Людмила. Волшебное путеш
+ ествие» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

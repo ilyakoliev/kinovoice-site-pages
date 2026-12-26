@@ -1,0 +1,181 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Morning Show”\, season 5
+X-WR-CALNAME:“The Morning Show”\, season 5
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:“The Morning Show”\, season 5: episodes 1–2
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_source=calendar&utm_m
+ edium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezo
+ n-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Morning Show”\, season 5: episodes 1–2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:“The Morning Show”\, season 5: episode 3
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_source=calendar&utm_m
+ edium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezo
+ n-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Morning Show”\, season 5: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:“The Morning Show”\, season 5: episode 4
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_source=calendar&utm_m
+ edium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezo
+ n-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Morning Show”\, season 5: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:“The Morning Show”\, season 5: episode 5
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_source=calendar&utm_m
+ edium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezo
+ n-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Morning Show”\, season 5: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:“The Morning Show”\, season 5: episode 6
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_source=calendar&utm_m
+ edium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezo
+ n-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Morning Show”\, season 5: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:“The Morning Show”\, season 5: episode 7
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_source=calendar&utm_m
+ edium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezo
+ n-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Morning Show”\, season 5: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:“The Morning Show”\, season 5: episode 8
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_source=calendar&utm_m
+ edium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezo
+ n-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Morning Show”\, season 5: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:“The Morning Show”\, season 5: episode 9
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_source=calendar&utm_m
+ edium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezo
+ n-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Morning Show”\, season 5: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utrennee-shou-serial-sezon-5-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:“The Morning Show”\, season 5: episode 10
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_source=calendar&utm_m
+ edium=reminder&utm_campaign=utrennee-shou-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/utrennee-shou-serial-sezon-5/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=utrennee-shou-serial-sezo
+ n-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Morning Show”\, season 5: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Чужестранка: Кровь от крови моей»\, 2 с
+ езон
+X-WR-CALNAME:«Чужестранка: Кровь от крови моей
+ »\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:chuzhestranka-krov-ot-krovi-moey-serial-sezon-2-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:«Чужестранка: Кровь от крови моей»\, 2
+  сезон: 10 серия
+DESCRIPTION:Где смотреть: STARZ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/chuzhestranka-krov-ot-krovi-moey-s
+ erial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=chuzhe
+ stranka-krov-ot-krovi-moey-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/chuzhestranka-krov-ot-krovi-moey-seri
+ al-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=chuzhestr
+ anka-krov-ot-krovi-moey-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Чужестранка: Кровь от крови моей»
+ \, 2 сезон: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

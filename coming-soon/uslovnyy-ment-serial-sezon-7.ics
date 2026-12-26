@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Условный мент»\, 7 сезон
+X-WR-CALNAME:«Условный мент»\, 7 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:uslovnyy-ment-serial-sezon-7-21@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:«Условный мент»\, 7 сезон: 21–24 серии
+DESCRIPTION:Где смотреть: Пятый канал\nДаты и п
+ одробности: https://kinovoice.com/coming-soon/uslovnyy-ment-seri
+ al-sezon-7/?utm_source=calendar&utm_medium=reminder&utm_campaign=uslovnyy-
+ ment-serial-sezon-7
+URL:https://kinovoice.com/coming-soon/uslovnyy-ment-serial-sezon-7/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=uslovnyy-ment-serial-sezon-7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Условный мент»\, 7 сезон: 21–24 сери
+ и
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

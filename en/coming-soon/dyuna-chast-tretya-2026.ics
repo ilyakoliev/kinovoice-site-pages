@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Dune: Part Three”
+X-WR-CALNAME:“Dune: Part Three”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dyuna-chast-tretya-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:“Dune: Part Three” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/dyuna-c
+ hast-tretya-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=dyu
+ na-chast-tretya-2026
+URL:https://kinovoice.com/en/coming-soon/dyuna-chast-tretya-2026/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=dyuna-chast-tretya-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dune: Part Three” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

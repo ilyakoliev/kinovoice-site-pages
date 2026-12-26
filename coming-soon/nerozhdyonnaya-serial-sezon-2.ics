@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Нерождённая»\, 2 сезон
+X-WR-CALNAME:«Нерождённая»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nerozhdyonnaya-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:«Нерождённая»\, 2 сезон: 1–4 серии
+DESCRIPTION:Где смотреть: ТВ-3\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/nerozhdyonnaya-serial-sezon-2/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=nerozhdyonnaya-serial-se
+ zon-2
+URL:https://kinovoice.com/coming-soon/nerozhdyonnaya-serial-sezon-2/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=nerozhdyonnaya-serial-sezon
+ -2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Нерождённая»\, 2 сезон: 1–4 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

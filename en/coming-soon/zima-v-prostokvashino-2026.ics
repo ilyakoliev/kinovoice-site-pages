@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Winter in Prostokvashino”
+X-WR-CALNAME:“Winter in Prostokvashino”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zima-v-prostokvashino-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:“Winter in Prostokvashino” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/zima-v-
+ prostokvashino-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=
+ zima-v-prostokvashino-2026
+URL:https://kinovoice.com/en/coming-soon/zima-v-prostokvashino-2026/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zima-v-prostokvashino-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Winter in Prostokvashino” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

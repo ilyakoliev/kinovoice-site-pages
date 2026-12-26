@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Unaccustomed Earth”
+X-WR-CALNAME:“Unaccustomed Earth”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:na-novoy-zemle-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:“Unaccustomed Earth”: episodes 1–8
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/na-novoy-zemle-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=na-novoy-zemle-serial
+URL:https://kinovoice.com/en/coming-soon/na-novoy-zemle-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=na-novoy-zemle-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Unaccustomed Earth”: episodes 1–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

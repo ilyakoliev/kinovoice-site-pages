@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Док»\, 3 сезон
+X-WR-CALNAME:«Док»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dok-serial-sezon-3-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:«Док»\, 3 сезон: 10 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/dok-serial-sezon-3/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=dok-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/dok-serial-sezon-3/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=dok-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Док»\, 3 сезон: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dok-serial-sezon-3-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:«Док»\, 3 сезон: 11 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/dok-serial-sezon-3/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=dok-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/dok-serial-sezon-3/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=dok-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Док»\, 3 сезон: 11 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Волшебная лампа»
+X-WR-CALNAME:«Волшебная лампа»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:volshebnaya-lampa-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:«Волшебная лампа» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/volshebnaya-lampa-2027/?utm_source=calendar&utm_medium=reminder&utm
+ _campaign=volshebnaya-lampa-2027
+URL:https://kinovoice.com/coming-soon/volshebnaya-lampa-2027/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=volshebnaya-lampa-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Волшебная лампа» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

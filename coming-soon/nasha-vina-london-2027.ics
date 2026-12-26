@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Наша вина: Лондон»
+X-WR-CALNAME:«Наша вина: Лондон»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nasha-vina-london-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:«Наша вина: Лондон» — на Prime Video
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/nasha-vina-london-2027/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=nasha-vina-london-2027
+URL:https://kinovoice.com/coming-soon/nasha-vina-london-2027/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=nasha-vina-london-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Наша вина: Лондон» — на Prime Video
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

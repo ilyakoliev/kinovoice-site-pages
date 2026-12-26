@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Летние каникулы»
+X-WR-CALNAME:«Летние каникулы»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:letnie-kanikuly-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:«Летние каникулы»: 10 серия
+DESCRIPTION:Где смотреть: Lifetime\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/letnie-kanikuly-serial/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=letnie-kanikuly-serial
+URL:https://kinovoice.com/coming-soon/letnie-kanikuly-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=letnie-kanikuly-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Летние каникулы»: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

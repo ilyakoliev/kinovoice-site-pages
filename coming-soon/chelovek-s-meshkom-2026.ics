@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Человек с мешком»
+X-WR-CALNAME:«Человек с мешком»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:chelovek-s-meshkom-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:«Человек с мешком» — онлайн
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/chelovek-s-meshkom-2026/?utm_source=calendar&utm_medium=reminder&ut
+ m_campaign=chelovek-s-meshkom-2026
+URL:https://kinovoice.com/coming-soon/chelovek-s-meshkom-2026/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=chelovek-s-meshkom-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Человек с мешком» — онлайн
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

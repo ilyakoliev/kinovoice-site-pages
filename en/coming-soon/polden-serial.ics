@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Midday”
+X-WR-CALNAME:“Midday”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:polden-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:“Midday”: episode 6
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/polden-serial/?utm_source=calendar&utm_medium=reminder&utm_
+ campaign=polden-serial
+URL:https://kinovoice.com/en/coming-soon/polden-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=polden-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Midday”: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

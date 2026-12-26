@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Hunger Games: Sunrise on the Reaping”
+X-WR-CALNAME:“The Hunger Games: Sunrise on the Reaping”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:golodnye-igry-rassvet-zhatvy-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:“The Hunger Games: Sunrise on the Reaping” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/golodny
+ e-igry-rassvet-zhatvy-2026/?utm_source=calendar&utm_medium=reminder&utm_ca
+ mpaign=golodnye-igry-rassvet-zhatvy-2026
+URL:https://kinovoice.com/en/coming-soon/golodnye-igry-rassvet-zhatvy-2026/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=golodnye-igry-rassve
+ t-zhatvy-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Hunger Games: Sunrise on the Reaping” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

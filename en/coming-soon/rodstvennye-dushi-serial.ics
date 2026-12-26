@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Kindred Spirits”
+X-WR-CALNAME:“Kindred Spirits”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rodstvennye-dushi-serial-15@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:“Kindred Spirits”: episodes 15–16
+DESCRIPTION:Where to watch: STS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/rodstvennye-dushi-serial/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=rodstvennye-dushi-serial
+URL:https://kinovoice.com/en/coming-soon/rodstvennye-dushi-serial/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=rodstvennye-dushi-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Kindred Spirits”: episodes 15–16
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

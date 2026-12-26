@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Merry Berry Love”
+X-WR-CALNAME:“Merry Berry Love”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:yagodnaya-lyubov-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:“Merry Berry Love”: episode 10
+DESCRIPTION:Where to watch: Nippon TV\nDates and details: https://kinovoice
+ .com/en/coming-soon/yagodnaya-lyubov-serial/?utm_source=calendar&utm_mediu
+ m=reminder&utm_campaign=yagodnaya-lyubov-serial
+URL:https://kinovoice.com/en/coming-soon/yagodnaya-lyubov-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=yagodnaya-lyubov-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Merry Berry Love”: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

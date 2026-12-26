@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Начальная школа „Эбботт“»\, 6 сезон
+X-WR-CALNAME:«Начальная школа „Эбботт“»\, 6 се
+ зон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nachalnaya-shkola-ebbott-serial-sezon-6-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:«Начальная школа „Эбботт“»\, 6 сезон
+ : 9 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/nachalnaya-shkola-ebbott-serial-sezo
+ n-6/?utm_source=calendar&utm_medium=reminder&utm_campaign=nachalnaya-shkol
+ a-ebbott-serial-sezon-6
+URL:https://kinovoice.com/coming-soon/nachalnaya-shkola-ebbott-serial-sezon
+ -6/?utm_source=calendar&utm_medium=reminder&utm_campaign=nachalnaya-shkola
+ -ebbott-serial-sezon-6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Начальная школа „Эбботт“»\, 6 сез
+ он: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

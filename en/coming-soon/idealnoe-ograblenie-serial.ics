@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Idealnoye ogrableniye”
+X-WR-CALNAME:“Idealnoye ogrableniye”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:idealnoe-ograblenie-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:“Idealnoye ogrableniye”: episode 10
+DESCRIPTION:Where to watch: TNT\nDates and details: https://kinovoice.com/e
+ n/coming-soon/idealnoe-ograblenie-serial/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=idealnoe-ograblenie-serial
+URL:https://kinovoice.com/en/coming-soon/idealnoe-ograblenie-serial/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=idealnoe-ograblenie-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Idealnoye ogrableniye”: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

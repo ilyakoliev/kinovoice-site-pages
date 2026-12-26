@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Понаехавшие»
+X-WR-CALNAME:«Понаехавшие»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ponaekhavshie-serial-15@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:«Понаехавшие»: 15–16 серии
+DESCRIPTION:Где смотреть: СТС\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/ponaekhavshie-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=ponaekhavshie-serial
+URL:https://kinovoice.com/coming-soon/ponaekhavshie-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=ponaekhavshie-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Понаехавшие»: 15–16 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Первый брак Джорджи и Мэнди»\, 3 сезон
+X-WR-CALNAME:«Первый брак Джорджи и Мэнди»\, 3 с
+ езон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pervyy-brak-dzhordzhi-i-mendi-serial-sezon-3-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:«Первый брак Джорджи и Мэнди»\, 3 сезо
+ н: 10–11 серии
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/pervyy-brak-dzhordzhi-i-mendi-serial
+ -sezon-3/?utm_source=calendar&utm_medium=reminder&utm_campaign=pervyy-brak
+ -dzhordzhi-i-mendi-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/pervyy-brak-dzhordzhi-i-mendi-serial-
+ sezon-3/?utm_source=calendar&utm_medium=reminder&utm_campaign=pervyy-brak-
+ dzhordzhi-i-mendi-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Первый брак Джорджи и Мэнди»\, 3 се
+ зон: 10–11 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

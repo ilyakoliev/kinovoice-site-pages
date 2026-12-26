@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Взрослые под присмотром»
+X-WR-CALNAME:«Взрослые под присмотром»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vzroslye-pod-prismotrom-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:«Взрослые под присмотром» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/vzroslye-pod-prismotrom-2026/?utm_source=calendar&utm_medium=remind
+ er&utm_campaign=vzroslye-pod-prismotrom-2026
+URL:https://kinovoice.com/coming-soon/vzroslye-pod-prismotrom-2026/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=vzroslye-pod-prismotrom-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Взрослые под присмотром» — в кин
+ о
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

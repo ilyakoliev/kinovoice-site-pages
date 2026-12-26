@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Vsya eta lyubov”
+X-WR-CALNAME:“Vsya eta lyubov”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vsya-eta-lyubov-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:“Vsya eta lyubov” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/vsya-et
+ a-lyubov-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=vsya-e
+ ta-lyubov-2027
+URL:https://kinovoice.com/en/coming-soon/vsya-eta-lyubov-2027/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=vsya-eta-lyubov-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Vsya eta lyubov” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

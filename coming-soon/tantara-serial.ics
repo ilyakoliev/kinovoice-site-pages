@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Tantara»
+X-WR-CALNAME:«Tantara»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tantara-serial-16@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:«Tantara»: 16–22 серии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/tantara-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=tantara-serial
+URL:https://kinovoice.com/coming-soon/tantara-serial/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=tantara-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Tantara»: 16–22 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

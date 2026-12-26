@@ -1,0 +1,165 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Презумпция невиновности»\, 2 сезон
+X-WR-CALNAME:«Презумпция невиновности»\, 2 сезо
+ н
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:prezumptsiya-nevinovnosti-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:«Презумпция невиновности»\, 2 сезон: 1
+ –2 серии
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/prezumptsiya-nevinovnosti-serial
+ -sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiy
+ a-nevinovnosti-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/prezumptsiya-nevinovnosti-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiya-nev
+ inovnosti-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Презумпция невиновности»\, 2 сезо
+ н: 1–2 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prezumptsiya-nevinovnosti-serial-sezon-2-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:«Презумпция невиновности»\, 2 сезон: 3
+  серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/prezumptsiya-nevinovnosti-serial
+ -sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiy
+ a-nevinovnosti-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/prezumptsiya-nevinovnosti-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiya-nev
+ inovnosti-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Презумпция невиновности»\, 2 сезо
+ н: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prezumptsiya-nevinovnosti-serial-sezon-2-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:«Презумпция невиновности»\, 2 сезон: 4
+  серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/prezumptsiya-nevinovnosti-serial
+ -sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiy
+ a-nevinovnosti-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/prezumptsiya-nevinovnosti-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiya-nev
+ inovnosti-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Презумпция невиновности»\, 2 сезо
+ н: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prezumptsiya-nevinovnosti-serial-sezon-2-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:«Презумпция невиновности»\, 2 сезон: 5
+  серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/prezumptsiya-nevinovnosti-serial
+ -sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiy
+ a-nevinovnosti-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/prezumptsiya-nevinovnosti-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiya-nev
+ inovnosti-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Презумпция невиновности»\, 2 сезо
+ н: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prezumptsiya-nevinovnosti-serial-sezon-2-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:«Презумпция невиновности»\, 2 сезон: 6
+  серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/prezumptsiya-nevinovnosti-serial
+ -sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiy
+ a-nevinovnosti-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/prezumptsiya-nevinovnosti-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiya-nev
+ inovnosti-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Презумпция невиновности»\, 2 сезо
+ н: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prezumptsiya-nevinovnosti-serial-sezon-2-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:«Презумпция невиновности»\, 2 сезон: 7
+  серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/prezumptsiya-nevinovnosti-serial
+ -sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiy
+ a-nevinovnosti-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/prezumptsiya-nevinovnosti-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiya-nev
+ inovnosti-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Презумпция невиновности»\, 2 сезо
+ н: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prezumptsiya-nevinovnosti-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:«Презумпция невиновности»\, 2 сезон: 8
+  серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/prezumptsiya-nevinovnosti-serial
+ -sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiy
+ a-nevinovnosti-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/prezumptsiya-nevinovnosti-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=prezumptsiya-nev
+ inovnosti-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Презумпция невиновности»\, 2 сезо
+ н: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Старый новый бывший»
+X-WR-CALNAME:«Старый новый бывший»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:staryy-novyy-byvshiy-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:«Старый новый бывший» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/staryy-novyy-byvshiy-2027/?utm_source=calendar&utm_medium=reminder&
+ utm_campaign=staryy-novyy-byvshiy-2027
+URL:https://kinovoice.com/coming-soon/staryy-novyy-byvshiy-2027/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=staryy-novyy-byvshiy-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Старый новый бывший» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

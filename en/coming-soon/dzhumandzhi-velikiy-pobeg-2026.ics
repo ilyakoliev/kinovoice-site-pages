@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Jumanji: Open World”
+X-WR-CALNAME:“Jumanji: Open World”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dzhumandzhi-velikiy-pobeg-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:“Jumanji: Open World” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/dzhuman
+ dzhi-velikiy-pobeg-2026/?utm_source=calendar&utm_medium=reminder&utm_campa
+ ign=dzhumandzhi-velikiy-pobeg-2026
+URL:https://kinovoice.com/en/coming-soon/dzhumandzhi-velikiy-pobeg-2026/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=dzhumandzhi-velikiy-pob
+ eg-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Jumanji: Open World” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

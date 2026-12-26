@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Пропавший»
+X-WR-CALNAME:«Пропавший»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:propavshiy-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:«Пропавший» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/propavshiy-2027/?utm_source=calendar&utm_medium=reminder&utm_campai
+ gn=propavshiy-2027
+URL:https://kinovoice.com/coming-soon/propavshiy-2027/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=propavshiy-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Пропавший» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

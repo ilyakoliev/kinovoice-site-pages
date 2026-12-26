@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Leto v Badene”
+X-WR-CALNAME:“Leto v Badene”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:leto-v-badene-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:“Leto v Badene” — in cinemas
+DESCRIPTION:Where to watch: Kinopoisk\, KION\nDates and details: https://ki
+ novoice.com/en/coming-soon/leto-v-badene-2026/?utm_source=calendar&utm_med
+ ium=reminder&utm_campaign=leto-v-badene-2026
+URL:https://kinovoice.com/en/coming-soon/leto-v-badene-2026/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=leto-v-badene-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Leto v Badene” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

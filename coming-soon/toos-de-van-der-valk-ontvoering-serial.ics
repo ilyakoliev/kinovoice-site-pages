@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Toos: De van der valk ontvoering»
+X-WR-CALNAME:«Toos: De van der valk ontvoering»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:toos-de-van-der-valk-ontvoering-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:«Toos: De van der valk ontvoering»: 1–6 серии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/toos-de-van-der-valk-ontvoering-
+ serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=toos-de-van-d
+ er-valk-ontvoering-serial
+URL:https://kinovoice.com/coming-soon/toos-de-van-der-valk-ontvoering-seria
+ l/?utm_source=calendar&utm_medium=reminder&utm_campaign=toos-de-van-der-va
+ lk-ontvoering-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Toos: De van der valk ontvoering»: 1–6 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

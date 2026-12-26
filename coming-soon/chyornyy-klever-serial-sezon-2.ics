@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Чёрный клевер»\, 2 сезон
+X-WR-CALNAME:«Чёрный клевер»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:chyornyy-klever-serial-sezon-2-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:«Чёрный клевер»\, 2 сезон: 13 серия
+DESCRIPTION:Где смотреть: TV Tokyo\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/chyornyy-klever-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=chyornyy-klever-seria
+ l-sezon-2
+URL:https://kinovoice.com/coming-soon/chyornyy-klever-serial-sezon-2/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=chyornyy-klever-serial-sez
+ on-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Чёрный клевер»\, 2 сезон: 13 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

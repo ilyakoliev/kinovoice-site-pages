@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Simpsons vs. the Future: The Movie”
+X-WR-CALNAME:“The Simpsons vs. the Future: The Movie”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:simpsony-protiv-buduschego-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:“The Simpsons vs. the Future: The Movie” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/simpson
+ y-protiv-buduschego-2027/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=simpsony-protiv-buduschego-2027
+URL:https://kinovoice.com/en/coming-soon/simpsony-protiv-buduschego-2027/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=simpsony-protiv-budusc
+ hego-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Simpsons vs. the Future: The Movie” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

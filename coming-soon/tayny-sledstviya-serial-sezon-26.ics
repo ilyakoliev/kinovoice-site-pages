@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Тайны следствия»\, 26 сезон
+X-WR-CALNAME:«Тайны следствия»\, 26 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tayny-sledstviya-serial-sezon-26-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:«Тайны следствия»\, 26 сезон: 13–16 сери
+ и
+DESCRIPTION:Где смотреть: Смотрим\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/tayny-sledstviya-serial-se
+ zon-26/?utm_source=calendar&utm_medium=reminder&utm_campaign=tayny-sledstv
+ iya-serial-sezon-26
+URL:https://kinovoice.com/coming-soon/tayny-sledstviya-serial-sezon-26/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=tayny-sledstviya-serial-
+ sezon-26
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Тайны следствия»\, 26 сезон: 13–16 се
+ рии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

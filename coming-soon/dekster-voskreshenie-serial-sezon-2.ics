@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Декстер: Воскрешение»\, 2 сезон
+X-WR-CALNAME:«Декстер: Воскрешение»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dekster-voskreshenie-serial-sezon-2-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:«Декстер: Воскрешение»\, 2 сезон: 9 сер
+ ия
+DESCRIPTION:Где смотреть: Paramount+ with Showtime\nДаты и 
+ подробности: https://kinovoice.com/coming-soon/dekster-voskresh
+ enie-serial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=
+ dekster-voskreshenie-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/dekster-voskreshenie-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=dekster-voskreshenie-
+ serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Декстер: Воскрешение»\, 2 сезон: 9 с
+ ерия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dekster-voskreshenie-serial-sezon-2-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Декстер: Воскрешение»\, 2 сезон: 10 се
+ рия
+DESCRIPTION:Где смотреть: Paramount+ with Showtime\nДаты и 
+ подробности: https://kinovoice.com/coming-soon/dekster-voskresh
+ enie-serial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=
+ dekster-voskreshenie-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/dekster-voskreshenie-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=dekster-voskreshenie-
+ serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Декстер: Воскрешение»\, 2 сезон: 10 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

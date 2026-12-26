@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Всё\, кроме призраков»
+X-WR-CALNAME:«Всё\, кроме призраков»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vsyo-krome-prizrakov-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:«Всё\, кроме призраков» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/vsyo-krome-prizrakov-2027/?utm_source=calendar&utm_medium=reminder&
+ utm_campaign=vsyo-krome-prizrakov-2027
+URL:https://kinovoice.com/coming-soon/vsyo-krome-prizrakov-2027/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=vsyo-krome-prizrakov-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Всё\, кроме призраков» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

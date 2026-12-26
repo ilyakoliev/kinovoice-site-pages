@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“You Can See Everything”
+X-WR-CALNAME:“You Can See Everything”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:uvidet-vsyo-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:“You Can See Everything” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/uvidet-
+ vsyo-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=uvidet-vsy
+ o-2026
+URL:https://kinovoice.com/en/coming-soon/uvidet-vsyo-2026/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=uvidet-vsyo-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“You Can See Everything” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

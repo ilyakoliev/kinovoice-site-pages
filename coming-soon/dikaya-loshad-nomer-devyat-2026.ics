@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Дикая лошадь номер девять»
+X-WR-CALNAME:«Дикая лошадь номер девять»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dikaya-loshad-nomer-devyat-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:«Дикая лошадь номер девять» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/dikaya-loshad-nomer-devyat-2026/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=dikaya-loshad-nomer-devyat-2026
+URL:https://kinovoice.com/coming-soon/dikaya-loshad-nomer-devyat-2026/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=dikaya-loshad-nomer-devya
+ t-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Дикая лошадь номер девять» — в ки
+ но
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

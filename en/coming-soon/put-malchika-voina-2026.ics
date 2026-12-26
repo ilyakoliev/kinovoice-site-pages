@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Way of the Warrior Kid”
+X-WR-CALNAME:“Way of the Warrior Kid”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:put-malchika-voina-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:“Way of the Warrior Kid” — online
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/put-mal
+ chika-voina-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=put
+ -malchika-voina-2026
+URL:https://kinovoice.com/en/coming-soon/put-malchika-voina-2026/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=put-malchika-voina-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Way of the Warrior Kid” — online
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

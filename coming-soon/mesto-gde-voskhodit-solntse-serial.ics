@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Место\, где восходит солнце»
+X-WR-CALNAME:«Место\, где восходит солнце»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mesto-gde-voskhodit-solntse-serial-15@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:«Место\, где восходит солнце»: 15 сери
+ я
+DESCRIPTION:Где смотреть: atv\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/mesto-gde-voskhodit-solntse-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=mesto-gde-voskhodit-s
+ olntse-serial
+URL:https://kinovoice.com/coming-soon/mesto-gde-voskhodit-solntse-serial/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=mesto-gde-voskhodit-so
+ lntse-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Место\, где восходит солнце»: 15 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

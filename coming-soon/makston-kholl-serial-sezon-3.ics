@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Макстон-холл»\, 3 сезон
+X-WR-CALNAME:«Макстон-холл»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:makston-kholl-serial-sezon-3-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:«Макстон-холл»\, 3 сезон: 5–6 серии
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/makston-kholl-serial-sezon-3
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=makston-kholl-seria
+ l-sezon-3
+URL:https://kinovoice.com/coming-soon/makston-kholl-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=makston-kholl-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Макстон-холл»\, 3 сезон: 5–6 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

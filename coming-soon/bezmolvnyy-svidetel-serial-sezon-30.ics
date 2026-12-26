@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Безмолвный свидетель»\, 30 сезон
+X-WR-CALNAME:«Безмолвный свидетель»\, 30 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bezmolvnyy-svidetel-serial-sezon-30-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:«Безмолвный свидетель»\, 30 сезон: 1 се
+ рия
+DESCRIPTION:Где смотреть: BBC One\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bezmolvnyy-svidetel-serial-sezon
+ -30/?utm_source=calendar&utm_medium=reminder&utm_campaign=bezmolvnyy-svide
+ tel-serial-sezon-30
+URL:https://kinovoice.com/coming-soon/bezmolvnyy-svidetel-serial-sezon-30/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=bezmolvnyy-svidetel-s
+ erial-sezon-30
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Безмолвный свидетель»\, 30 сезон: 1 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bezmolvnyy-svidetel-serial-sezon-30-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:«Безмолвный свидетель»\, 30 сезон: 2 се
+ рия
+DESCRIPTION:Где смотреть: BBC One\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bezmolvnyy-svidetel-serial-sezon
+ -30/?utm_source=calendar&utm_medium=reminder&utm_campaign=bezmolvnyy-svide
+ tel-serial-sezon-30
+URL:https://kinovoice.com/coming-soon/bezmolvnyy-svidetel-serial-sezon-30/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=bezmolvnyy-svidetel-s
+ erial-sezon-30
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Безмолвный свидетель»\, 30 сезон: 2 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bezmolvnyy-svidetel-serial-sezon-30-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:«Безмолвный свидетель»\, 30 сезон: 3 се
+ рия
+DESCRIPTION:Где смотреть: BBC One\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bezmolvnyy-svidetel-serial-sezon
+ -30/?utm_source=calendar&utm_medium=reminder&utm_campaign=bezmolvnyy-svide
+ tel-serial-sezon-30
+URL:https://kinovoice.com/coming-soon/bezmolvnyy-svidetel-serial-sezon-30/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=bezmolvnyy-svidetel-s
+ erial-sezon-30
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Безмолвный свидетель»\, 30 сезон: 3 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bezmolvnyy-svidetel-serial-sezon-30-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:«Безмолвный свидетель»\, 30 сезон: 4 се
+ рия
+DESCRIPTION:Где смотреть: BBC One\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bezmolvnyy-svidetel-serial-sezon
+ -30/?utm_source=calendar&utm_medium=reminder&utm_campaign=bezmolvnyy-svide
+ tel-serial-sezon-30
+URL:https://kinovoice.com/coming-soon/bezmolvnyy-svidetel-serial-sezon-30/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=bezmolvnyy-svidetel-s
+ erial-sezon-30
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Безмолвный свидетель»\, 30 сезон: 4 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Paradise”\, season 3
+X-WR-CALNAME:“Paradise”\, season 3
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ray-serial-sezon-3-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:“Paradise”\, season 3: episodes 1–3
+DESCRIPTION:Where to watch: Hulu\nDates and details: https://kinovoice.com/
+ en/coming-soon/ray-serial-sezon-3/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=ray-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/ray-serial-sezon-3/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=ray-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Paradise”\, season 3: episodes 1–3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ray-serial-sezon-3-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:“Paradise”\, season 3: episode 4
+DESCRIPTION:Where to watch: Hulu\nDates and details: https://kinovoice.com/
+ en/coming-soon/ray-serial-sezon-3/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=ray-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/ray-serial-sezon-3/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=ray-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Paradise”\, season 3: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

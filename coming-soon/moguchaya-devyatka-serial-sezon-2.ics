@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Могучая Девятка»\, 2 сезон
+X-WR-CALNAME:«Могучая Девятка»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:moguchaya-devyatka-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:«Могучая Девятка»\, 2 сезон: 1–8 серии
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/moguchaya-devyatka-serial-se
+ zon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=moguchaya-devy
+ atka-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/moguchaya-devyatka-serial-sezon-2/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=moguchaya-devyatka-seri
+ al-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Могучая Девятка»\, 2 сезон: 1–8 сер
+ ии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

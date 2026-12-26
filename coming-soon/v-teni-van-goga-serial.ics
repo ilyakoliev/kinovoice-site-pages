@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«В тени Ван Гога»
+X-WR-CALNAME:«В тени Ван Гога»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:v-teni-van-goga-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:«В тени Ван Гога»: 5–8 серии
+DESCRIPTION:Где смотреть: TV Centre\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/v-teni-van-goga-serial/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=v-teni-van-goga-serial
+URL:https://kinovoice.com/coming-soon/v-teni-van-goga-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=v-teni-van-goga-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«В тени Ван Гога»: 5–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

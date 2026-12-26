@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Улей»
+X-WR-CALNAME:«Улей»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:uley-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:«Улей»: 6 серия
+DESCRIPTION:Где смотреть: Амедиатека\nДаты и по
+ дробности: https://kinovoice.com/coming-soon/uley-serial/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=uley-serial
+URL:https://kinovoice.com/coming-soon/uley-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=uley-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Улей»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

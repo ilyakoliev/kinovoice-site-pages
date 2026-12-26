@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Dubrovsky. Russian Zorro”
+X-WR-CALNAME:“Dubrovsky. Russian Zorro”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dubrovskiy-russkiy-zorro-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:“Dubrovsky. Russian Zorro”: episode 8
+DESCRIPTION:Where to watch: Premier\nDates and details: https://kinovoice.c
+ om/en/coming-soon/dubrovskiy-russkiy-zorro-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=dubrovskiy-russkiy-zorro-serial
+URL:https://kinovoice.com/en/coming-soon/dubrovskiy-russkiy-zorro-serial/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=dubrovskiy-russkiy-zor
+ ro-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dubrovsky. Russian Zorro”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

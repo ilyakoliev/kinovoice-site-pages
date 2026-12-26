@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Звёздные войны: Старфайтер»
+X-WR-CALNAME:«Звёздные войны: Старфайтер»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zvyozdnye-voyny-zvyozdnyy-istrebitel-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:«Звёздные войны: Старфайтер» — в кин
+ о
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/zvyozdnye-voyny-zvyozdnyy-istrebitel-2027/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=zvyozdnye-voyny-zvyozdnyy-istrebitel-2027
+URL:https://kinovoice.com/coming-soon/zvyozdnye-voyny-zvyozdnyy-istrebitel-
+ 2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=zvyozdnye-voyny
+ -zvyozdnyy-istrebitel-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Звёздные войны: Старфайтер» — в к
+ ино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Malusha i zakoldovanny tsarevich”
+X-WR-CALNAME:“Malusha i zakoldovanny tsarevich”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:malusha-i-zakoldovannyy-tsarevich-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:“Malusha i zakoldovanny tsarevich” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/malusha
+ -i-zakoldovannyy-tsarevich-2027/?utm_source=calendar&utm_medium=reminder&u
+ tm_campaign=malusha-i-zakoldovannyy-tsarevich-2027
+URL:https://kinovoice.com/en/coming-soon/malusha-i-zakoldovannyy-tsarevich-
+ 2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=malusha-i-zakol
+ dovannyy-tsarevich-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Malusha i zakoldovanny tsarevich” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

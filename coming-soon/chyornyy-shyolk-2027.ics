@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Чёрный шёлк»
+X-WR-CALNAME:«Чёрный шёлк»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:chyornyy-shyolk-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:«Чёрный шёлк» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/chyornyy-shyolk-2027/?utm_source=calendar&utm_medium=reminder&utm_c
+ ampaign=chyornyy-shyolk-2027
+URL:https://kinovoice.com/coming-soon/chyornyy-shyolk-2027/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=chyornyy-shyolk-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Чёрный шёлк» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

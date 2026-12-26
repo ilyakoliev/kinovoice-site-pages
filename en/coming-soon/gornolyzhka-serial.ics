@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Ski Resort”
+X-WR-CALNAME:“Ski Resort”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gornolyzhka-serial-17@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:“Ski Resort”: episode 17
+DESCRIPTION:Where to watch: Premier\nDates and details: https://kinovoice.c
+ om/en/coming-soon/gornolyzhka-serial/?utm_source=calendar&utm_medium=remin
+ der&utm_campaign=gornolyzhka-serial
+URL:https://kinovoice.com/en/coming-soon/gornolyzhka-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=gornolyzhka-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ski Resort”: episode 17
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

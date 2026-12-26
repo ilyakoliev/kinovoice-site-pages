@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Wife & Dog”
+X-WR-CALNAME:“Wife & Dog”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zhena-i-pyos-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:“Wife & Dog” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/zhena-i
+ -pyos-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=zhena-i-p
+ yos-2027
+URL:https://kinovoice.com/en/coming-soon/zhena-i-pyos-2027/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=zhena-i-pyos-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Wife & Dog” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

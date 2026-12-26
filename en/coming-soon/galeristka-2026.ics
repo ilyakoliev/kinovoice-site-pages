@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Gallerist”
+X-WR-CALNAME:“The Gallerist”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:galeristka-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:“The Gallerist” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/galeris
+ tka-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=galeristka-
+ 2026
+URL:https://kinovoice.com/en/coming-soon/galeristka-2026/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=galeristka-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Gallerist” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

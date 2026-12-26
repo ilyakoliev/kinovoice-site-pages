@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Я ведьма\, которую возлюбленный попро
+ сил создать любовное зелье»
+X-WR-CALNAME:«Я ведьма\, которую возлюбленный п
+ опросил создать любовное зелье»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ya-vedma-kotoruyu-vozlyublennyy-poprosil-sozdat-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:«Я ведьма\, которую возлюбленный поп
+ росил создать любовное зелье»: 12 серия
+DESCRIPTION:Где смотреть: AT-X\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/ya-vedma-kotoruyu-vozlyublennyy-popr
+ osil-sozdat-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=y
+ a-vedma-kotoruyu-vozlyublennyy-poprosil-sozdat-serial
+URL:https://kinovoice.com/coming-soon/ya-vedma-kotoruyu-vozlyublennyy-popro
+ sil-sozdat-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=ya
+ -vedma-kotoruyu-vozlyublennyy-poprosil-sozdat-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Я ведьма\, которую возлюбленный п
+ опросил создать любовное зелье»: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

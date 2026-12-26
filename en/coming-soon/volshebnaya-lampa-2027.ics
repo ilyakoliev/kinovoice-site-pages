@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Magic Lamp”
+X-WR-CALNAME:“Magic Lamp”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:volshebnaya-lampa-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:“Magic Lamp” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/volsheb
+ naya-lampa-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=vols
+ hebnaya-lampa-2027
+URL:https://kinovoice.com/en/coming-soon/volshebnaya-lampa-2027/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=volshebnaya-lampa-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Magic Lamp” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

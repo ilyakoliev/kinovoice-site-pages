@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Alice”
+X-WR-CALNAME:“Alice”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:alice-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:“Alice”: episodes 4–6
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/alice-serial/?utm_source=calendar&utm_medium=reminder&ut
+ m_campaign=alice-serial
+URL:https://kinovoice.com/en/coming-soon/alice-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=alice-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Alice”: episodes 4–6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

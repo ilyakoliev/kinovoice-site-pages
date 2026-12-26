@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Вся эта любовь»
+X-WR-CALNAME:«Вся эта любовь»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vsya-eta-lyubov-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:«Вся эта любовь» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/vsya-eta-lyubov-2027/?utm_source=calendar&utm_medium=reminder&utm_c
+ ampaign=vsya-eta-lyubov-2027
+URL:https://kinovoice.com/coming-soon/vsya-eta-lyubov-2027/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=vsya-eta-lyubov-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Вся эта любовь» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

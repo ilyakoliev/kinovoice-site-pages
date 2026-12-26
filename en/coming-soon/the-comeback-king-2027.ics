@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Comeback King”
+X-WR-CALNAME:“The Comeback King”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-comeback-king-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:“The Comeback King” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/the-com
+ eback-king-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=the-
+ comeback-king-2027
+URL:https://kinovoice.com/en/coming-soon/the-comeback-king-2027/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=the-comeback-king-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Comeback King” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

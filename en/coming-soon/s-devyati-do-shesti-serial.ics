@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Nine to Six”
+X-WR-CALNAME:“Nine to Six”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:s-devyati-do-shesti-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:“Nine to Six”: episode 10
+DESCRIPTION:Where to watch: SBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/s-devyati-do-shesti-serial/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=s-devyati-do-shesti-serial
+URL:https://kinovoice.com/en/coming-soon/s-devyati-do-shesti-serial/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=s-devyati-do-shesti-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Nine to Six”: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

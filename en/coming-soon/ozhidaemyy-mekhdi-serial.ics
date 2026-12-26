@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Awaited: Mahdi”
+X-WR-CALNAME:“The Awaited: Mahdi”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ozhidaemyy-mekhdi-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:“The Awaited: Mahdi”: episodes 1–10
+DESCRIPTION:Where to watch: tabii\nDates and details: https://kinovoice.com
+ /en/coming-soon/ozhidaemyy-mekhdi-serial/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=ozhidaemyy-mekhdi-serial
+URL:https://kinovoice.com/en/coming-soon/ozhidaemyy-mekhdi-serial/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=ozhidaemyy-mekhdi-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Awaited: Mahdi”: episodes 1–10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

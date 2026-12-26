@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Симпсоны против будущего»
+X-WR-CALNAME:«Симпсоны против будущего»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:simpsony-protiv-buduschego-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:«Симпсоны против будущего» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/simpsony-protiv-buduschego-2027/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=simpsony-protiv-buduschego-2027
+URL:https://kinovoice.com/coming-soon/simpsony-protiv-buduschego-2027/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=simpsony-protiv-buduscheg
+ o-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Симпсоны против будущего» — в ки
+ но
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

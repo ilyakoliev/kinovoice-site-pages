@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Owner”\, season 3
+X-WR-CALNAME:“Owner”\, season 3
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:khozyain-serial-sezon-3-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:“Owner”\, season 3: episodes 11–12
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/khozyain-serial-sezon-3/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=khozyain-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/khozyain-serial-sezon-3/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=khozyain-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Owner”\, season 3: episodes 11–12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

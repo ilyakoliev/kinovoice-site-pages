@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Гримсбург»\, 3 сезон
+X-WR-CALNAME:«Гримсбург»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:grimsburg-serial-sezon-3-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:«Гримсбург»\, 3 сезон: 13 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/grimsburg-serial-sezon-3/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=grimsburg-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/grimsburg-serial-sezon-3/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=grimsburg-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Гримсбург»\, 3 сезон: 13 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

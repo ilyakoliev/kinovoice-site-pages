@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Правила после полуночи»
+X-WR-CALNAME:«Правила после полуночи»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pravila-posle-polunochi-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:«Правила после полуночи»: 8 серия
+DESCRIPTION:Где смотреть: Viu\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/pravila-posle-polunochi-serial/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=pravila-posle-polunochi-s
+ erial
+URL:https://kinovoice.com/coming-soon/pravila-posle-polunochi-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=pravila-posle-polunochi-se
+ rial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Правила после полуночи»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Легенда о Vox Machina»\, 5 сезон
+X-WR-CALNAME:«Легенда о Vox Machina»\, 5 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:legenda-o-vox-machina-serial-sezon-5-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:«Легенда о Vox Machina»\, 5 сезон: 1–3 серии
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/legenda-o-vox-machina-serial
+ -sezon-5/?utm_source=calendar&utm_medium=reminder&utm_campaign=legenda-o-v
+ ox-machina-serial-sezon-5
+URL:https://kinovoice.com/coming-soon/legenda-o-vox-machina-serial-sezon-5/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=legenda-o-vox-machin
+ a-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Легенда о Vox Machina»\, 5 сезон: 1–3 сер
+ ии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legenda-o-vox-machina-serial-sezon-5-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:«Легенда о Vox Machina»\, 5 сезон: 4–6 серии
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/legenda-o-vox-machina-serial
+ -sezon-5/?utm_source=calendar&utm_medium=reminder&utm_campaign=legenda-o-v
+ ox-machina-serial-sezon-5
+URL:https://kinovoice.com/coming-soon/legenda-o-vox-machina-serial-sezon-5/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=legenda-o-vox-machin
+ a-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Легенда о Vox Machina»\, 5 сезон: 4–6 сер
+ ии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legenda-o-vox-machina-serial-sezon-5-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:«Легенда о Vox Machina»\, 5 сезон: 7–9 серии
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/legenda-o-vox-machina-serial
+ -sezon-5/?utm_source=calendar&utm_medium=reminder&utm_campaign=legenda-o-v
+ ox-machina-serial-sezon-5
+URL:https://kinovoice.com/coming-soon/legenda-o-vox-machina-serial-sezon-5/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=legenda-o-vox-machin
+ a-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Легенда о Vox Machina»\, 5 сезон: 7–9 сер
+ ии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legenda-o-vox-machina-serial-sezon-5-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:«Легенда о Vox Machina»\, 5 сезон: 10–12 сери
+ и
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/legenda-o-vox-machina-serial
+ -sezon-5/?utm_source=calendar&utm_medium=reminder&utm_campaign=legenda-o-v
+ ox-machina-serial-sezon-5
+URL:https://kinovoice.com/coming-soon/legenda-o-vox-machina-serial-sezon-5/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=legenda-o-vox-machin
+ a-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Легенда о Vox Machina»\, 5 сезон: 10–12 се
+ рии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

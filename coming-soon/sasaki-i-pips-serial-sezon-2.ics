@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Сасаки и Пипс»\, 2 сезон
+X-WR-CALNAME:«Сасаки и Пипс»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sasaki-i-pips-serial-sezon-2-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:«Сасаки и Пипс»\, 2 сезон: 12 серия
+DESCRIPTION:Где смотреть: AT-X\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/sasaki-i-pips-serial-sezon-2/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=sasaki-i-pips-serial-sezon-
+ 2
+URL:https://kinovoice.com/coming-soon/sasaki-i-pips-serial-sezon-2/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=sasaki-i-pips-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Сасаки и Пипс»\, 2 сезон: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

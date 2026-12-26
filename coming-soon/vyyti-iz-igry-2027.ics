@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Выйти из игры»
+X-WR-CALNAME:«Выйти из игры»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vyyti-iz-igry-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:«Выйти из игры» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/vyyti-iz-igry-2027/?utm_source=calendar&utm_medium=reminder&utm_cam
+ paign=vyyti-iz-igry-2027
+URL:https://kinovoice.com/coming-soon/vyyti-iz-igry-2027/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=vyyti-iz-igry-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Выйти из игры» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

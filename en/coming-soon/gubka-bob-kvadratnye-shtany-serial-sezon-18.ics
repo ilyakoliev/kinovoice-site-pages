@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“SpongeBob SquarePants”\, season 18
+X-WR-CALNAME:“SpongeBob SquarePants”\, season 18
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gubka-bob-kvadratnye-shtany-serial-sezon-18-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:“SpongeBob SquarePants”\, season 18: episodes 2–3
+DESCRIPTION:Where to watch: Nickelodeon\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/gubka-bob-kvadratnye-shtany-serial-sezon-18/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=gubka-bob-kvadratnye-shtany-
+ serial-sezon-18
+URL:https://kinovoice.com/en/coming-soon/gubka-bob-kvadratnye-shtany-serial
+ -sezon-18/?utm_source=calendar&utm_medium=reminder&utm_campaign=gubka-bob-
+ kvadratnye-shtany-serial-sezon-18
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“SpongeBob SquarePants”\, season 18: episodes 2–3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gubka-bob-kvadratnye-shtany-serial-sezon-18-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:“SpongeBob SquarePants”\, season 18: episodes 4–5
+DESCRIPTION:Where to watch: Nickelodeon\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/gubka-bob-kvadratnye-shtany-serial-sezon-18/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=gubka-bob-kvadratnye-shtany-
+ serial-sezon-18
+URL:https://kinovoice.com/en/coming-soon/gubka-bob-kvadratnye-shtany-serial
+ -sezon-18/?utm_source=calendar&utm_medium=reminder&utm_campaign=gubka-bob-
+ kvadratnye-shtany-serial-sezon-18
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“SpongeBob SquarePants”\, season 18: episodes 4–5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

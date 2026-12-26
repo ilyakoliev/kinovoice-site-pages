@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Hello\, I Am a Witch and My Crush Wants Me to Make a Love Potion!
+ ”
+X-WR-CALNAME:“Hello\, I Am a Witch and My Crush Wants Me to Make a Love P
+ otion!”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ya-vedma-kotoruyu-vozlyublennyy-poprosil-sozdat-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:“Hello\, I Am a Witch and My Crush Wants Me to Make a Love Potion
+ !”: episode 12
+DESCRIPTION:Where to watch: AT-X\nDates and details: https://kinovoice.com/
+ en/coming-soon/ya-vedma-kotoruyu-vozlyublennyy-poprosil-sozdat-serial/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=ya-vedma-kotoruyu-vozlyu
+ blennyy-poprosil-sozdat-serial
+URL:https://kinovoice.com/en/coming-soon/ya-vedma-kotoruyu-vozlyublennyy-po
+ prosil-sozdat-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign
+ =ya-vedma-kotoruyu-vozlyublennyy-poprosil-sozdat-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Hello\, I Am a Witch and My Crush Wants Me to Make a Love Po
+ tion!”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

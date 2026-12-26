@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Godzilla x Kong: Supernova”
+X-WR-CALNAME:“Godzilla x Kong: Supernova”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:godzilla-i-kong-sverkhnovaya-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:“Godzilla x Kong: Supernova” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/godzill
+ a-i-kong-sverkhnovaya-2027/?utm_source=calendar&utm_medium=reminder&utm_ca
+ mpaign=godzilla-i-kong-sverkhnovaya-2027
+URL:https://kinovoice.com/en/coming-soon/godzilla-i-kong-sverkhnovaya-2027/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=godzilla-i-kong-sver
+ khnovaya-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Godzilla x Kong: Supernova” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

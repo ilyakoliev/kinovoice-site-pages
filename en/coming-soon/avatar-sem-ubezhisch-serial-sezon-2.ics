@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Avatar: Seven Havens”\, season 2
+X-WR-CALNAME:“Avatar: Seven Havens”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:avatar-sem-ubezhisch-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:“Avatar: Seven Havens”\, season 2: episodes 1–3
+DESCRIPTION:Where to watch: Paramount+\nDates and details: https://kinovoic
+ e.com/en/coming-soon/avatar-sem-ubezhisch-serial-sezon-2/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=avatar-sem-ubezhisch-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/avatar-sem-ubezhisch-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=avatar-sem-ubezhis
+ ch-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Avatar: Seven Havens”\, season 2: episodes 1–3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:avatar-sem-ubezhisch-serial-sezon-2-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:“Avatar: Seven Havens”\, season 2: episodes 4–6
+DESCRIPTION:Where to watch: Paramount+\nDates and details: https://kinovoic
+ e.com/en/coming-soon/avatar-sem-ubezhisch-serial-sezon-2/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=avatar-sem-ubezhisch-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/avatar-sem-ubezhisch-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=avatar-sem-ubezhis
+ ch-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Avatar: Seven Havens”\, season 2: episodes 4–6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:avatar-sem-ubezhisch-serial-sezon-2-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:“Avatar: Seven Havens”\, season 2: episodes 7–9
+DESCRIPTION:Where to watch: Paramount+\nDates and details: https://kinovoic
+ e.com/en/coming-soon/avatar-sem-ubezhisch-serial-sezon-2/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=avatar-sem-ubezhisch-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/avatar-sem-ubezhisch-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=avatar-sem-ubezhis
+ ch-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Avatar: Seven Havens”\, season 2: episodes 7–9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:avatar-sem-ubezhisch-serial-sezon-2-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:“Avatar: Seven Havens”\, season 2: episodes 10–13
+DESCRIPTION:Where to watch: Paramount+\nDates and details: https://kinovoic
+ e.com/en/coming-soon/avatar-sem-ubezhisch-serial-sezon-2/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=avatar-sem-ubezhisch-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/avatar-sem-ubezhisch-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=avatar-sem-ubezhis
+ ch-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Avatar: Seven Havens”\, season 2: episodes 10–13
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

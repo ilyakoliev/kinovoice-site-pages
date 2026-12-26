@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Sasaki and Peeps”\, season 2
+X-WR-CALNAME:“Sasaki and Peeps”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sasaki-i-pips-serial-sezon-2-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:“Sasaki and Peeps”\, season 2: episode 12
+DESCRIPTION:Where to watch: AT-X\nDates and details: https://kinovoice.com/
+ en/coming-soon/sasaki-i-pips-serial-sezon-2/?utm_source=calendar&utm_mediu
+ m=reminder&utm_campaign=sasaki-i-pips-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/sasaki-i-pips-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=sasaki-i-pips-serial-sezo
+ n-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sasaki and Peeps”\, season 2: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

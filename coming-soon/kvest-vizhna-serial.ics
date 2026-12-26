@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Квест Вижна»
+X-WR-CALNAME:«Квест Вижна»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kvest-vizhna-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:«Квест Вижна»: 8 серия
+DESCRIPTION:Где смотреть: Disney+\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/kvest-vizhna-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=kvest-vizhna-serial
+URL:https://kinovoice.com/coming-soon/kvest-vizhna-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=kvest-vizhna-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Квест Вижна»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Mayor of Kingstown”\, season 5
+X-WR-CALNAME:“Mayor of Kingstown”\, season 5
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mer-kingstauna-serial-sezon-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:“Mayor of Kingstown”\, season 5 — premiere
+DESCRIPTION:Where to watch: Paramount+\nDates and details: https://kinovoic
+ e.com/en/coming-soon/mer-kingstauna-serial-sezon-5/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=mer-kingstauna-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/mer-kingstauna-serial-sezon-5/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=mer-kingstauna-serial-se
+ zon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Mayor of Kingstown”\, season 5 — premiere
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

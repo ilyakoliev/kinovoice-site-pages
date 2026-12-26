@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Shrek 5”
+X-WR-CALNAME:“Shrek 5”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:shrek-5-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:“Shrek 5” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/shrek-5
+ -2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=shrek-5-2027
+URL:https://kinovoice.com/en/coming-soon/shrek-5-2027/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=shrek-5-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Shrek 5” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

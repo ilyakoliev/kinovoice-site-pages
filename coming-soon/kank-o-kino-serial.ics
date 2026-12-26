@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Канк о кино»
+X-WR-CALNAME:«Канк о кино»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kank-o-kino-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:«Канк о кино»: 3 серия
+DESCRIPTION:Где смотреть: BBC Two\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/kank-o-kino-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=kank-o-kino-serial
+URL:https://kinovoice.com/coming-soon/kank-o-kino-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=kank-o-kino-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Канк о кино»: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

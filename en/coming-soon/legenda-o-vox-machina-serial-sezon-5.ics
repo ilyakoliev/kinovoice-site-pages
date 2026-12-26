@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Legend of Vox Machina”\, season 5
+X-WR-CALNAME:“The Legend of Vox Machina”\, season 5
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:legenda-o-vox-machina-serial-sezon-5-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:“The Legend of Vox Machina”\, season 5: episodes 1–3
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/legenda-o-vox-machina-serial-sezon-5/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=legenda-o-vox-machina-serial-sezon-
+ 5
+URL:https://kinovoice.com/en/coming-soon/legenda-o-vox-machina-serial-sezon
+ -5/?utm_source=calendar&utm_medium=reminder&utm_campaign=legenda-o-vox-mac
+ hina-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Legend of Vox Machina”\, season 5: episodes 1–3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legenda-o-vox-machina-serial-sezon-5-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:“The Legend of Vox Machina”\, season 5: episodes 4–6
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/legenda-o-vox-machina-serial-sezon-5/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=legenda-o-vox-machina-serial-sezon-
+ 5
+URL:https://kinovoice.com/en/coming-soon/legenda-o-vox-machina-serial-sezon
+ -5/?utm_source=calendar&utm_medium=reminder&utm_campaign=legenda-o-vox-mac
+ hina-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Legend of Vox Machina”\, season 5: episodes 4–6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legenda-o-vox-machina-serial-sezon-5-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:“The Legend of Vox Machina”\, season 5: episodes 7–9
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/legenda-o-vox-machina-serial-sezon-5/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=legenda-o-vox-machina-serial-sezon-
+ 5
+URL:https://kinovoice.com/en/coming-soon/legenda-o-vox-machina-serial-sezon
+ -5/?utm_source=calendar&utm_medium=reminder&utm_campaign=legenda-o-vox-mac
+ hina-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Legend of Vox Machina”\, season 5: episodes 7–9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legenda-o-vox-machina-serial-sezon-5-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:“The Legend of Vox Machina”\, season 5: episodes 10–12
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/legenda-o-vox-machina-serial-sezon-5/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=legenda-o-vox-machina-serial-sezon-
+ 5
+URL:https://kinovoice.com/en/coming-soon/legenda-o-vox-machina-serial-sezon
+ -5/?utm_source=calendar&utm_medium=reminder&utm_campaign=legenda-o-vox-mac
+ hina-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Legend of Vox Machina”\, season 5: episodes 10–12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

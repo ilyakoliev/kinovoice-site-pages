@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«The Chosen Crucifixion»
+X-WR-CALNAME:«The Chosen Crucifixion»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-chosen-crucifixion-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:«The Chosen Crucifixion» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/the-chosen-crucifixion-2027/?utm_source=calendar&utm_medium=reminde
+ r&utm_campaign=the-chosen-crucifixion-2027
+URL:https://kinovoice.com/coming-soon/the-chosen-crucifixion-2027/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=the-chosen-crucifixion-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«The Chosen Crucifixion» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

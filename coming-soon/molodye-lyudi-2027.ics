@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Молодые люди»
+X-WR-CALNAME:«Молодые люди»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:molodye-lyudi-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:«Молодые люди» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/molodye-lyudi-2027/?utm_source=calendar&utm_medium=reminder&utm_cam
+ paign=molodye-lyudi-2027
+URL:https://kinovoice.com/coming-soon/molodye-lyudi-2027/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=molodye-lyudi-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Молодые люди» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

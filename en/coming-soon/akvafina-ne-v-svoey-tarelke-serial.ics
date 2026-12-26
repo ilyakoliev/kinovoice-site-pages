@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Awkwafina: The Unlikely Cook”
+X-WR-CALNAME:“Awkwafina: The Unlikely Cook”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:akvafina-ne-v-svoey-tarelke-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:“Awkwafina: The Unlikely Cook”: episode 8
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/akvafina-ne-v-svoey-tarelke-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=akvafina-ne-v-svoey-tarelke-serial
+URL:https://kinovoice.com/en/coming-soon/akvafina-ne-v-svoey-tarelke-serial
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=akvafina-ne-v-svoey
+ -tarelke-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Awkwafina: The Unlikely Cook”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Финальный стол»
+X-WR-CALNAME:«Финальный стол»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:finalnyy-stol-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:«Финальный стол»: 12 серия
+DESCRIPTION:Где смотреть: JTBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/finalnyy-stol-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=finalnyy-stol-serial
+URL:https://kinovoice.com/coming-soon/finalnyy-stol-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=finalnyy-stol-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Финальный стол»: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

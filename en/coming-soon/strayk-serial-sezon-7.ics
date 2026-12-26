@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Strike”\, season 7
+X-WR-CALNAME:“Strike”\, season 7
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:strayk-serial-sezon-7-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:“Strike”\, season 7: episode 5
+DESCRIPTION:Where to watch: BBC One\nDates and details: https://kinovoice.c
+ om/en/coming-soon/strayk-serial-sezon-7/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=strayk-serial-sezon-7
+URL:https://kinovoice.com/en/coming-soon/strayk-serial-sezon-7/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=strayk-serial-sezon-7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Strike”\, season 7: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

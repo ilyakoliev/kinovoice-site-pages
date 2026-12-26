@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Esref Tek”
+X-WR-CALNAME:“Esref Tek”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eshref-tek-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:“Esref Tek”: episode 3
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/eshref-tek-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=eshref-tek-serial
+URL:https://kinovoice.com/en/coming-soon/eshref-tek-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=eshref-tek-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Esref Tek”: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eshref-tek-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:“Esref Tek”: episode 4
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/eshref-tek-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=eshref-tek-serial
+URL:https://kinovoice.com/en/coming-soon/eshref-tek-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=eshref-tek-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Esref Tek”: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eshref-tek-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:“Esref Tek”: episode 5
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/eshref-tek-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=eshref-tek-serial
+URL:https://kinovoice.com/en/coming-soon/eshref-tek-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=eshref-tek-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Esref Tek”: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eshref-tek-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:“Esref Tek”: episode 6
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/eshref-tek-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=eshref-tek-serial
+URL:https://kinovoice.com/en/coming-soon/eshref-tek-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=eshref-tek-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Esref Tek”: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eshref-tek-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:“Esref Tek”: episode 7
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/eshref-tek-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=eshref-tek-serial
+URL:https://kinovoice.com/en/coming-soon/eshref-tek-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=eshref-tek-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Esref Tek”: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eshref-tek-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:“Esref Tek”: episode 8
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/eshref-tek-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=eshref-tek-serial
+URL:https://kinovoice.com/en/coming-soon/eshref-tek-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=eshref-tek-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Esref Tek”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

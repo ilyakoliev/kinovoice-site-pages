@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Канские каникулы»
+X-WR-CALNAME:«Канские каникулы»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kanskie-kanikuly-serial@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Канские каникулы» — премьера
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/kanskie-kanikuly-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=kanskie-kanikuly-serial
+URL:https://kinovoice.com/coming-soon/kanskie-kanikuly-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=kanskie-kanikuly-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Канские каникулы» — премьера
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

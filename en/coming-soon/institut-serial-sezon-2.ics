@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Institute”\, season 2
+X-WR-CALNAME:“The Institute”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:institut-serial-sezon-2-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:“The Institute”\, season 2: episodes 7–8
+DESCRIPTION:Where to watch: MGM+\nDates and details: https://kinovoice.com/
+ en/coming-soon/institut-serial-sezon-2/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=institut-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/institut-serial-sezon-2/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=institut-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Institute”\, season 2: episodes 7–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

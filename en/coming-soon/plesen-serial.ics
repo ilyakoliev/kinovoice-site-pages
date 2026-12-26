@@ -1,0 +1,129 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Plesen”
+X-WR-CALNAME:“Plesen”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:plesen-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:“Plesen”: episode 1
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/plesen-
+ serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=plesen-serial
+URL:https://kinovoice.com/en/coming-soon/plesen-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=plesen-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Plesen”: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plesen-serial-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:“Plesen”: episode 2
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/plesen-
+ serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=plesen-serial
+URL:https://kinovoice.com/en/coming-soon/plesen-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=plesen-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Plesen”: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plesen-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:“Plesen”: episode 3
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/plesen-
+ serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=plesen-serial
+URL:https://kinovoice.com/en/coming-soon/plesen-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=plesen-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Plesen”: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plesen-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:“Plesen”: episode 4
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/plesen-
+ serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=plesen-serial
+URL:https://kinovoice.com/en/coming-soon/plesen-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=plesen-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Plesen”: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plesen-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:“Plesen”: episode 5
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/plesen-
+ serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=plesen-serial
+URL:https://kinovoice.com/en/coming-soon/plesen-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=plesen-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Plesen”: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plesen-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:“Plesen”: episode 6
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/plesen-
+ serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=plesen-serial
+URL:https://kinovoice.com/en/coming-soon/plesen-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=plesen-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Plesen”: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plesen-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:“Plesen”: episode 7
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/plesen-
+ serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=plesen-serial
+URL:https://kinovoice.com/en/coming-soon/plesen-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=plesen-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Plesen”: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

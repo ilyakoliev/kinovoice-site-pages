@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Разыскивается Дед Мороз»
+X-WR-CALNAME:«Разыскивается Дед Мороз»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:razyskivaetsya-ded-moroz-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:«Разыскивается Дед Мороз» — онлайн
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/razyskivaetsya-ded-moroz-2026/?utm_source=calendar&utm_medium=remin
+ der&utm_campaign=razyskivaetsya-ded-moroz-2026
+URL:https://kinovoice.com/coming-soon/razyskivaetsya-ded-moroz-2026/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=razyskivaetsya-ded-moroz-20
+ 26
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Разыскивается Дед Мороз» — онлай
+ н
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

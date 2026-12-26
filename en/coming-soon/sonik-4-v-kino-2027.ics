@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Sonic the Hedgehog 4”
+X-WR-CALNAME:“Sonic the Hedgehog 4”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sonik-4-v-kino-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:“Sonic the Hedgehog 4” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/sonik-4
+ -v-kino-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=sonik-4
+ -v-kino-2027
+URL:https://kinovoice.com/en/coming-soon/sonik-4-v-kino-2027/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=sonik-4-v-kino-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sonic the Hedgehog 4” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

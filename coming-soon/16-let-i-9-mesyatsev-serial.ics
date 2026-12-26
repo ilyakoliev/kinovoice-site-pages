@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«16 лет и 9 месяцев»
+X-WR-CALNAME:«16 лет и 9 месяцев»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:16-let-i-9-mesyatsev-serial-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:«16 лет и 9 месяцев»: 11–12 серии
+DESCRIPTION:Где смотреть: PREMIER\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/16-let-i-9-mesyatsev-serial/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=16-let-i-9-mesyatsev-ser
+ ial
+URL:https://kinovoice.com/coming-soon/16-let-i-9-mesyatsev-serial/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=16-let-i-9-mesyatsev-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«16 лет и 9 месяцев»: 11–12 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

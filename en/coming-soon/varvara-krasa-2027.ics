@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Varvara the Beauty”
+X-WR-CALNAME:“Varvara the Beauty”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:varvara-krasa-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:“Varvara the Beauty” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/varvara
+ -krasa-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=varvara-
+ krasa-2027
+URL:https://kinovoice.com/en/coming-soon/varvara-krasa-2027/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=varvara-krasa-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Varvara the Beauty” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

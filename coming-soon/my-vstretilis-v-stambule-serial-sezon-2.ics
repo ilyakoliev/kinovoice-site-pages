@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Мы встретились в Стамбуле»\, 2 сезон
+X-WR-CALNAME:«Мы встретились в Стамбуле»\, 2 сез
+ он
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:my-vstretilis-v-stambule-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:«Мы встретились в Стамбуле»\, 2 сезон:
+  1–4 серии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/my-vstretilis-v-stambule-serial-
+ sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=my-vstretili
+ s-v-stambule-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/my-vstretilis-v-stambule-serial-sezon
+ -2/?utm_source=calendar&utm_medium=reminder&utm_campaign=my-vstretilis-v-s
+ tambule-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мы встретились в Стамбуле»\, 2 сез
+ он: 1–4 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

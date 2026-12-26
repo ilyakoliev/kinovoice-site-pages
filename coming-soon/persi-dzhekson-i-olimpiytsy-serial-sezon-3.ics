@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Перси Джексон и Олимпийцы»\, 3 сезон
+X-WR-CALNAME:«Перси Джексон и Олимпийцы»\, 3 сез
+ он
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:persi-dzhekson-i-olimpiytsy-serial-sezon-3-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:«Перси Джексон и Олимпийцы»\, 3 сезон:
+  7–8 серии
+DESCRIPTION:Где смотреть: Disney+\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/persi-dzhekson-i-olimpiytsy-seri
+ al-sezon-3/?utm_source=calendar&utm_medium=reminder&utm_campaign=persi-dzh
+ ekson-i-olimpiytsy-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/persi-dzhekson-i-olimpiytsy-serial-se
+ zon-3/?utm_source=calendar&utm_medium=reminder&utm_campaign=persi-dzhekson
+ -i-olimpiytsy-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Перси Джексон и Олимпийцы»\, 3 сез
+ он: 7–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

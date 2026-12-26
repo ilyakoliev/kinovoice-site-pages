@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Wizard of the Emerald City\, Part II”
+X-WR-CALNAME:“The Wizard of the Emerald City\, Part II”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:volshebnik-izumrudnogo-goroda-velikiy-i-uzhasnyy-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“The Wizard of the Emerald City\, Part II” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/volsheb
+ nik-izumrudnogo-goroda-velikiy-i-uzhasnyy-2027/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=volshebnik-izumrudnogo-goroda-velikiy-i-uzhasny
+ y-2027
+URL:https://kinovoice.com/en/coming-soon/volshebnik-izumrudnogo-goroda-veli
+ kiy-i-uzhasnyy-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=
+ volshebnik-izumrudnogo-goroda-velikiy-i-uzhasnyy-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Wizard of the Emerald City\, Part II” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

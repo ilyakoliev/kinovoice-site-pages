@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Битва моторов»
+X-WR-CALNAME:«Битва моторов»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bitva-motorov-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:«Битва моторов» — в кино
+DESCRIPTION:Где смотреть: Кинопоиск\nДаты и под
+ робности: https://kinovoice.com/coming-soon/bitva-motorov-2026/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bitva-motorov-2026
+URL:https://kinovoice.com/coming-soon/bitva-motorov-2026/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=bitva-motorov-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Битва моторов» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

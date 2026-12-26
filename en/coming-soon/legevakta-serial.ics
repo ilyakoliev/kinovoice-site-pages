@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Always on Call”
+X-WR-CALNAME:“Always on Call”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:legevakta-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:“Always on Call”: episodes 1–7
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/legevakta-serial/?utm_source=calendar&utm_medium=reminde
+ r&utm_campaign=legevakta-serial
+URL:https://kinovoice.com/en/coming-soon/legevakta-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=legevakta-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Always on Call”: episodes 1–7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

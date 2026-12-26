@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Noise of Time”
+X-WR-CALNAME:“Noise of Time”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:shum-vremeni-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:“Noise of Time” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/shum-vr
+ emeni-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=shum-vrem
+ eni-2027
+URL:https://kinovoice.com/en/coming-soon/shum-vremeni-2027/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=shum-vremeni-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Noise of Time” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

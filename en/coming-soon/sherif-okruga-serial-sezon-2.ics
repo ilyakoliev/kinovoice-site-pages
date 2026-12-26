@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Sheriff Country”\, season 2
+X-WR-CALNAME:“Sheriff Country”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sherif-okruga-serial-sezon-2-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:“Sheriff Country”\, season 2: episode 9
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/sherif-okruga-serial-sezon-2/?utm_source=calendar&utm_medium
+ =reminder&utm_campaign=sherif-okruga-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/sherif-okruga-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=sherif-okruga-serial-sezo
+ n-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sheriff Country”\, season 2: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sherif-okruga-serial-sezon-2-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:“Sheriff Country”\, season 2: episode 10
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/sherif-okruga-serial-sezon-2/?utm_source=calendar&utm_medium
+ =reminder&utm_campaign=sherif-okruga-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/sherif-okruga-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=sherif-okruga-serial-sezo
+ n-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sheriff Country”\, season 2: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sherif-okruga-serial-sezon-2-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:“Sheriff Country”\, season 2: episode 11
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/sherif-okruga-serial-sezon-2/?utm_source=calendar&utm_medium
+ =reminder&utm_campaign=sherif-okruga-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/sherif-okruga-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=sherif-okruga-serial-sezo
+ n-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sheriff Country”\, season 2: episode 11
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

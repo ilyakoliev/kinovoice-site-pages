@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Recap”
+X-WR-CALNAME:“Recap”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:svodka-serial@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:“Recap” — premiere
+DESCRIPTION:Where to watch: Canal+\nDates and details: https://kinovoice.co
+ m/en/coming-soon/svodka-serial/?utm_source=calendar&utm_medium=reminder&ut
+ m_campaign=svodka-serial
+URL:https://kinovoice.com/en/coming-soon/svodka-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=svodka-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Recap” — premiere
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

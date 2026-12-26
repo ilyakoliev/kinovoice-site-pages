@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Американский папаша!»\, 23 сезон
+X-WR-CALNAME:«Американский папаша!»\, 23 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:amerikanskiy-papasha-serial-sezon-23-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:«Американский папаша!»\, 23 сезон: 1 се
+ рия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/amerikanskiy-papasha-serial-sezon-23
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=amerikanskiy-papash
+ a-serial-sezon-23
+URL:https://kinovoice.com/coming-soon/amerikanskiy-papasha-serial-sezon-23/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=amerikanskiy-papasha
+ -serial-sezon-23
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Американский папаша!»\, 23 сезон: 1 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amerikanskiy-papasha-serial-sezon-23-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:«Американский папаша!»\, 23 сезон: 2 се
+ рия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/amerikanskiy-papasha-serial-sezon-23
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=amerikanskiy-papash
+ a-serial-sezon-23
+URL:https://kinovoice.com/coming-soon/amerikanskiy-papasha-serial-sezon-23/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=amerikanskiy-papasha
+ -serial-sezon-23
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Американский папаша!»\, 23 сезон: 2 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amerikanskiy-papasha-serial-sezon-23-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:«Американский папаша!»\, 23 сезон: 3 се
+ рия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/amerikanskiy-papasha-serial-sezon-23
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=amerikanskiy-papash
+ a-serial-sezon-23
+URL:https://kinovoice.com/coming-soon/amerikanskiy-papasha-serial-sezon-23/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=amerikanskiy-papasha
+ -serial-sezon-23
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Американский папаша!»\, 23 сезон: 3 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

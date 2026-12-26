@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Масленица»
+X-WR-CALNAME:«Масленица»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:maslenitsa-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:«Масленица» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/maslenitsa-2027/?utm_source=calendar&utm_medium=reminder&utm_campai
+ gn=maslenitsa-2027
+URL:https://kinovoice.com/coming-soon/maslenitsa-2027/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=maslenitsa-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Масленица» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

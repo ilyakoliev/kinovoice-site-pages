@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Изгнанники SWAT»
+X-WR-CALNAME:«Изгнанники SWAT»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:izgnanniki-swat-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:«Изгнанники SWAT»: 10 серия
+DESCRIPTION:Где смотреть: STARZ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/izgnanniki-swat-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=izgnanniki-swat-serial
+URL:https://kinovoice.com/coming-soon/izgnanniki-swat-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=izgnanniki-swat-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Изгнанники SWAT»: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

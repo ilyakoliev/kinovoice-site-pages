@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Задача трёх тел»\, 2 сезон
+X-WR-CALNAME:«Задача трёх тел»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zadacha-trekh-tel-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:«Задача трёх тел»\, 2 сезон: 1–8 серии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/zadacha-trekh-tel-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=zadacha-trekh-tel-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/zadacha-trekh-tel-serial-sezon-2/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=zadacha-trekh-tel-serial
+ -sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Задача трёх тел»\, 2 сезон: 1–8 сери
+ и
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

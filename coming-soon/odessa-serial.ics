@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Одесса»
+X-WR-CALNAME:«Одесса»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:odessa-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:«Одесса»: 7–10 серии
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/odessa-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=odessa-serial
+URL:https://kinovoice.com/coming-soon/odessa-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=odessa-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Одесса»: 7–10 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

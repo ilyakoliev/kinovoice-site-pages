@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“A Fabulous Weekend”
+X-WR-CALNAME:“A Fabulous Weekend”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:skazochnye-vykhodnye-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:“A Fabulous Weekend” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/skazoch
+ nye-vykhodnye-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=s
+ kazochnye-vykhodnye-2026
+URL:https://kinovoice.com/en/coming-soon/skazochnye-vykhodnye-2026/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=skazochnye-vykhodnye-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“A Fabulous Weekend” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

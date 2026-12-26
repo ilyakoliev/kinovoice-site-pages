@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Ожидаемый Мехди»
+X-WR-CALNAME:«Ожидаемый Мехди»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ozhidaemyy-mekhdi-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:«Ожидаемый Мехди»: 1–10 серии
+DESCRIPTION:Где смотреть: tabii\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/ozhidaemyy-mekhdi-serial/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=ozhidaemyy-mekhdi-serial
+URL:https://kinovoice.com/coming-soon/ozhidaemyy-mekhdi-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=ozhidaemyy-mekhdi-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Ожидаемый Мехди»: 1–10 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Three Heroes and the Swan Geese”
+X-WR-CALNAME:“Three Heroes and the Swan Geese”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tri-bogatyrya-i-gusi-lebedi-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:“Three Heroes and the Swan Geese” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/tri-bog
+ atyrya-i-gusi-lebedi-2026/?utm_source=calendar&utm_medium=reminder&utm_cam
+ paign=tri-bogatyrya-i-gusi-lebedi-2026
+URL:https://kinovoice.com/en/coming-soon/tri-bogatyrya-i-gusi-lebedi-2026/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=tri-bogatyrya-i-gusi-
+ lebedi-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Three Heroes and the Swan Geese” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

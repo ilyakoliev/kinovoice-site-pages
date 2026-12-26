@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Оружейный барон 2»
+X-WR-CALNAME:«Оружейный барон 2»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:oruzheynyy-baron-2-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:«Оружейный барон 2» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/oruzheynyy-baron-2-2027/?utm_source=calendar&utm_medium=reminder&ut
+ m_campaign=oruzheynyy-baron-2-2027
+URL:https://kinovoice.com/coming-soon/oruzheynyy-baron-2-2027/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=oruzheynyy-baron-2-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Оружейный барон 2» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

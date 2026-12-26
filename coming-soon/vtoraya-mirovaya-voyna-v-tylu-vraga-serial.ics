@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Вторая мировая война: в тылу врага»
+X-WR-CALNAME:«Вторая мировая война: в тылу враг
+ а»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vtoraya-mirovaya-voyna-v-tylu-vraga-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:«Вторая мировая война: в тылу врага»:
+  1–4 серии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/vtoraya-mirovaya-voyna-v-tylu-vr
+ aga-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=vtoraya-m
+ irovaya-voyna-v-tylu-vraga-serial
+URL:https://kinovoice.com/coming-soon/vtoraya-mirovaya-voyna-v-tylu-vraga-s
+ erial/?utm_source=calendar&utm_medium=reminder&utm_campaign=vtoraya-mirova
+ ya-voyna-v-tylu-vraga-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Вторая мировая война: в тылу враг
+ а»: 1–4 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

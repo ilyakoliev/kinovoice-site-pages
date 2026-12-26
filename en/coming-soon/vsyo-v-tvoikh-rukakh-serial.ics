@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Everything is in Your Hands”
+X-WR-CALNAME:“Everything is in Your Hands”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vsyo-v-tvoikh-rukakh-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:“Everything is in Your Hands”: episode 8
+DESCRIPTION:Where to watch: ivi\nDates and details: https://kinovoice.com/e
+ n/coming-soon/vsyo-v-tvoikh-rukakh-serial/?utm_source=calendar&utm_medium=
+ reminder&utm_campaign=vsyo-v-tvoikh-rukakh-serial
+URL:https://kinovoice.com/en/coming-soon/vsyo-v-tvoikh-rukakh-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=vsyo-v-tvoikh-rukakh-seria
+ l
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Everything is in Your Hands”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Black Silk”
+X-WR-CALNAME:“Black Silk”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:chyornyy-shyolk-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:“Black Silk” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/chyorny
+ y-shyolk-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=chyorn
+ yy-shyolk-2027
+URL:https://kinovoice.com/en/coming-soon/chyornyy-shyolk-2027/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=chyornyy-shyolk-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Black Silk” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

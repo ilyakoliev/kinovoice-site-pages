@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Раскопки»
+X-WR-CALNAME:«Раскопки»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:raskopki-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:«Раскопки»: 1–10 серии
+DESCRIPTION:Где смотреть: Peacock\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/raskopki-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=raskopki-serial
+URL:https://kinovoice.com/coming-soon/raskopki-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=raskopki-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Раскопки»: 1–10 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

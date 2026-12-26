@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Prodigies»
+X-WR-CALNAME:«Prodigies»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:prodigies-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:«Prodigies»: 1–2 серии
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/prodigies-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=prodigies-serial
+URL:https://kinovoice.com/coming-soon/prodigies-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=prodigies-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Prodigies»: 1–2 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prodigies-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:«Prodigies»: 3 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/prodigies-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=prodigies-serial
+URL:https://kinovoice.com/coming-soon/prodigies-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=prodigies-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Prodigies»: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prodigies-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:«Prodigies»: 4 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/prodigies-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=prodigies-serial
+URL:https://kinovoice.com/coming-soon/prodigies-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=prodigies-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Prodigies»: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prodigies-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:«Prodigies»: 5 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/prodigies-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=prodigies-serial
+URL:https://kinovoice.com/coming-soon/prodigies-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=prodigies-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Prodigies»: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prodigies-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:«Prodigies»: 6 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/prodigies-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=prodigies-serial
+URL:https://kinovoice.com/coming-soon/prodigies-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=prodigies-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Prodigies»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prodigies-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:«Prodigies»: 7 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/prodigies-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=prodigies-serial
+URL:https://kinovoice.com/coming-soon/prodigies-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=prodigies-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Prodigies»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

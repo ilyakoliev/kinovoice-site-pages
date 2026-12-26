@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Мехмед: Султан Завоевателей»\, 4 сезон
+X-WR-CALNAME:«Мехмед: Султан Завоевателей»\, 4 с
+ езон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mekhmed-sultan-zavoevateley-serial-sezon-4-14@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:«Мехмед: Султан Завоевателей»\, 4 сез
+ он: 14 серия
+DESCRIPTION:Где смотреть: TRT 1\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/mekhmed-sultan-zavoevateley-serial
+ -sezon-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=mekhmed-sul
+ tan-zavoevateley-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/mekhmed-sultan-zavoevateley-serial-se
+ zon-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=mekhmed-sultan
+ -zavoevateley-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мехмед: Султан Завоевателей»\, 4 с
+ езон: 14 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

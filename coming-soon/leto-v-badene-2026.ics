@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Лето в Бадене»
+X-WR-CALNAME:«Лето в Бадене»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:leto-v-badene-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:«Лето в Бадене» — в кино
+DESCRIPTION:Где смотреть: Кинопоиск\, KION\nДаты и
+  подробности: https://kinovoice.com/coming-soon/leto-v-badene-2
+ 026/?utm_source=calendar&utm_medium=reminder&utm_campaign=leto-v-badene-20
+ 26
+URL:https://kinovoice.com/coming-soon/leto-v-badene-2026/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=leto-v-badene-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Лето в Бадене» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Высоко в облаках»
+X-WR-CALNAME:«Высоко в облаках»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vysoko-v-oblakakh-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:«Высоко в облаках» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/vysoko-v-oblakakh-2027/?utm_source=calendar&utm_medium=reminder&utm
+ _campaign=vysoko-v-oblakakh-2027
+URL:https://kinovoice.com/coming-soon/vysoko-v-oblakakh-2027/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=vysoko-v-oblakakh-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Высоко в облаках» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

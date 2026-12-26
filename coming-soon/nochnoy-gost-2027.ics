@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Ночной гость»
+X-WR-CALNAME:«Ночной гость»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nochnoy-gost-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:«Ночной гость» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/nochnoy-gost-2027/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=nochnoy-gost-2027
+URL:https://kinovoice.com/coming-soon/nochnoy-gost-2027/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=nochnoy-gost-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Ночной гость» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

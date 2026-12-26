@@ -1,0 +1,226 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Baywatch”
+X-WR-CALNAME:“Baywatch”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:“Baywatch”: episode 1
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/spasateli-malibu-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/en/coming-soon/spasateli-malibu-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Baywatch”: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:“Baywatch”: episode 2
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/spasateli-malibu-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/en/coming-soon/spasateli-malibu-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Baywatch”: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:“Baywatch”: episode 3
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/spasateli-malibu-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/en/coming-soon/spasateli-malibu-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Baywatch”: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:“Baywatch”: episode 4
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/spasateli-malibu-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/en/coming-soon/spasateli-malibu-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Baywatch”: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:“Baywatch”: episode 5
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/spasateli-malibu-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/en/coming-soon/spasateli-malibu-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Baywatch”: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:“Baywatch”: episode 6
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/spasateli-malibu-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/en/coming-soon/spasateli-malibu-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Baywatch”: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:“Baywatch”: episode 7
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/spasateli-malibu-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/en/coming-soon/spasateli-malibu-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Baywatch”: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:“Baywatch”: episode 8
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/spasateli-malibu-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/en/coming-soon/spasateli-malibu-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Baywatch”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:“Baywatch”: episode 9
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/spasateli-malibu-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/en/coming-soon/spasateli-malibu-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Baywatch”: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:“Baywatch”: episode 10
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/spasateli-malibu-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/en/coming-soon/spasateli-malibu-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Baywatch”: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:“Baywatch”: episode 11
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/spasateli-malibu-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/en/coming-soon/spasateli-malibu-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Baywatch”: episode 11
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:“Baywatch”: episode 12
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/spasateli-malibu-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/en/coming-soon/spasateli-malibu-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Baywatch”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

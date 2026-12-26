@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Новые похождения Клиффа Бута»
+X-WR-CALNAME:«Новые похождения Клиффа Бута»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:novye-pokhozhdeniya-kliffa-buta-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:«Новые похождения Клиффа Бута» — на 
+ Netflix
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/novye-pokhozhdeniya-kliffa-buta-
+ 2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=novye-pokhozhde
+ niya-kliffa-buta-2026
+URL:https://kinovoice.com/coming-soon/novye-pokhozhdeniya-kliffa-buta-2026/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=novye-pokhozhdeniya-
+ kliffa-buta-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Новые похождения Клиффа Бута» — 
+ на Netflix
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

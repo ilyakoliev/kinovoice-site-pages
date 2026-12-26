@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Страйк»\, 7 сезон
+X-WR-CALNAME:«Страйк»\, 7 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:strayk-serial-sezon-7-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:«Страйк»\, 7 сезон: 5 серия
+DESCRIPTION:Где смотреть: BBC One\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/strayk-serial-sezon-7/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=strayk-serial-sezon-7
+URL:https://kinovoice.com/coming-soon/strayk-serial-sezon-7/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=strayk-serial-sezon-7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Страйк»\, 7 сезон: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

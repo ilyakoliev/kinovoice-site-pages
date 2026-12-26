@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Between Steps”
+X-WR-CALNAME:“Between Steps”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mezhdu-shagami-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:“Between Steps”: episode 12
+DESCRIPTION:Where to watch: ENA\nDates and details: https://kinovoice.com/e
+ n/coming-soon/mezhdu-shagami-serial/?utm_source=calendar&utm_medium=remind
+ er&utm_campaign=mezhdu-shagami-serial
+URL:https://kinovoice.com/en/coming-soon/mezhdu-shagami-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=mezhdu-shagami-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Between Steps”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

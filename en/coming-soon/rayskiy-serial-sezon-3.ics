@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Raysky”\, season 3
+X-WR-CALNAME:“Raysky”\, season 3
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rayskiy-serial-sezon-3-25@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:“Raysky”\, season 3: episodes 25–26
+DESCRIPTION:Where to watch: Russia-1\nDates and details: https://kinovoice.
+ com/en/coming-soon/rayskiy-serial-sezon-3/?utm_source=calendar&utm_medium=
+ reminder&utm_campaign=rayskiy-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/rayskiy-serial-sezon-3/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rayskiy-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Raysky”\, season 3: episodes 25–26
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rayskiy-serial-sezon-3-27@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:“Raysky”\, season 3: episodes 27–28
+DESCRIPTION:Where to watch: Russia-1\nDates and details: https://kinovoice.
+ com/en/coming-soon/rayskiy-serial-sezon-3/?utm_source=calendar&utm_medium=
+ reminder&utm_campaign=rayskiy-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/rayskiy-serial-sezon-3/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=rayskiy-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Raysky”\, season 3: episodes 27–28
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

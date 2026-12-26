@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Дети крови и костей»
+X-WR-CALNAME:«Дети крови и костей»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:deti-krovi-i-kostey-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:«Дети крови и костей» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/deti-krovi-i-kostey-2027/?utm_source=calendar&utm_medium=reminder&u
+ tm_campaign=deti-krovi-i-kostey-2027
+URL:https://kinovoice.com/coming-soon/deti-krovi-i-kostey-2027/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=deti-krovi-i-kostey-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Дети крови и костей» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

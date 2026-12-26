@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Король Талсы»\, 4 сезон
+X-WR-CALNAME:«Король Талсы»\, 4 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:korol-talsy-serial-sezon-4-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:«Король Талсы»\, 4 сезон: 10 серия
+DESCRIPTION:Где смотреть: Paramount+\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/korol-talsy-serial-sezon-4/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=korol-talsy-serial-sezo
+ n-4
+URL:https://kinovoice.com/coming-soon/korol-talsy-serial-sezon-4/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=korol-talsy-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Король Талсы»\, 4 сезон: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

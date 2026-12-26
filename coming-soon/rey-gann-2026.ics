@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Рэй Ганн»
+X-WR-CALNAME:«Рэй Ганн»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rey-gann-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:«Рэй Ганн» — на Netflix
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rey-gann-2026/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=rey-gann-2026
+URL:https://kinovoice.com/coming-soon/rey-gann-2026/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=rey-gann-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рэй Ганн» — на Netflix
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

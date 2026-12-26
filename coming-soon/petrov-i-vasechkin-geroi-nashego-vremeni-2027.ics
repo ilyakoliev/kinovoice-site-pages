@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Петров и Васечкин. Герои нашего време
+ ни»
+X-WR-CALNAME:«Петров и Васечкин. Герои нашего в
+ ремени»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:petrov-i-vasechkin-geroi-nashego-vremeni-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:«Петров и Васечкин. Герои нашего вре
+ мени» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/petrov-i-vasechkin-geroi-nashego-vremeni-2027/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=petrov-i-vasechkin-geroi-nashego-vremeni-
+ 2027
+URL:https://kinovoice.com/coming-soon/petrov-i-vasechkin-geroi-nashego-vrem
+ eni-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=petrov-i-va
+ sechkin-geroi-nashego-vremeni-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Петров и Васечкин. Герои нашего в
+ ремени» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

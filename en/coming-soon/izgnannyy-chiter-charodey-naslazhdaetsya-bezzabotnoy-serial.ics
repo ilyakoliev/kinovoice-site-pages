@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life”
+X-WR-CALNAME:“The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on L
+ ife”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:izgnannyy-chiter-charodey-naslazhdaetsya-bezzabotnoy-serial-12@kinovoic
+ e.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:“The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life
+ ”: episode 12
+DESCRIPTION:Where to watch: TV Tokyo\nDates and details: https://kinovoice.
+ com/en/coming-soon/izgnannyy-chiter-charodey-naslazhdaetsya-bezzabotnoy-se
+ rial/?utm_source=calendar&utm_medium=reminder&utm_campaign=izgnannyy-chite
+ r-charodey-naslazhdaetsya-bezzabotnoy-serial
+URL:https://kinovoice.com/en/coming-soon/izgnannyy-chiter-charodey-naslazhd
+ aetsya-bezzabotnoy-serial/?utm_source=calendar&utm_medium=reminder&utm_cam
+ paign=izgnannyy-chiter-charodey-naslazhdaetsya-bezzabotnoy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Li
+ fe”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

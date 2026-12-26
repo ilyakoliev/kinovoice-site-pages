@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Эмили в Париже»\, 6 сезон
+X-WR-CALNAME:«Эмили в Париже»\, 6 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:emili-v-parizhe-serial-sezon-6-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:«Эмили в Париже»\, 6 сезон: 1–10 серии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/emili-v-parizhe-serial-sezon-6/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=emili-v-parizhe-seria
+ l-sezon-6
+URL:https://kinovoice.com/coming-soon/emili-v-parizhe-serial-sezon-6/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=emili-v-parizhe-serial-sez
+ on-6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Эмили в Париже»\, 6 сезон: 1–10 сери
+ и
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

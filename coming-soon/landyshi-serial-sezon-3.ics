@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Ландыши»\, 3 сезон
+X-WR-CALNAME:«Ландыши»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:landyshi-serial-sezon-3-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Ландыши»\, 3 сезон: 1 серия
+DESCRIPTION:Где смотреть: Wink\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/landyshi-serial-sezon-3/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=landyshi-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/landyshi-serial-sezon-3/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=landyshi-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Ландыши»\, 3 сезон: 1 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:landyshi-serial-sezon-3-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:«Ландыши»\, 3 сезон: 2 серия
+DESCRIPTION:Где смотреть: Wink\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/landyshi-serial-sezon-3/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=landyshi-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/landyshi-serial-sezon-3/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=landyshi-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Ландыши»\, 3 сезон: 2 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:landyshi-serial-sezon-3-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:«Ландыши»\, 3 сезон: 3 серия
+DESCRIPTION:Где смотреть: Wink\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/landyshi-serial-sezon-3/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=landyshi-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/landyshi-serial-sezon-3/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=landyshi-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Ландыши»\, 3 сезон: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:landyshi-serial-sezon-3-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:«Ландыши»\, 3 сезон: 4 серия
+DESCRIPTION:Где смотреть: Wink\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/landyshi-serial-sezon-3/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=landyshi-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/landyshi-serial-sezon-3/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=landyshi-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Ландыши»\, 3 сезон: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

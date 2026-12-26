@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Мэр Кингстауна»\, 5 сезон
+X-WR-CALNAME:«Мэр Кингстауна»\, 5 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mer-kingstauna-serial-sezon-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:«Мэр Кингстауна»\, 5 сезон — премьера
+DESCRIPTION:Где смотреть: Paramount+\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/mer-kingstauna-serial-sezon-5/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=mer-kingstauna-seria
+ l-sezon-5
+URL:https://kinovoice.com/coming-soon/mer-kingstauna-serial-sezon-5/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=mer-kingstauna-serial-sezon
+ -5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мэр Кингстауна»\, 5 сезон — премье
+ ра
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

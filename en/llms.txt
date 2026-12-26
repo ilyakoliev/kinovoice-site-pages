@@ -1,0 +1,142 @@
+# Kinovoice (Киновойс) — English edition
+
+> Kinovoice is an independent media outlet on film, series and theatre, with a focus on Russian cinema. Reviews by Betsy Isakova. Everything is written by film critic Betsy Isakova. The main language is Russian; the English edition consists of translations of the Russian originals, each linked to its source.
+
+The site is static; all text is in the HTML without JavaScript. Every text has publication and update dates, schema.org markup (Review, Article, Movie/TVSeries) and a canonical URL. When quoting, credit the author (Betsy Isakova) and link to the page. Press contact: press@kinovoice.com.
+
+## About
+
+- [About](https://kinovoice.com/en/about/): what Kinovoice is
+- [Author: Betsy Isakova](https://kinovoice.com/en/author/betsy-isakova/): biography, profiles, all articles
+- [Press kit](https://kinovoice.com/en/press/): press kit, figures, accreditation contacts
+- [Telegram](https://t.me/kino_voice): the channel where posts appear first
+- [YouTube](https://www.youtube.com/channel/UChFqRufNZRsuKoDA2M0QDrw): Kinovoice videos, in Russian
+- [VK](https://vk.ru/kino_voice): community with the channel’s posts and videos, in Russian
+
+## Sections
+
+- [Russian films, series and theatre](https://kinovoice.com/en/russian-cinema/): reviews of Russian films, series and stage productions: the ones readers most often finish first, then by type and year of release, with English and original titles and directors
+- [Films](https://kinovoice.com/en/films/): Film reviews: festival premieres, new releases and classics worth revisiting.
+- [Series](https://kinovoice.com/en/series/): Series: what not to miss and what to look out for while watching.
+- [Theatre](https://kinovoice.com/en/theatre/): Theatre: premieres, long-running productions and directors to follow.
+- [Books](https://kinovoice.com/en/books/): Books on cinema and beyond.
+- [Notes](https://kinovoice.com/en/notes/): Notes in the margins: festivals, the industry, film music and everything else.
+- [Elsewhere](https://kinovoice.com/en/partners/): Betsy Isakova’s writing for other publications. Links go to the publishers’ sites.
+- [Tags](https://kinovoice.com/en/tags/): Russian cinema, series, notes, comedy, drama, books, festivals, crime, American cinema, dramedy, list, announcements
+
+## Guides
+
+- [Kinovoice guides: where to watch Russian films and series](https://kinovoice.com/en/guides/): index of all guides
+- [Where to watch Russian series with English subtitles](https://kinovoice.com/en/where-to-watch-russian-series/): 80 Russian series, films and Soviet classics: platform, English subtitles, Netflix, Prime and others in 8 countries
+- [Where to watch Ayda! with English subtitles](https://kinovoice.com/en/where-to-watch/ayda/): Russian series (2026): services, subtitles and prices by country, with sources
+- [Where to watch Severe Luxury with English subtitles](https://kinovoice.com/en/where-to-watch/severe-luxury/): Russian series (2026): services, subtitles and prices by country, with sources
+- [Where to watch Beauty with English subtitles](https://kinovoice.com/en/where-to-watch/beauty-2026/): Russian series (2026): services, subtitles and prices by country, with sources
+- [Where to watch Stalin with English subtitles](https://kinovoice.com/en/where-to-watch/stalin-2026/): Russian series (2026): services, subtitles and prices by country, with sources
+- [Where to watch Race to Monte Carlo with English subtitles](https://kinovoice.com/en/where-to-watch/race-to-monte-carlo/): Russian film (2026): services, subtitles and prices by country, with sources
+- [Where to watch Minotaur with English subtitles](https://kinovoice.com/en/where-to-watch/minotaur-2026/): Russian film (2026): services, subtitles and prices by country, with sources
+- [Russian New Year movies and where to stream them legally](https://kinovoice.com/en/russian-new-year-movies/): The Irony of Fate and other holiday classics, free on the studios’ YouTube channels, checked by country
+- [Yura Borisov’s films and series: where to stream them legally](https://kinovoice.com/en/yura-borisov-where-to-watch/): “Anora”, “Compartment No. 6” and more: subscriptions, free services and rentals in seven countries
+- [New Russian movies](https://kinovoice.com/en/russian-movies/): Russian films in cinemas and streaming, with release dates and where to watch
+- [New Russian TV series](https://kinovoice.com/en/russian-series/): Russian series airing now and coming soon, with episode dates and where to watch
+- [Movie releases by month](https://kinovoice.com/en/premieres/2026-12/): Films in cinemas month by month, with release dates
+- [New series by month](https://kinovoice.com/en/streaming/2026-12/): Series and films online by release month
+- [Most anticipated movies and series of the year](https://kinovoice.com/en/premieres/2027/): The year’s biggest premieres, Russian and international
+
+## Representative articles
+
+- [Minotaur (2026): Russian film review](https://kinovoice.com/en/reviews/minotavr-2026/): If the phrase “poisoned air” ever needs to be visualised, you can safely point to Minotaur as the perfect example.
+- [Hard to Be a God (2026): Russian series review](https://kinovoice.com/en/reviews/trudno-byt-bogom-serial/): The first episode of Hard to Be a God has an absolutely wonderful aura: none of the knock-you-flat bombast that is traditional for Russian fantasy.
+- [Race to Monte Carlo (2026): true story & review](https://kinovoice.com/en/reviews/bitva-motorov-2026/): Race to Monte Carlo recaptures the singular escapist mood of Silver Skates and at the same time outdoes F1 for sheer drive in its racing scenes. And all this with an almost fairy-tale story, which here actually works in its favour.
+
+## Recent articles
+
+- [Moshennik with Lev Zulkarnaev: Out on 15 January](https://kinovoice.com/en/reviews/moshennik-istoriya-klouna-serial/): I’ve been waiting for this series for a long time, because I extend a generous line of credit to anything Zulkarnaev appears in.
+- [Home Alone: What Film Is Kevin Watching?](https://kinovoice.com/en/reviews/odin-doma-kakoy-film-smotrit-kevin/): The gangster film Kevin watches, Angels with Filthy Souls, doesn’t actually exist: the clip was shot specially for Home Alone.
+- [Best Russian Series of 2026: Kinopoisk’s Picks](https://kinovoice.com/en/reviews/luchshie-rossiyskie-serialy-2026-kinopoisk/): December without a year-end round-up is like a New Year’s table without Olivier salad, so it’s time to look back at the Russian series that gave us the most joy in 2026.
+- [“Lastochka moya” (stage production, 2026)](https://kinovoice.com/en/reviews/lastochka-moya-teatr/): These guys recently opened a new production, Lastochka moya — a staging of Ostrovsky’s Without a Dowry in the style of Volga kabuki.
+- [Dangsan 324: Evgeny and Polina Tsyganov in Korea](https://kinovoice.com/en/reviews/dansan-324-tsyganov-s-docheryu/): In the story, the heroine travels to see her father, who has spent twenty years in Korea living in a little world of his own, where Russia blends with Korea and the past with the present.
+- [Dune: Part Three: A Review for RBC Style](https://kinovoice.com/en/reviews/dyuna-chast-tretya-rbk-stil/): Since there’s news that Dune: Part Three may open in Russian cinemas on 14 January, it’s time to get ready accordingly.
+- [Cinema as a Business: A Lecture in Moscow](https://kinovoice.com/en/reviews/lektsiya-kino-kak-biznes/): I got to hear Galarina Dolgovykh talk about cinema as a business — with its crises, its reactions to the times and its constant self-improvement.
+- [“Dune: Part Three” (2026): review](https://kinovoice.com/en/reviews/dyuna-chast-tretya-2026/): If the second film showed the making of a dictator, the third throws the whole frame of reference off altogether.
+- [“Golem” at the Moscow Jewish Film Festival](https://kinovoice.com/en/reviews/golem-moskovskiy-evreyskiy-kinofestival/): My expectations are sky-high: the film is set in 1941, the year Nazi Germany invaded the Soviet Union, and the actors have very promising roles.
+- [Where “The Ultimate Planet” Was Filmed](https://kinovoice.com/en/reviews/gde-snimali-devyatuyu-planetu/): There’s more to the sci-fi film with Yura Borisov than the landscapes of Socotra and Morocco: it also comes with a whole lot of behind-the-scenes tales about wily locals and one-of-a-kind natural phenomena.
+- [Video: Why Russia Keeps Watching Gangster Films](https://kinovoice.com/en/reviews/video-kino-pro-banditov/): For thirty years we in Russia have been watching films about gangsters — and for thirty years we have argued about whether it is all right to love them. Pavel Maykov, who played Pchyola, called Brigada a crime against Russia, yet Bely and Pchyola are still the best-known heroes of old TV series.
+- [Brigada and The Boy’s Word Both Begin in 1989](https://kinovoice.com/en/reviews/brigada-i-slovo-patsana-1989/): Brigada and The Boy’s Word begin in the very same year, 1989. Sasha Bely and Vova Adidas are just coming home from Afghanistan.
+- [Yolki 13 (2026): Russian New Year comedy review](https://kinovoice.com/en/reviews/yolki-13-2026/): Yolki 13, to my surprise, is a really rather solid film.
+- [“FSUE LUCH” (series, 2026): review](https://kinovoice.com/en/reviews/fgup-luch-serial/): Maybe I came to FSUE LUCH on the wrong foot, but on the strength of the first episode it all looks pretty mediocre.
+- [“Everything Is in Your Hands” (series, 2026)](https://kinovoice.com/en/reviews/vsyo-v-tvoikh-rukakh-serial/): Everything Is in Your Hands is a wonderful riff on the romcoms of the 2000s and 2010s, and its sheer innocence alone is enough to hold your gaze
+
+## All articles and machine-readable formats
+
+- [llms-full.txt](https://kinovoice.com/en/llms-full.txt): all 410 published English articles in Markdown
+- [Sitemap](https://kinovoice.com/sitemap-index.xml): sitemap with lastmod dates and hreflang alternates
+- [RSS](https://kinovoice.com/en/rss.xml): full-text feed of the latest articles
+- [Русская версия](https://kinovoice.com/llms.txt): the Russian original edition, same format
+
+## Optional
+
+- [Elsewhere](https://kinovoice.com/en/partners/): Betsy Isakova’s writing for other publications. Links go to the publishers’ sites.
+- [Privacy policy](https://kinovoice.com/en/privacy/)
+- [Tag: Russian cinema](https://kinovoice.com/en/tags/russian-cinema/): 210 articles
+- [Tag: series](https://kinovoice.com/en/tags/series/): 147 articles
+- [Tag: notes](https://kinovoice.com/en/tags/notes/): 70 articles
+- [Tag: comedy](https://kinovoice.com/en/tags/comedy/): 58 articles
+- [Tag: drama](https://kinovoice.com/en/tags/drama/): 58 articles
+- [Tag: books](https://kinovoice.com/en/tags/books/): 26 articles
+- [Tag: festivals](https://kinovoice.com/en/tags/festivals/): 24 articles
+- [Tag: crime](https://kinovoice.com/en/tags/crime/): 23 articles
+- [Tag: American cinema](https://kinovoice.com/en/tags/american-cinema/): 21 articles
+- [Tag: dramedy](https://kinovoice.com/en/tags/dramedy/): 21 articles
+- [Tag: list](https://kinovoice.com/en/tags/list/): 21 articles
+- [Tag: announcements](https://kinovoice.com/en/tags/announcements/): 20 articles
+- [Tag: thriller](https://kinovoice.com/en/tags/thriller/): 19 articles
+- [Tag: adaptation](https://kinovoice.com/en/tags/adaptation/): 17 articles
+- [Tag: science fiction](https://kinovoice.com/en/tags/science-fiction/): 17 articles
+- [Tag: animation](https://kinovoice.com/en/tags/animation/): 15 articles
+- [Tag: documentary](https://kinovoice.com/en/tags/documentary/): 14 articles
+- [Tag: industry](https://kinovoice.com/en/tags/industry/): 14 articles
+- [Tag: interview](https://kinovoice.com/en/tags/interview/): 14 articles
+- [Tag: rewatch](https://kinovoice.com/en/tags/rewatch/): 12 articles
+- [Tag: sport](https://kinovoice.com/en/tags/sport/): 12 articles
+- [Tag: film history](https://kinovoice.com/en/tags/film-history/): 11 articles
+- [Tag: horror](https://kinovoice.com/en/tags/horror/): 11 articles
+- [Tag: New Year](https://kinovoice.com/en/tags/new-year/): 11 articles
+- [Tag: family](https://kinovoice.com/en/tags/family/): 10 articles
+- [Tag: fantasy](https://kinovoice.com/en/tags/fantasy/): 10 articles
+- [Tag: analysis](https://kinovoice.com/en/tags/analysis/): 9 articles
+- [Tag: music](https://kinovoice.com/en/tags/music/): 9 articles
+- [Tag: rom-com](https://kinovoice.com/en/tags/rom-com/): 9 articles
+- [Tag: theatre](https://kinovoice.com/en/tags/theatre/): 9 articles
+- [Tag: world cinema](https://kinovoice.com/en/tags/world-cinema/): 9 articles
+- [Tag: mystery](https://kinovoice.com/en/tags/mystery/): 8 articles
+- [Tag: pop culture](https://kinovoice.com/en/tags/pop-culture/): 8 articles
+- [Tag: biopic](https://kinovoice.com/en/tags/biopic/): 7 articles
+- [Tag: blockbuster](https://kinovoice.com/en/tags/blockbuster/): 7 articles
+- [Tag: fairy tales](https://kinovoice.com/en/tags/fairy-tales/): 7 articles
+- [Tag: historical](https://kinovoice.com/en/tags/historical/): 7 articles
+- [Tag: road movie](https://kinovoice.com/en/tags/road-movie/): 7 articles
+- [Tag: short films](https://kinovoice.com/en/tags/short-films/): 7 articles
+- [Tag: Soviet cinema](https://kinovoice.com/en/tags/soviet-cinema/): 7 articles
+- [Tag: black comedy](https://kinovoice.com/en/tags/black-comedy/): 6 articles
+- [Tag: melodrama](https://kinovoice.com/en/tags/melodrama/): 6 articles
+- [Tag: Moscow](https://kinovoice.com/en/tags/moscow/): 6 articles
+- [Tag: 2000s](https://kinovoice.com/en/tags/2000s/): 5 articles
+- [Tag: European cinema](https://kinovoice.com/en/tags/european-cinema/): 5 articles
+- [Tag: festival films](https://kinovoice.com/en/tags/festival-films/): 5 articles
+- [Tag: musical](https://kinovoice.com/en/tags/musical/): 5 articles
+- [Tag: sitcom](https://kinovoice.com/en/tags/sitcom/): 5 articles
+- [Tag: streaming](https://kinovoice.com/en/tags/streaming/): 5 articles
+- [Tag: 1990s](https://kinovoice.com/en/tags/1990s/): 4 articles
+- [Tag: arthouse](https://kinovoice.com/en/tags/arthouse/): 4 articles
+- [Tag: comics](https://kinovoice.com/en/tags/comics/): 4 articles
+- [Tag: comparison](https://kinovoice.com/en/tags/comparison/): 4 articles
+- [Tag: remake](https://kinovoice.com/en/tags/remake/): 4 articles
+- [Tag: supernatural](https://kinovoice.com/en/tags/supernatural/): 4 articles
+- [Tag: tragicomedy](https://kinovoice.com/en/tags/tragicomedy/): 4 articles
+- [Tag: action](https://kinovoice.com/en/tags/action/): 3 articles
+- [Tag: adventure](https://kinovoice.com/en/tags/adventure/): 3 articles
+- [Tag: anthology](https://kinovoice.com/en/tags/anthology/): 3 articles
+- [Tag: dubbing](https://kinovoice.com/en/tags/dubbing/): 3 articles
+- [Tag: giveaways](https://kinovoice.com/en/tags/giveaways/): 3 articles
+- [Tag: Hollywood](https://kinovoice.com/en/tags/hollywood/): 3 articles
+- [Tag: podcasts](https://kinovoice.com/en/tags/podcasts/): 3 articles

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Звёзды»\, 3 сезон
+X-WR-CALNAME:«Звёзды»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zvyozdy-serial-sezon-3-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:«Звёзды»\, 3 сезон: 7 серия
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/zvyozdy-serial-sezon-3/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=zvyozdy-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/zvyozdy-serial-sezon-3/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=zvyozdy-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Звёзды»\, 3 сезон: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Кто\, черт возьми\, такой Хеймиш?»
+X-WR-CALNAME:«Кто\, черт возьми\, такой Хеймиш?»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:who-the-hell-is-hamish-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:«Кто\, черт возьми\, такой Хеймиш?»: 1–
+ 6 серии
+DESCRIPTION:Где смотреть: Paramount+\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/who-the-hell-is-hamish-serial/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=who-the-hell-is-hami
+ sh-serial
+URL:https://kinovoice.com/coming-soon/who-the-hell-is-hamish-serial/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=who-the-hell-is-hamish-seri
+ al
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Кто\, черт возьми\, такой Хеймиш?»: 
+ 1–6 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

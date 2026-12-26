@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Half-Life”
+X-WR-CALNAME:“Half-Life”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:poluraspad-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:“Half-Life”: episode 8
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/poluraspad-serial/?utm_source=calendar&utm_medium=reminder&
+ utm_campaign=poluraspad-serial
+URL:https://kinovoice.com/en/coming-soon/poluraspad-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=poluraspad-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Half-Life”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

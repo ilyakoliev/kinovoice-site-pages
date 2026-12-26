@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Созданный в Бездне: Тайна пробуждени
+ я»
+X-WR-CALNAME:«Созданный в Бездне: Тайна пробуж
+ дения»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sozdannyy-v-bezdne-tayna-probuzhdeniya-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:«Созданный в Бездне: Тайна пробужден
+ ия» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/sozdannyy-v-bezdne-tayna-probuzhdeniya-2026/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=sozdannyy-v-bezdne-tayna-probuzhdeniya-2026
+URL:https://kinovoice.com/coming-soon/sozdannyy-v-bezdne-tayna-probuzhdeniy
+ a-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=sozdannyy-v-b
+ ezdne-tayna-probuzhdeniya-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Созданный в Бездне: Тайна пробужд
+ ения» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Король Фриско»
+X-WR-CALNAME:«Король Фриско»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:korol-frisko-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:«Король Фриско»: 3 серия
+DESCRIPTION:Где смотреть: Paramount+\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/korol-frisko-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+URL:https://kinovoice.com/coming-soon/korol-frisko-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Король Фриско»: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:korol-frisko-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Король Фриско»: 4 серия
+DESCRIPTION:Где смотреть: Paramount+\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/korol-frisko-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+URL:https://kinovoice.com/coming-soon/korol-frisko-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Король Фриско»: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:korol-frisko-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:«Король Фриско»: 5 серия
+DESCRIPTION:Где смотреть: Paramount+\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/korol-frisko-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+URL:https://kinovoice.com/coming-soon/korol-frisko-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Король Фриско»: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:korol-frisko-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:«Король Фриско»: 6 серия
+DESCRIPTION:Где смотреть: Paramount+\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/korol-frisko-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+URL:https://kinovoice.com/coming-soon/korol-frisko-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Король Фриско»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:korol-frisko-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:«Король Фриско»: 7 серия
+DESCRIPTION:Где смотреть: Paramount+\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/korol-frisko-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+URL:https://kinovoice.com/coming-soon/korol-frisko-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Король Фриско»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:korol-frisko-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:«Король Фриско»: 8 серия
+DESCRIPTION:Где смотреть: Paramount+\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/korol-frisko-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+URL:https://kinovoice.com/coming-soon/korol-frisko-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Король Фриско»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

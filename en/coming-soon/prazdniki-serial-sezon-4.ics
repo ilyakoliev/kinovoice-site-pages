@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Holidays”\, season 4
+X-WR-CALNAME:“Holidays”\, season 4
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:prazdniki-serial-sezon-4-17@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:“Holidays”\, season 4: episodes 17–18
+DESCRIPTION:Where to watch: TNT\nDates and details: https://kinovoice.com/e
+ n/coming-soon/prazdniki-serial-sezon-4/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=prazdniki-serial-sezon-4
+URL:https://kinovoice.com/en/coming-soon/prazdniki-serial-sezon-4/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=prazdniki-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Holidays”\, season 4: episodes 17–18
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prazdniki-serial-sezon-4-19@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:“Holidays”\, season 4: episodes 19–20
+DESCRIPTION:Where to watch: TNT\nDates and details: https://kinovoice.com/e
+ n/coming-soon/prazdniki-serial-sezon-4/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=prazdniki-serial-sezon-4
+URL:https://kinovoice.com/en/coming-soon/prazdniki-serial-sezon-4/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=prazdniki-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Holidays”\, season 4: episodes 19–20
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

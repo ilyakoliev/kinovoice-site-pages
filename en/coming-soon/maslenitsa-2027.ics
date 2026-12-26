@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Maslenitsa”
+X-WR-CALNAME:“Maslenitsa”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:maslenitsa-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:“Maslenitsa” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/masleni
+ tsa-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=maslenitsa-
+ 2027
+URL:https://kinovoice.com/en/coming-soon/maslenitsa-2027/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=maslenitsa-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Maslenitsa” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

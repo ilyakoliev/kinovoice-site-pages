@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Медовая ловушка»
+X-WR-CALNAME:«Медовая ловушка»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:medovaya-lovushka-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:«Медовая ловушка»: 6 серия
+DESCRIPTION:Где смотреть: BBC One\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/medovaya-lovushka-serial/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=medovaya-lovushka-serial
+URL:https://kinovoice.com/coming-soon/medovaya-lovushka-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=medovaya-lovushka-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Медовая ловушка»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

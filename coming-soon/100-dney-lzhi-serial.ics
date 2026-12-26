@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«100 дней лжи»
+X-WR-CALNAME:«100 дней лжи»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:100-dney-lzhi-serial-16@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:«100 дней лжи»: 16 серия
+DESCRIPTION:Где смотреть: tvN\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/100-dney-lzhi-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=100-dney-lzhi-serial
+URL:https://kinovoice.com/coming-soon/100-dney-lzhi-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=100-dney-lzhi-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«100 дней лжи»: 16 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

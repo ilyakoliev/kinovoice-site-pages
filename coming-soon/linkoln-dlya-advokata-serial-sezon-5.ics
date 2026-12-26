@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Линкольн для адвоката»\, 5 сезон
+X-WR-CALNAME:«Линкольн для адвоката»\, 5 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:linkoln-dlya-advokata-serial-sezon-5-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:«Линкольн для адвоката»\, 5 сезон: 1–10
+  серии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/linkoln-dlya-advokata-serial-sez
+ on-5/?utm_source=calendar&utm_medium=reminder&utm_campaign=linkoln-dlya-ad
+ vokata-serial-sezon-5
+URL:https://kinovoice.com/coming-soon/linkoln-dlya-advokata-serial-sezon-5/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=linkoln-dlya-advokat
+ a-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Линкольн для адвоката»\, 5 сезон: 1
+ –10 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

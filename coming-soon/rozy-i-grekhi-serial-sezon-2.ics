@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Розы и грехи»\, 2 сезон
+X-WR-CALNAME:«Розы и грехи»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rozy-i-grekhi-serial-sezon-2-15@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:«Розы и грехи»\, 2 сезон: 15 серия
+DESCRIPTION:Где смотреть: Kanal D\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/rozy-i-grekhi-serial-sezon-2/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=rozy-i-grekhi-serial-se
+ zon-2
+URL:https://kinovoice.com/coming-soon/rozy-i-grekhi-serial-sezon-2/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=rozy-i-grekhi-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Розы и грехи»\, 2 сезон: 15 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

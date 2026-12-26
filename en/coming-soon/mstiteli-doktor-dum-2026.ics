@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Avengers: Doomsday”
+X-WR-CALNAME:“Avengers: Doomsday”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mstiteli-doktor-dum-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:“Avengers: Doomsday” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/mstitel
+ i-doktor-dum-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=ms
+ titeli-doktor-dum-2026
+URL:https://kinovoice.com/en/coming-soon/mstiteli-doktor-dum-2026/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=mstiteli-doktor-dum-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Avengers: Doomsday” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

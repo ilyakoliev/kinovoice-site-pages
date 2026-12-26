@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Ваш дружелюбный сосед Человек-Паук»\,
+  2 сезон
+X-WR-CALNAME:«Ваш дружелюбный сосед Человек-Па
+ ук»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vash-druzhelyubnyy-sosed-chelovek-pauk-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:«Ваш дружелюбный сосед Человек-Паук
+ »\, 2 сезон: 1 серия
+DESCRIPTION:Где смотреть: Disney+\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/vash-druzhelyubnyy-sosed-chelove
+ k-pauk-serial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaig
+ n=vash-druzhelyubnyy-sosed-chelovek-pauk-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/vash-druzhelyubnyy-sosed-chelovek-pau
+ k-serial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=vas
+ h-druzhelyubnyy-sosed-chelovek-pauk-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Ваш дружелюбный сосед Человек-Па
+ ук»\, 2 сезон: 1 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vash-druzhelyubnyy-sosed-chelovek-pauk-serial-sezon-2-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:«Ваш дружелюбный сосед Человек-Паук
+ »\, 2 сезон: 2 серия
+DESCRIPTION:Где смотреть: Disney+\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/vash-druzhelyubnyy-sosed-chelove
+ k-pauk-serial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaig
+ n=vash-druzhelyubnyy-sosed-chelovek-pauk-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/vash-druzhelyubnyy-sosed-chelovek-pau
+ k-serial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=vas
+ h-druzhelyubnyy-sosed-chelovek-pauk-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Ваш дружелюбный сосед Человек-Па
+ ук»\, 2 сезон: 2 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vash-druzhelyubnyy-sosed-chelovek-pauk-serial-sezon-2-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:«Ваш дружелюбный сосед Человек-Паук
+ »\, 2 сезон: 3 серия
+DESCRIPTION:Где смотреть: Disney+\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/vash-druzhelyubnyy-sosed-chelove
+ k-pauk-serial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaig
+ n=vash-druzhelyubnyy-sosed-chelovek-pauk-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/vash-druzhelyubnyy-sosed-chelovek-pau
+ k-serial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=vas
+ h-druzhelyubnyy-sosed-chelovek-pauk-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Ваш дружелюбный сосед Человек-Па
+ ук»\, 2 сезон: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

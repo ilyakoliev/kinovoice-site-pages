@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Возвращенец»
+X-WR-CALNAME:«Возвращенец»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vozvraschenets-serial-15@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:«Возвращенец»: 15–16 серии
+DESCRIPTION:Где смотреть: ТВ-3\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/vozvraschenets-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=vozvraschenets-serial
+URL:https://kinovoice.com/coming-soon/vozvraschenets-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=vozvraschenets-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Возвращенец»: 15–16 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

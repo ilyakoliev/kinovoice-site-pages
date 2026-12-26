@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Плесень»
+X-WR-CALNAME:«Плесень»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:plesen-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:«Плесень»: 1 серия
+DESCRIPTION:Где смотреть: Онлайн-кинотеатр FIVE\n
+ Даты и подробности: https://kinovoice.com/coming-soon/ples
+ en-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=plesen-ser
+ ial
+URL:https://kinovoice.com/coming-soon/plesen-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=plesen-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Плесень»: 1 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plesen-serial-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:«Плесень»: 2 серия
+DESCRIPTION:Где смотреть: Онлайн-кинотеатр FIVE\n
+ Даты и подробности: https://kinovoice.com/coming-soon/ples
+ en-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=plesen-ser
+ ial
+URL:https://kinovoice.com/coming-soon/plesen-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=plesen-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Плесень»: 2 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plesen-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:«Плесень»: 3 серия
+DESCRIPTION:Где смотреть: Онлайн-кинотеатр FIVE\n
+ Даты и подробности: https://kinovoice.com/coming-soon/ples
+ en-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=plesen-ser
+ ial
+URL:https://kinovoice.com/coming-soon/plesen-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=plesen-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Плесень»: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plesen-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:«Плесень»: 4 серия
+DESCRIPTION:Где смотреть: Онлайн-кинотеатр FIVE\n
+ Даты и подробности: https://kinovoice.com/coming-soon/ples
+ en-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=plesen-ser
+ ial
+URL:https://kinovoice.com/coming-soon/plesen-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=plesen-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Плесень»: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plesen-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:«Плесень»: 5 серия
+DESCRIPTION:Где смотреть: Онлайн-кинотеатр FIVE\n
+ Даты и подробности: https://kinovoice.com/coming-soon/ples
+ en-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=plesen-ser
+ ial
+URL:https://kinovoice.com/coming-soon/plesen-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=plesen-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Плесень»: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plesen-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:«Плесень»: 6 серия
+DESCRIPTION:Где смотреть: Онлайн-кинотеатр FIVE\n
+ Даты и подробности: https://kinovoice.com/coming-soon/ples
+ en-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=plesen-ser
+ ial
+URL:https://kinovoice.com/coming-soon/plesen-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=plesen-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Плесень»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plesen-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:«Плесень»: 7 серия
+DESCRIPTION:Где смотреть: Онлайн-кинотеатр FIVE\n
+ Даты и подробности: https://kinovoice.com/coming-soon/ples
+ en-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=plesen-ser
+ ial
+URL:https://kinovoice.com/coming-soon/plesen-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=plesen-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Плесень»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

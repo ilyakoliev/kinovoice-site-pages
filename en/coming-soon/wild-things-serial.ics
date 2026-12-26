@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Wild Things”
+X-WR-CALNAME:“Wild Things”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wild-things-serial@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:“Wild Things” — premiere
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/wild-things-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=wild-things-serial
+URL:https://kinovoice.com/en/coming-soon/wild-things-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=wild-things-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Wild Things” — premiere
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

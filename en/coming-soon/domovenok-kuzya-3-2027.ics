@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Little Brownie Kuzya 3”
+X-WR-CALNAME:“Little Brownie Kuzya 3”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:domovenok-kuzya-3-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:“Little Brownie Kuzya 3” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/domoven
+ ok-kuzya-3-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=domo
+ venok-kuzya-3-2027
+URL:https://kinovoice.com/en/coming-soon/domovenok-kuzya-3-2027/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=domovenok-kuzya-3-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Little Brownie Kuzya 3” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

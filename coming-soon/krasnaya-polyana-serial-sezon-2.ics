@@ -1,0 +1,170 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Красная Поляна»\, 2 сезон
+X-WR-CALNAME:«Красная Поляна»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:krasnaya-polyana-serial-sezon-2-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:«Красная Поляна»\, 2 сезон: 3 серия
+DESCRIPTION:Где смотреть: Кинопоиск\nДаты и под
+ робности: https://kinovoice.com/coming-soon/krasnaya-polyana-seria
+ l-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=krasnaya-p
+ olyana-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/krasnaya-polyana-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=krasnaya-polyana-serial-s
+ ezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Красная Поляна»\, 2 сезон: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:krasnaya-polyana-serial-sezon-2-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:«Красная Поляна»\, 2 сезон: 4 серия
+DESCRIPTION:Где смотреть: Кинопоиск\nДаты и под
+ робности: https://kinovoice.com/coming-soon/krasnaya-polyana-seria
+ l-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=krasnaya-p
+ olyana-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/krasnaya-polyana-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=krasnaya-polyana-serial-s
+ ezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Красная Поляна»\, 2 сезон: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:krasnaya-polyana-serial-sezon-2-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:«Красная Поляна»\, 2 сезон: 5 серия
+DESCRIPTION:Где смотреть: Кинопоиск\nДаты и под
+ робности: https://kinovoice.com/coming-soon/krasnaya-polyana-seria
+ l-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=krasnaya-p
+ olyana-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/krasnaya-polyana-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=krasnaya-polyana-serial-s
+ ezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Красная Поляна»\, 2 сезон: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:krasnaya-polyana-serial-sezon-2-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:«Красная Поляна»\, 2 сезон: 6 серия
+DESCRIPTION:Где смотреть: Кинопоиск\nДаты и под
+ робности: https://kinovoice.com/coming-soon/krasnaya-polyana-seria
+ l-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=krasnaya-p
+ olyana-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/krasnaya-polyana-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=krasnaya-polyana-serial-s
+ ezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Красная Поляна»\, 2 сезон: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:krasnaya-polyana-serial-sezon-2-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:«Красная Поляна»\, 2 сезон: 7 серия
+DESCRIPTION:Где смотреть: Кинопоиск\nДаты и под
+ робности: https://kinovoice.com/coming-soon/krasnaya-polyana-seria
+ l-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=krasnaya-p
+ olyana-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/krasnaya-polyana-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=krasnaya-polyana-serial-s
+ ezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Красная Поляна»\, 2 сезон: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:krasnaya-polyana-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:«Красная Поляна»\, 2 сезон: 8 серия
+DESCRIPTION:Где смотреть: Кинопоиск\nДаты и под
+ робности: https://kinovoice.com/coming-soon/krasnaya-polyana-seria
+ l-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=krasnaya-p
+ olyana-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/krasnaya-polyana-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=krasnaya-polyana-serial-s
+ ezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Красная Поляна»\, 2 сезон: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:krasnaya-polyana-serial-sezon-2-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:«Красная Поляна»\, 2 сезон: 9 серия
+DESCRIPTION:Где смотреть: Кинопоиск\nДаты и под
+ робности: https://kinovoice.com/coming-soon/krasnaya-polyana-seria
+ l-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=krasnaya-p
+ olyana-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/krasnaya-polyana-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=krasnaya-polyana-serial-s
+ ezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Красная Поляна»\, 2 сезон: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:krasnaya-polyana-serial-sezon-2-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:«Красная Поляна»\, 2 сезон: 10 серия
+DESCRIPTION:Где смотреть: Кинопоиск\nДаты и под
+ робности: https://kinovoice.com/coming-soon/krasnaya-polyana-seria
+ l-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=krasnaya-p
+ olyana-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/krasnaya-polyana-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=krasnaya-polyana-serial-s
+ ezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Красная Поляна»\, 2 сезон: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

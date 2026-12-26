@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Джозефина»
+X-WR-CALNAME:«Джозефина»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dzhozefina-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:«Джозефина» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/dzhozefina-2027/?utm_source=calendar&utm_medium=reminder&utm_campai
+ gn=dzhozefina-2027
+URL:https://kinovoice.com/coming-soon/dzhozefina-2027/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=dzhozefina-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Джозефина» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

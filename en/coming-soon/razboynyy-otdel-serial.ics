@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Razboyny otdel”
+X-WR-CALNAME:“Razboyny otdel”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:razboynyy-otdel-serial-17@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:“Razboyny otdel”: episodes 17–20
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/razboynyy-otdel-serial/?utm_source=calendar&utm_medium=remin
+ der&utm_campaign=razboynyy-otdel-serial
+URL:https://kinovoice.com/en/coming-soon/razboynyy-otdel-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=razboynyy-otdel-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Razboyny otdel”: episodes 17–20
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

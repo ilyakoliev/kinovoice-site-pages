@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Испытание счастьем»
+X-WR-CALNAME:«Испытание счастьем»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ispytanie-schastem-serial@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:«Испытание счастьем» — премьера
+DESCRIPTION:Где смотреть: Россия 1\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/ispytanie-schastem-serial/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=ispytanie-schastem-s
+ erial
+URL:https://kinovoice.com/coming-soon/ispytanie-schastem-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=ispytanie-schastem-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Испытание счастьем» — премьера
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

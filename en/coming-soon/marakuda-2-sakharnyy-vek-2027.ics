@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Myth of Maracuda: Sugar Age”
+X-WR-CALNAME:“The Myth of Maracuda: Sugar Age”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:marakuda-2-sakharnyy-vek-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:“The Myth of Maracuda: Sugar Age” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/marakud
+ a-2-sakharnyy-vek-2027/?utm_source=calendar&utm_medium=reminder&utm_campai
+ gn=marakuda-2-sakharnyy-vek-2027
+URL:https://kinovoice.com/en/coming-soon/marakuda-2-sakharnyy-vek-2027/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=marakuda-2-sakharnyy-vek
+ -2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Myth of Maracuda: Sugar Age” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

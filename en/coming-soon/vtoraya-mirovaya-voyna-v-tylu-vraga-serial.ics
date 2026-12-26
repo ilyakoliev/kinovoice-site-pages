@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“World War II: Behind Enemy Lines”
+X-WR-CALNAME:“World War II: Behind Enemy Lines”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vtoraya-mirovaya-voyna-v-tylu-vraga-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:“World War II: Behind Enemy Lines”: episodes 1–4
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/vtoraya-mirovaya-voyna-v-tylu-vraga-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=vtoraya-mirovaya-voyna-v-tylu-vra
+ ga-serial
+URL:https://kinovoice.com/en/coming-soon/vtoraya-mirovaya-voyna-v-tylu-vrag
+ a-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=vtoraya-mir
+ ovaya-voyna-v-tylu-vraga-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“World War II: Behind Enemy Lines”: episodes 1–4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Я встречаюсь с тёмным призывателем»
+X-WR-CALNAME:«Я встречаюсь с тёмным призывател
+ ем»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ya-vstrechayus-s-tyomnym-prizyvatelem-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:«Я встречаюсь с тёмным призывателем
+ »: 12 серия
+DESCRIPTION:Где смотреть: AT-X\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/ya-vstrechayus-s-tyomnym-prizyvatele
+ m-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=ya-vstrecha
+ yus-s-tyomnym-prizyvatelem-serial
+URL:https://kinovoice.com/coming-soon/ya-vstrechayus-s-tyomnym-prizyvatelem
+ -serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=ya-vstrechay
+ us-s-tyomnym-prizyvatelem-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Я встречаюсь с тёмным призывател
+ ем»: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

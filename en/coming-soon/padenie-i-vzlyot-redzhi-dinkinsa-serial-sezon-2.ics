@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Fall and Rise of Reggie Dinkins”\, season 2
+X-WR-CALNAME:“The Fall and Rise of Reggie Dinkins”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:padenie-i-vzlyot-redzhi-dinkinsa-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:“The Fall and Rise of Reggie Dinkins”\, season 2: episode 8
+DESCRIPTION:Where to watch: NBC\nDates and details: https://kinovoice.com/e
+ n/coming-soon/padenie-i-vzlyot-redzhi-dinkinsa-serial-sezon-2/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=padenie-i-vzlyot-redzhi-dinkinsa
+ -serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/padenie-i-vzlyot-redzhi-dinkinsa-s
+ erial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=padeni
+ e-i-vzlyot-redzhi-dinkinsa-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Fall and Rise of Reggie Dinkins”\, season 2: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:padenie-i-vzlyot-redzhi-dinkinsa-serial-sezon-2-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:“The Fall and Rise of Reggie Dinkins”\, season 2: episodes 9–
+ 10
+DESCRIPTION:Where to watch: NBC\nDates and details: https://kinovoice.com/e
+ n/coming-soon/padenie-i-vzlyot-redzhi-dinkinsa-serial-sezon-2/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=padenie-i-vzlyot-redzhi-dinkinsa
+ -serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/padenie-i-vzlyot-redzhi-dinkinsa-s
+ erial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=padeni
+ e-i-vzlyot-redzhi-dinkinsa-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Fall and Rise of Reggie Dinkins”\, season 2: episodes 
+ 9–10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

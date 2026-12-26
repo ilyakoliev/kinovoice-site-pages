@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Изгнанный читер-чародей наслаждаетс
+ я беззаботной второй жизнью: Я могу накл
+ адывать „очки усиления“ не только на ор
+ ужие\, но и на что угодно\, в любой момент 
+ отменяя эффект по собственной воле\, а с 
+ теми\, кто остался\, всё нормально?»
+X-WR-CALNAME:«Изгнанный читер-чародей наслажд
+ ается беззаботной второй жизнью: Я могу 
+ накладывать „очки усиления“ не только 
+ на оружие\, но и на что угодно\, в любой мо
+ мент отменяя эффект по собственной воле\
+ , а с теми\, кто остался\, всё нормально?»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:izgnannyy-chiter-charodey-naslazhdaetsya-bezzabotnoy-serial-12@kinovoic
+ e.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:«Изгнанный читер-чародей наслаждает
+ ся беззаботной второй жизнью: Я могу нак
+ ладывать „очки усиления“ не только на о
+ ружие\, но и на что угодно\, в любой момент
+  отменяя эффект по собственной воле\, а с 
+ теми\, кто остался\, всё нормально?»: 12 сер
+ ия
+DESCRIPTION:Где смотреть: TV Tokyo\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/izgnannyy-chiter-charodey-naslaz
+ hdaetsya-bezzabotnoy-serial/?utm_source=calendar&utm_medium=reminder&utm_c
+ ampaign=izgnannyy-chiter-charodey-naslazhdaetsya-bezzabotnoy-serial
+URL:https://kinovoice.com/coming-soon/izgnannyy-chiter-charodey-naslazhdaet
+ sya-bezzabotnoy-serial/?utm_source=calendar&utm_medium=reminder&utm_campai
+ gn=izgnannyy-chiter-charodey-naslazhdaetsya-bezzabotnoy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Изгнанный читер-чародей наслажда
+ ется беззаботной второй жизнью: Я могу н
+ акладывать „очки усиления“ не только н
+ а оружие\, но и на что угодно\, в любой мом
+ ент отменяя эффект по собственной воле\, 
+ а с теми\, кто остался\, всё нормально?»: 12 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

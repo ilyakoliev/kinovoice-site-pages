@@ -1,0 +1,238 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Flikken Maastricht”\, season 21
+X-WR-CALNAME:“Flikken Maastricht”\, season 21
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:maastrikhtskie-kopy-serial-sezon-21-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“Flikken Maastricht”\, season 21: episode 1
+DESCRIPTION:Where to watch: NPO 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/maastrikhtskie-kopy-serial-sezon-21/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=maastrikhtskie-kopy-serial-sezon-21
+URL:https://kinovoice.com/en/coming-soon/maastrikhtskie-kopy-serial-sezon-2
+ 1/?utm_source=calendar&utm_medium=reminder&utm_campaign=maastrikhtskie-kop
+ y-serial-sezon-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Flikken Maastricht”\, season 21: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maastrikhtskie-kopy-serial-sezon-21-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:“Flikken Maastricht”\, season 21: episode 2
+DESCRIPTION:Where to watch: NPO 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/maastrikhtskie-kopy-serial-sezon-21/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=maastrikhtskie-kopy-serial-sezon-21
+URL:https://kinovoice.com/en/coming-soon/maastrikhtskie-kopy-serial-sezon-2
+ 1/?utm_source=calendar&utm_medium=reminder&utm_campaign=maastrikhtskie-kop
+ y-serial-sezon-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Flikken Maastricht”\, season 21: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maastrikhtskie-kopy-serial-sezon-21-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:“Flikken Maastricht”\, season 21: episode 3
+DESCRIPTION:Where to watch: NPO 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/maastrikhtskie-kopy-serial-sezon-21/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=maastrikhtskie-kopy-serial-sezon-21
+URL:https://kinovoice.com/en/coming-soon/maastrikhtskie-kopy-serial-sezon-2
+ 1/?utm_source=calendar&utm_medium=reminder&utm_campaign=maastrikhtskie-kop
+ y-serial-sezon-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Flikken Maastricht”\, season 21: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maastrikhtskie-kopy-serial-sezon-21-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:“Flikken Maastricht”\, season 21: episode 4
+DESCRIPTION:Where to watch: NPO 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/maastrikhtskie-kopy-serial-sezon-21/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=maastrikhtskie-kopy-serial-sezon-21
+URL:https://kinovoice.com/en/coming-soon/maastrikhtskie-kopy-serial-sezon-2
+ 1/?utm_source=calendar&utm_medium=reminder&utm_campaign=maastrikhtskie-kop
+ y-serial-sezon-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Flikken Maastricht”\, season 21: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maastrikhtskie-kopy-serial-sezon-21-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:“Flikken Maastricht”\, season 21: episode 5
+DESCRIPTION:Where to watch: NPO 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/maastrikhtskie-kopy-serial-sezon-21/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=maastrikhtskie-kopy-serial-sezon-21
+URL:https://kinovoice.com/en/coming-soon/maastrikhtskie-kopy-serial-sezon-2
+ 1/?utm_source=calendar&utm_medium=reminder&utm_campaign=maastrikhtskie-kop
+ y-serial-sezon-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Flikken Maastricht”\, season 21: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maastrikhtskie-kopy-serial-sezon-21-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:“Flikken Maastricht”\, season 21: episode 6
+DESCRIPTION:Where to watch: NPO 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/maastrikhtskie-kopy-serial-sezon-21/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=maastrikhtskie-kopy-serial-sezon-21
+URL:https://kinovoice.com/en/coming-soon/maastrikhtskie-kopy-serial-sezon-2
+ 1/?utm_source=calendar&utm_medium=reminder&utm_campaign=maastrikhtskie-kop
+ y-serial-sezon-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Flikken Maastricht”\, season 21: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maastrikhtskie-kopy-serial-sezon-21-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:“Flikken Maastricht”\, season 21: episode 7
+DESCRIPTION:Where to watch: NPO 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/maastrikhtskie-kopy-serial-sezon-21/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=maastrikhtskie-kopy-serial-sezon-21
+URL:https://kinovoice.com/en/coming-soon/maastrikhtskie-kopy-serial-sezon-2
+ 1/?utm_source=calendar&utm_medium=reminder&utm_campaign=maastrikhtskie-kop
+ y-serial-sezon-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Flikken Maastricht”\, season 21: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maastrikhtskie-kopy-serial-sezon-21-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:“Flikken Maastricht”\, season 21: episode 8
+DESCRIPTION:Where to watch: NPO 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/maastrikhtskie-kopy-serial-sezon-21/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=maastrikhtskie-kopy-serial-sezon-21
+URL:https://kinovoice.com/en/coming-soon/maastrikhtskie-kopy-serial-sezon-2
+ 1/?utm_source=calendar&utm_medium=reminder&utm_campaign=maastrikhtskie-kop
+ y-serial-sezon-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Flikken Maastricht”\, season 21: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maastrikhtskie-kopy-serial-sezon-21-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:“Flikken Maastricht”\, season 21: episode 9
+DESCRIPTION:Where to watch: NPO 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/maastrikhtskie-kopy-serial-sezon-21/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=maastrikhtskie-kopy-serial-sezon-21
+URL:https://kinovoice.com/en/coming-soon/maastrikhtskie-kopy-serial-sezon-2
+ 1/?utm_source=calendar&utm_medium=reminder&utm_campaign=maastrikhtskie-kop
+ y-serial-sezon-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Flikken Maastricht”\, season 21: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maastrikhtskie-kopy-serial-sezon-21-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:“Flikken Maastricht”\, season 21: episode 10
+DESCRIPTION:Where to watch: NPO 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/maastrikhtskie-kopy-serial-sezon-21/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=maastrikhtskie-kopy-serial-sezon-21
+URL:https://kinovoice.com/en/coming-soon/maastrikhtskie-kopy-serial-sezon-2
+ 1/?utm_source=calendar&utm_medium=reminder&utm_campaign=maastrikhtskie-kop
+ y-serial-sezon-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Flikken Maastricht”\, season 21: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maastrikhtskie-kopy-serial-sezon-21-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:“Flikken Maastricht”\, season 21: episode 11
+DESCRIPTION:Where to watch: NPO 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/maastrikhtskie-kopy-serial-sezon-21/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=maastrikhtskie-kopy-serial-sezon-21
+URL:https://kinovoice.com/en/coming-soon/maastrikhtskie-kopy-serial-sezon-2
+ 1/?utm_source=calendar&utm_medium=reminder&utm_campaign=maastrikhtskie-kop
+ y-serial-sezon-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Flikken Maastricht”\, season 21: episode 11
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maastrikhtskie-kopy-serial-sezon-21-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:“Flikken Maastricht”\, season 21: episode 12
+DESCRIPTION:Where to watch: NPO 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/maastrikhtskie-kopy-serial-sezon-21/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=maastrikhtskie-kopy-serial-sezon-21
+URL:https://kinovoice.com/en/coming-soon/maastrikhtskie-kopy-serial-sezon-2
+ 1/?utm_source=calendar&utm_medium=reminder&utm_campaign=maastrikhtskie-kop
+ y-serial-sezon-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Flikken Maastricht”\, season 21: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,295 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Pitt”\, season 3
+X-WR-CALNAME:“The Pitt”\, season 3
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:“The Pitt”\, season 3: episode 1
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:“The Pitt”\, season 3: episode 2
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:“The Pitt”\, season 3: episode 3
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:“The Pitt”\, season 3: episode 4
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:“The Pitt”\, season 3: episode 5
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:“The Pitt”\, season 3: episode 6
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:“The Pitt”\, season 3: episode 7
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:“The Pitt”\, season 3: episode 8
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:“The Pitt”\, season 3: episode 9
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:“The Pitt”\, season 3: episode 10
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:“The Pitt”\, season 3: episode 11
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 11
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:“The Pitt”\, season 3: episode 12
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:“The Pitt”\, season 3: episode 13
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 13
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-14@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:“The Pitt”\, season 3: episode 14
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 14
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-15@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:“The Pitt”\, season 3: episode 15
+DESCRIPTION:Where to watch: HBO Max\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Pitt”\, season 3: episode 15
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Good Daughter”
+X-WR-CALNAME:“The Good Daughter”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:khoroshaya-doch-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:“The Good Daughter”: episodes 1–6
+DESCRIPTION:Where to watch: Peacock\nDates and details: https://kinovoice.c
+ om/en/coming-soon/khoroshaya-doch-serial/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=khoroshaya-doch-serial
+URL:https://kinovoice.com/en/coming-soon/khoroshaya-doch-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=khoroshaya-doch-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Good Daughter”: episodes 1–6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Spaceballs: The New One”
+X-WR-CALNAME:“Spaceballs: The New One”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:spaceballs-the-new-one-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:“Spaceballs: The New One” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/spaceba
+ lls-the-new-one-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign
+ =spaceballs-the-new-one-2027
+URL:https://kinovoice.com/en/coming-soon/spaceballs-the-new-one-2027/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=spaceballs-the-new-one-202
+ 7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Spaceballs: The New One” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

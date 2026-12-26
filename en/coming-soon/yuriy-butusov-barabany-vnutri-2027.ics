@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Yury Butusov. Barabany vnutri”
+X-WR-CALNAME:“Yury Butusov. Barabany vnutri”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:yuriy-butusov-barabany-vnutri-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:“Yury Butusov. Barabany vnutri” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/yuriy-b
+ utusov-barabany-vnutri-2027/?utm_source=calendar&utm_medium=reminder&utm_c
+ ampaign=yuriy-butusov-barabany-vnutri-2027
+URL:https://kinovoice.com/en/coming-soon/yuriy-butusov-barabany-vnutri-2027
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=yuriy-butusov-barab
+ any-vnutri-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Yury Butusov. Barabany vnutri” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

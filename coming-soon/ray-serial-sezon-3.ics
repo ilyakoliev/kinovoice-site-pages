@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Рай»\, 3 сезон
+X-WR-CALNAME:«Рай»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ray-serial-sezon-3-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:«Рай»\, 3 сезон: 1–3 серии
+DESCRIPTION:Где смотреть: Hulu\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/ray-serial-sezon-3/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=ray-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/ray-serial-sezon-3/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=ray-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рай»\, 3 сезон: 1–3 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ray-serial-sezon-3-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:«Рай»\, 3 сезон: 4 серия
+DESCRIPTION:Где смотреть: Hulu\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/ray-serial-sezon-3/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=ray-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/ray-serial-sezon-3/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=ray-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рай»\, 3 сезон: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Comeback. Into the Summer”
+X-WR-CALNAME:“Comeback. Into the Summer”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kambek-v-leto-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:“Comeback. Into the Summer” — on Kinopoisk
+DESCRIPTION:Where to watch: Kinopoisk\nDates and details: https://kinovoice
+ .com/en/coming-soon/kambek-v-leto-2026/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=kambek-v-leto-2026
+URL:https://kinovoice.com/en/coming-soon/kambek-v-leto-2026/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=kambek-v-leto-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Comeback. Into the Summer” — on Kinopoisk
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

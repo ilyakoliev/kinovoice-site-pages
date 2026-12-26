@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Khutor”\, season 2
+X-WR-CALNAME:“Khutor”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:khutor-serial-sezon-2-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:“Khutor”\, season 2: episodes 12–13
+DESCRIPTION:Where to watch: START\nDates and details: https://kinovoice.com
+ /en/coming-soon/khutor-serial-sezon-2/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=khutor-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/khutor-serial-sezon-2/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=khutor-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Khutor”\, season 2: episodes 12–13
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:khutor-serial-sezon-2-14@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:“Khutor”\, season 2: episodes 14–16
+DESCRIPTION:Where to watch: START\nDates and details: https://kinovoice.com
+ /en/coming-soon/khutor-serial-sezon-2/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=khutor-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/khutor-serial-sezon-2/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=khutor-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Khutor”\, season 2: episodes 14–16
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

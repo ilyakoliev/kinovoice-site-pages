@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Fool in Love”
+X-WR-CALNAME:“Fool in Love”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vlyublyonnyy-glupets-serial-20@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:“Fool in Love”: episode 20
+DESCRIPTION:Where to watch: iQIYI International\nDates and details: https:/
+ /kinovoice.com/en/coming-soon/vlyublyonnyy-glupets-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=vlyublyonnyy-glupets-serial
+URL:https://kinovoice.com/en/coming-soon/vlyublyonnyy-glupets-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=vlyublyonnyy-glupets-seria
+ l
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Fool in Love”: episode 20
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

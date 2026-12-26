@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Йеллоустоун: Маршалы»\, 2 сезон
+X-WR-CALNAME:«Йеллоустоун: Маршалы»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:yelloustoun-marshaly-serial-sezon-2-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:«Йеллоустоун: Маршалы»\, 2 сезон: 10 се
+ рия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/yelloustoun-marshaly-serial-sezon-2/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=yelloustoun-marshaly
+ -serial-sezon-2
+URL:https://kinovoice.com/coming-soon/yelloustoun-marshaly-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=yelloustoun-marshaly-
+ serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Йеллоустоун: Маршалы»\, 2 сезон: 10 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

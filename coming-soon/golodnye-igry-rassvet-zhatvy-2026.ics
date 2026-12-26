@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Голодные игры: Рассвет жатвы»
+X-WR-CALNAME:«Голодные игры: Рассвет жатвы»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:golodnye-igry-rassvet-zhatvy-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:«Голодные игры: Рассвет жатвы» — в к
+ ино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/golodnye-igry-rassvet-zhatvy-2026/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=golodnye-igry-rassvet-zhatvy-2026
+URL:https://kinovoice.com/coming-soon/golodnye-igry-rassvet-zhatvy-2026/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=golodnye-igry-rassvet-z
+ hatvy-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Голодные игры: Рассвет жатвы» — в
+  кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

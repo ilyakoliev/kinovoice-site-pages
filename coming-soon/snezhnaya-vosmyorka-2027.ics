@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Снежная восьмёрка»
+X-WR-CALNAME:«Снежная восьмёрка»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:snezhnaya-vosmyorka-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:«Снежная восьмёрка» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/snezhnaya-vosmyorka-2027/?utm_source=calendar&utm_medium=reminder&u
+ tm_campaign=snezhnaya-vosmyorka-2027
+URL:https://kinovoice.com/coming-soon/snezhnaya-vosmyorka-2027/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=snezhnaya-vosmyorka-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Снежная восьмёрка» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

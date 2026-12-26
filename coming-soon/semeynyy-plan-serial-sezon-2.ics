@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Семейный план»\, 2 сезон
+X-WR-CALNAME:«Семейный план»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:semeynyy-plan-serial-sezon-2-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:«Семейный план»\, 2 сезон: 3–4 серии
+DESCRIPTION:Где смотреть: Coupang Play\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/semeynyy-plan-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-seria
+ l-sezon-2
+URL:https://kinovoice.com/coming-soon/semeynyy-plan-serial-sezon-2/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Семейный план»\, 2 сезон: 3–4 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:semeynyy-plan-serial-sezon-2-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Семейный план»\, 2 сезон: 5 серия
+DESCRIPTION:Где смотреть: Coupang Play\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/semeynyy-plan-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-seria
+ l-sezon-2
+URL:https://kinovoice.com/coming-soon/semeynyy-plan-serial-sezon-2/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Семейный план»\, 2 сезон: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:semeynyy-plan-serial-sezon-2-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:«Семейный план»\, 2 сезон: 6 серия
+DESCRIPTION:Где смотреть: Coupang Play\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/semeynyy-plan-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-seria
+ l-sezon-2
+URL:https://kinovoice.com/coming-soon/semeynyy-plan-serial-sezon-2/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Семейный план»\, 2 сезон: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:semeynyy-plan-serial-sezon-2-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:«Семейный план»\, 2 сезон: 7 серия
+DESCRIPTION:Где смотреть: Coupang Play\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/semeynyy-plan-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-seria
+ l-sezon-2
+URL:https://kinovoice.com/coming-soon/semeynyy-plan-serial-sezon-2/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Семейный план»\, 2 сезон: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:semeynyy-plan-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:«Семейный план»\, 2 сезон: 8 серия
+DESCRIPTION:Где смотреть: Coupang Play\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/semeynyy-plan-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-seria
+ l-sezon-2
+URL:https://kinovoice.com/coming-soon/semeynyy-plan-serial-sezon-2/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Семейный план»\, 2 сезон: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

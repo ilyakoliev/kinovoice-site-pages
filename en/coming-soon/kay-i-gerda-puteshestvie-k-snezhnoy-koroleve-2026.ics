@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“North”
+X-WR-CALNAME:“North”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:“North” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/kay-i-g
+ erda-puteshestvie-k-snezhnoy-koroleve-2026/?utm_source=calendar&utm_medium
+ =reminder&utm_campaign=kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-2026
+URL:https://kinovoice.com/en/coming-soon/kay-i-gerda-puteshestvie-k-snezhno
+ y-koroleve-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=kay-
+ i-gerda-puteshestvie-k-snezhnoy-koroleve-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“North” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

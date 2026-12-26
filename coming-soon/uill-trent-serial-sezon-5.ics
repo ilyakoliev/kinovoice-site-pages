@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Уилл Трент»\, 5 сезон
+X-WR-CALNAME:«Уилл Трент»\, 5 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:uill-trent-serial-sezon-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:«Уилл Трент»\, 5 сезон — премьера
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/uill-trent-serial-sezon-5/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=uill-trent-serial-sezon-5
+URL:https://kinovoice.com/coming-soon/uill-trent-serial-sezon-5/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=uill-trent-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Уилл Трент»\, 5 сезон — премьера
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

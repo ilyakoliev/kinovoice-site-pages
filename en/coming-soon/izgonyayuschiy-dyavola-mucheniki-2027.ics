@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Exorcist: Martyrs”
+X-WR-CALNAME:“The Exorcist: Martyrs”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:izgonyayuschiy-dyavola-mucheniki-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:“The Exorcist: Martyrs” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/izgonya
+ yuschiy-dyavola-mucheniki-2027/?utm_source=calendar&utm_medium=reminder&ut
+ m_campaign=izgonyayuschiy-dyavola-mucheniki-2027
+URL:https://kinovoice.com/en/coming-soon/izgonyayuschiy-dyavola-mucheniki-2
+ 027/?utm_source=calendar&utm_medium=reminder&utm_campaign=izgonyayuschiy-d
+ yavola-mucheniki-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Exorcist: Martyrs” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

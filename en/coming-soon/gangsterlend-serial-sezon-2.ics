@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“MobLand”\, season 2
+X-WR-CALNAME:“MobLand”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gangsterlend-serial-sezon-2-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:“MobLand”\, season 2: episode 10
+DESCRIPTION:Where to watch: Paramount+\nDates and details: https://kinovoic
+ e.com/en/coming-soon/gangsterlend-serial-sezon-2/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=gangsterlend-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/gangsterlend-serial-sezon-2/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=gangsterlend-serial-sezon-
+ 2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“MobLand”\, season 2: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

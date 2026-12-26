@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Опасный»\, 2 сезон
+X-WR-CALNAME:«Опасный»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:opasnyy-serial-sezon-2-25@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:«Опасный»\, 2 сезон: 25–32 серии
+DESCRIPTION:Где смотреть: Пятый канал\nДаты и п
+ одробности: https://kinovoice.com/coming-soon/opasnyy-serial-sez
+ on-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=opasnyy-serial-
+ sezon-2
+URL:https://kinovoice.com/coming-soon/opasnyy-serial-sezon-2/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=opasnyy-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Опасный»\, 2 сезон: 25–32 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

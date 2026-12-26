@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Firefly Wedding”
+X-WR-CALNAME:“Firefly Wedding”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:svadba-svetlyachkov-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:“Firefly Wedding”: episode 12
+DESCRIPTION:Where to watch: Fuji TV\nDates and details: https://kinovoice.c
+ om/en/coming-soon/svadba-svetlyachkov-serial/?utm_source=calendar&utm_medi
+ um=reminder&utm_campaign=svadba-svetlyachkov-serial
+URL:https://kinovoice.com/en/coming-soon/svadba-svetlyachkov-serial/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=svadba-svetlyachkov-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Firefly Wedding”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

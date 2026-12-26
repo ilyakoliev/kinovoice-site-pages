@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Silent Witness”\, season 30
+X-WR-CALNAME:“Silent Witness”\, season 30
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bezmolvnyy-svidetel-serial-sezon-30-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:“Silent Witness”\, season 30: episode 1
+DESCRIPTION:Where to watch: BBC One\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bezmolvnyy-svidetel-serial-sezon-30/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=bezmolvnyy-svidetel-serial-sezon-30
+URL:https://kinovoice.com/en/coming-soon/bezmolvnyy-svidetel-serial-sezon-3
+ 0/?utm_source=calendar&utm_medium=reminder&utm_campaign=bezmolvnyy-svidete
+ l-serial-sezon-30
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Silent Witness”\, season 30: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bezmolvnyy-svidetel-serial-sezon-30-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:“Silent Witness”\, season 30: episode 2
+DESCRIPTION:Where to watch: BBC One\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bezmolvnyy-svidetel-serial-sezon-30/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=bezmolvnyy-svidetel-serial-sezon-30
+URL:https://kinovoice.com/en/coming-soon/bezmolvnyy-svidetel-serial-sezon-3
+ 0/?utm_source=calendar&utm_medium=reminder&utm_campaign=bezmolvnyy-svidete
+ l-serial-sezon-30
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Silent Witness”\, season 30: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bezmolvnyy-svidetel-serial-sezon-30-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:“Silent Witness”\, season 30: episode 3
+DESCRIPTION:Where to watch: BBC One\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bezmolvnyy-svidetel-serial-sezon-30/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=bezmolvnyy-svidetel-serial-sezon-30
+URL:https://kinovoice.com/en/coming-soon/bezmolvnyy-svidetel-serial-sezon-3
+ 0/?utm_source=calendar&utm_medium=reminder&utm_campaign=bezmolvnyy-svidete
+ l-serial-sezon-30
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Silent Witness”\, season 30: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bezmolvnyy-svidetel-serial-sezon-30-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:“Silent Witness”\, season 30: episode 4
+DESCRIPTION:Where to watch: BBC One\nDates and details: https://kinovoice.c
+ om/en/coming-soon/bezmolvnyy-svidetel-serial-sezon-30/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=bezmolvnyy-svidetel-serial-sezon-30
+URL:https://kinovoice.com/en/coming-soon/bezmolvnyy-svidetel-serial-sezon-3
+ 0/?utm_source=calendar&utm_medium=reminder&utm_campaign=bezmolvnyy-svidete
+ l-serial-sezon-30
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Silent Witness”\, season 30: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Операция „Возмездие“»
+X-WR-CALNAME:«Операция „Возмездие“»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:operatsiya-vozmezdie-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:«Операция „Возмездие“» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/operatsiya-vozmezdie-2026/?utm_source=calendar&utm_medium=reminder&
+ utm_campaign=operatsiya-vozmezdie-2026
+URL:https://kinovoice.com/coming-soon/operatsiya-vozmezdie-2026/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=operatsiya-vozmezdie-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Операция „Возмездие“» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

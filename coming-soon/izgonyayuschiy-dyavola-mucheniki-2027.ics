@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Изгоняющий дьявола: Мученики»
+X-WR-CALNAME:«Изгоняющий дьявола: Мученики»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:izgonyayuschiy-dyavola-mucheniki-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:«Изгоняющий дьявола: Мученики» — в к
+ ино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/izgonyayuschiy-dyavola-mucheniki-2027/?utm_source=calendar&utm_medi
+ um=reminder&utm_campaign=izgonyayuschiy-dyavola-mucheniki-2027
+URL:https://kinovoice.com/coming-soon/izgonyayuschiy-dyavola-mucheniki-2027
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=izgonyayuschiy-dyav
+ ola-mucheniki-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Изгоняющий дьявола: Мученики» — 
+ в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

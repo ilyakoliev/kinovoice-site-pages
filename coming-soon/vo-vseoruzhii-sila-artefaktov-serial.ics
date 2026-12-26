@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Во всеоружии: Сила артефактов»
+X-WR-CALNAME:«Во всеоружии: Сила артефактов»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vo-vseoruzhii-sila-artefaktov-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:«Во всеоружии: Сила артефактов»: 12 се
+ рия
+DESCRIPTION:Где смотреть: TOKYO MX\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/vo-vseoruzhii-sila-artefaktov-se
+ rial/?utm_source=calendar&utm_medium=reminder&utm_campaign=vo-vseoruzhii-s
+ ila-artefaktov-serial
+URL:https://kinovoice.com/coming-soon/vo-vseoruzhii-sila-artefaktov-serial/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=vo-vseoruzhii-sila-a
+ rtefaktov-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Во всеоружии: Сила артефактов»: 12 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

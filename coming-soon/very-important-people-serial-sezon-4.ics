@@ -1,0 +1,270 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Very Important People»\, 4 сезон
+X-WR-CALNAME:«Very Important People»\, 4 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:very-important-people-serial-sezon-4-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:«Very Important People»\, 4 сезон: 3 серия
+DESCRIPTION:Где смотреть: Dropout\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/very-important-people-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-
+ people-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/very-important-people-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-peopl
+ e-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Very Important People»\, 4 сезон: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:very-important-people-serial-sezon-4-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:«Very Important People»\, 4 сезон: 4 серия
+DESCRIPTION:Где смотреть: Dropout\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/very-important-people-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-
+ people-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/very-important-people-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-peopl
+ e-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Very Important People»\, 4 сезон: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:very-important-people-serial-sezon-4-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:«Very Important People»\, 4 сезон: 5 серия
+DESCRIPTION:Где смотреть: Dropout\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/very-important-people-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-
+ people-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/very-important-people-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-peopl
+ e-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Very Important People»\, 4 сезон: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:very-important-people-serial-sezon-4-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:«Very Important People»\, 4 сезон: 6 серия
+DESCRIPTION:Где смотреть: Dropout\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/very-important-people-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-
+ people-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/very-important-people-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-peopl
+ e-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Very Important People»\, 4 сезон: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:very-important-people-serial-sezon-4-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:«Very Important People»\, 4 сезон: 7 серия
+DESCRIPTION:Где смотреть: Dropout\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/very-important-people-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-
+ people-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/very-important-people-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-peopl
+ e-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Very Important People»\, 4 сезон: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:very-important-people-serial-sezon-4-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:«Very Important People»\, 4 сезон: 8 серия
+DESCRIPTION:Где смотреть: Dropout\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/very-important-people-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-
+ people-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/very-important-people-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-peopl
+ e-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Very Important People»\, 4 сезон: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:very-important-people-serial-sezon-4-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:«Very Important People»\, 4 сезон: 9 серия
+DESCRIPTION:Где смотреть: Dropout\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/very-important-people-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-
+ people-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/very-important-people-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-peopl
+ e-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Very Important People»\, 4 сезон: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:very-important-people-serial-sezon-4-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:«Very Important People»\, 4 сезон: 10 серия
+DESCRIPTION:Где смотреть: Dropout\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/very-important-people-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-
+ people-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/very-important-people-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-peopl
+ e-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Very Important People»\, 4 сезон: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:very-important-people-serial-sezon-4-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:«Very Important People»\, 4 сезон: 11 серия
+DESCRIPTION:Где смотреть: Dropout\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/very-important-people-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-
+ people-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/very-important-people-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-peopl
+ e-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Very Important People»\, 4 сезон: 11 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:very-important-people-serial-sezon-4-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:«Very Important People»\, 4 сезон: 12 серия
+DESCRIPTION:Где смотреть: Dropout\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/very-important-people-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-
+ people-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/very-important-people-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-peopl
+ e-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Very Important People»\, 4 сезон: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:very-important-people-serial-sezon-4-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:«Very Important People»\, 4 сезон: 13 серия
+DESCRIPTION:Где смотреть: Dropout\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/very-important-people-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-
+ people-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/very-important-people-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-peopl
+ e-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Very Important People»\, 4 сезон: 13 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:very-important-people-serial-sezon-4-14@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:«Very Important People»\, 4 сезон: 14 серия
+DESCRIPTION:Где смотреть: Dropout\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/very-important-people-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-
+ people-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/very-important-people-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-peopl
+ e-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Very Important People»\, 4 сезон: 14 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:very-important-people-serial-sezon-4-15@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:«Very Important People»\, 4 сезон: 15 серия
+DESCRIPTION:Где смотреть: Dropout\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/very-important-people-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-
+ people-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/very-important-people-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=very-important-peopl
+ e-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Very Important People»\, 4 сезон: 15 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

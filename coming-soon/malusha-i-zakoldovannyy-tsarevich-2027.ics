@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Малуша и заколдованный царевич»
+X-WR-CALNAME:«Малуша и заколдованный царевич»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:malusha-i-zakoldovannyy-tsarevich-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:«Малуша и заколдованный царевич» — 
+ в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/malusha-i-zakoldovannyy-tsarevich-2027/?utm_source=calendar&utm_med
+ ium=reminder&utm_campaign=malusha-i-zakoldovannyy-tsarevich-2027
+URL:https://kinovoice.com/coming-soon/malusha-i-zakoldovannyy-tsarevich-202
+ 7/?utm_source=calendar&utm_medium=reminder&utm_campaign=malusha-i-zakoldov
+ annyy-tsarevich-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Малуша и заколдованный царевич» 
+ — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

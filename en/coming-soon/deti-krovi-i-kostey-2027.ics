@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Children of Blood and Bone”
+X-WR-CALNAME:“Children of Blood and Bone”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:deti-krovi-i-kostey-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:“Children of Blood and Bone” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/deti-kr
+ ovi-i-kostey-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=de
+ ti-krovi-i-kostey-2027
+URL:https://kinovoice.com/en/coming-soon/deti-krovi-i-kostey-2027/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=deti-krovi-i-kostey-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Children of Blood and Bone” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

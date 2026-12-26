@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Wanted Man”
+X-WR-CALNAME:“The Wanted Man”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:razyskivaemyy-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:“The Wanted Man”: episodes 1–2
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/razyskivaemyy-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=razyskivaemyy-serial
+URL:https://kinovoice.com/en/coming-soon/razyskivaemyy-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Wanted Man”: episodes 1–2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:razyskivaemyy-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:“The Wanted Man”: episode 3
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/razyskivaemyy-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=razyskivaemyy-serial
+URL:https://kinovoice.com/en/coming-soon/razyskivaemyy-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Wanted Man”: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:razyskivaemyy-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:“The Wanted Man”: episode 4
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/razyskivaemyy-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=razyskivaemyy-serial
+URL:https://kinovoice.com/en/coming-soon/razyskivaemyy-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Wanted Man”: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:razyskivaemyy-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:“The Wanted Man”: episode 5
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/razyskivaemyy-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=razyskivaemyy-serial
+URL:https://kinovoice.com/en/coming-soon/razyskivaemyy-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Wanted Man”: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:razyskivaemyy-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:“The Wanted Man”: episode 6
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/razyskivaemyy-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=razyskivaemyy-serial
+URL:https://kinovoice.com/en/coming-soon/razyskivaemyy-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Wanted Man”: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:razyskivaemyy-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:“The Wanted Man”: episode 7
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/razyskivaemyy-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=razyskivaemyy-serial
+URL:https://kinovoice.com/en/coming-soon/razyskivaemyy-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Wanted Man”: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:razyskivaemyy-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:“The Wanted Man”: episode 8
+DESCRIPTION:Where to watch: Apple TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/razyskivaemyy-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=razyskivaemyy-serial
+URL:https://kinovoice.com/en/coming-soon/razyskivaemyy-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=razyskivaemyy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Wanted Man”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

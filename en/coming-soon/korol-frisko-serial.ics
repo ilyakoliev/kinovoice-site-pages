@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Frisco King”
+X-WR-CALNAME:“Frisco King”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:korol-frisko-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:“Frisco King”: episode 3
+DESCRIPTION:Where to watch: Paramount+\nDates and details: https://kinovoic
+ e.com/en/coming-soon/korol-frisko-serial/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=korol-frisko-serial
+URL:https://kinovoice.com/en/coming-soon/korol-frisko-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Frisco King”: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:korol-frisko-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“Frisco King”: episode 4
+DESCRIPTION:Where to watch: Paramount+\nDates and details: https://kinovoic
+ e.com/en/coming-soon/korol-frisko-serial/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=korol-frisko-serial
+URL:https://kinovoice.com/en/coming-soon/korol-frisko-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Frisco King”: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:korol-frisko-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:“Frisco King”: episode 5
+DESCRIPTION:Where to watch: Paramount+\nDates and details: https://kinovoic
+ e.com/en/coming-soon/korol-frisko-serial/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=korol-frisko-serial
+URL:https://kinovoice.com/en/coming-soon/korol-frisko-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Frisco King”: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:korol-frisko-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:“Frisco King”: episode 6
+DESCRIPTION:Where to watch: Paramount+\nDates and details: https://kinovoic
+ e.com/en/coming-soon/korol-frisko-serial/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=korol-frisko-serial
+URL:https://kinovoice.com/en/coming-soon/korol-frisko-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Frisco King”: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:korol-frisko-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:“Frisco King”: episode 7
+DESCRIPTION:Where to watch: Paramount+\nDates and details: https://kinovoic
+ e.com/en/coming-soon/korol-frisko-serial/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=korol-frisko-serial
+URL:https://kinovoice.com/en/coming-soon/korol-frisko-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Frisco King”: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:korol-frisko-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:“Frisco King”: episode 8
+DESCRIPTION:Where to watch: Paramount+\nDates and details: https://kinovoic
+ e.com/en/coming-soon/korol-frisko-serial/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=korol-frisko-serial
+URL:https://kinovoice.com/en/coming-soon/korol-frisko-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=korol-frisko-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Frisco King”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

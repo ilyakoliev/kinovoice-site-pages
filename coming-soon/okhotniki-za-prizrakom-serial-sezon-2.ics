@@ -1,0 +1,164 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Охотники за призраком»\, 2 сезон
+X-WR-CALNAME:«Охотники за призраком»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:okhotniki-za-prizrakom-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:«Охотники за призраком»\, 2 сезон: 1–2 
+ серии
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/okhotniki-za-prizrakom-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-prizr
+ akom-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/okhotniki-za-prizrakom-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-prizra
+ kom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Охотники за призраком»\, 2 сезон: 1
+ –2 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:okhotniki-za-prizrakom-serial-sezon-2-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:«Охотники за призраком»\, 2 сезон: 3 се
+ рия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/okhotniki-za-prizrakom-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-prizr
+ akom-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/okhotniki-za-prizrakom-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-prizra
+ kom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Охотники за призраком»\, 2 сезон: 3 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:okhotniki-za-prizrakom-serial-sezon-2-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:«Охотники за призраком»\, 2 сезон: 4 се
+ рия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/okhotniki-za-prizrakom-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-prizr
+ akom-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/okhotniki-za-prizrakom-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-prizra
+ kom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Охотники за призраком»\, 2 сезон: 4 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:okhotniki-za-prizrakom-serial-sezon-2-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:«Охотники за призраком»\, 2 сезон: 5 се
+ рия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/okhotniki-za-prizrakom-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-prizr
+ akom-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/okhotniki-za-prizrakom-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-prizra
+ kom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Охотники за призраком»\, 2 сезон: 5 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:okhotniki-za-prizrakom-serial-sezon-2-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:«Охотники за призраком»\, 2 сезон: 6 се
+ рия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/okhotniki-za-prizrakom-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-prizr
+ akom-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/okhotniki-za-prizrakom-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-prizra
+ kom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Охотники за призраком»\, 2 сезон: 6 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:okhotniki-za-prizrakom-serial-sezon-2-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:«Охотники за призраком»\, 2 сезон: 7 се
+ рия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/okhotniki-za-prizrakom-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-prizr
+ akom-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/okhotniki-za-prizrakom-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-prizra
+ kom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Охотники за призраком»\, 2 сезон: 7 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:okhotniki-za-prizrakom-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:«Охотники за призраком»\, 2 сезон: 8 се
+ рия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/okhotniki-za-prizrakom-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-prizr
+ akom-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/okhotniki-za-prizrakom-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=okhotniki-za-prizra
+ kom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Охотники за призраком»\, 2 сезон: 8 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

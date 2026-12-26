@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Lyubopytnaya Varvara. Tayny vostoka”
+X-WR-CALNAME:“Lyubopytnaya Varvara. Tayny vostoka”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lyubopytnaya-varvara-tayny-vostoka-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:“Lyubopytnaya Varvara. Tayny vostoka” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/lyubopy
+ tnaya-varvara-tayny-vostoka-2027/?utm_source=calendar&utm_medium=reminder&
+ utm_campaign=lyubopytnaya-varvara-tayny-vostoka-2027
+URL:https://kinovoice.com/en/coming-soon/lyubopytnaya-varvara-tayny-vostoka
+ -2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=lyubopytnaya-v
+ arvara-tayny-vostoka-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Lyubopytnaya Varvara. Tayny vostoka” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

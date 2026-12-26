@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Неумеющая общаться вдова юки-онна и п
+ роклятое кольцо»
+X-WR-CALNAME:«Неумеющая общаться вдова юки-онн
+ а и проклятое кольцо»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:neumeyuschaya-obschatsya-vdova-yuki-onna-i-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:«Неумеющая общаться вдова юки-онна и
+  проклятое кольцо»: 8 серия
+DESCRIPTION:Где смотреть: BS11\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/neumeyuschaya-obschatsya-vdova-yuki-
+ onna-i-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=neumey
+ uschaya-obschatsya-vdova-yuki-onna-i-serial
+URL:https://kinovoice.com/coming-soon/neumeyuschaya-obschatsya-vdova-yuki-o
+ nna-i-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=neumeyu
+ schaya-obschatsya-vdova-yuki-onna-i-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Неумеющая общаться вдова юки-онн
+ а и проклятое кольцо»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

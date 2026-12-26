@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Doctor X: Mafia in White”
+X-WR-CALNAME:“Doctor X: Mafia in White”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:doktor-iks-epokha-beloy-mafii-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:“Doctor X: Mafia in White”: episode 12
+DESCRIPTION:Where to watch: SBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/doktor-iks-epokha-beloy-mafii-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=doktor-iks-epokha-beloy-mafii-serial
+URL:https://kinovoice.com/en/coming-soon/doktor-iks-epokha-beloy-mafii-seri
+ al/?utm_source=calendar&utm_medium=reminder&utm_campaign=doktor-iks-epokha
+ -beloy-mafii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Doctor X: Mafia in White”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

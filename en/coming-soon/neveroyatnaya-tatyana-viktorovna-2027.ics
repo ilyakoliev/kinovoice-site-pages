@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Incredible Tatyana Viktorovna”
+X-WR-CALNAME:“Incredible Tatyana Viktorovna”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:neveroyatnaya-tatyana-viktorovna-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:“Incredible Tatyana Viktorovna” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/neveroy
+ atnaya-tatyana-viktorovna-2027/?utm_source=calendar&utm_medium=reminder&ut
+ m_campaign=neveroyatnaya-tatyana-viktorovna-2027
+URL:https://kinovoice.com/en/coming-soon/neveroyatnaya-tatyana-viktorovna-2
+ 027/?utm_source=calendar&utm_medium=reminder&utm_campaign=neveroyatnaya-ta
+ tyana-viktorovna-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Incredible Tatyana Viktorovna” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

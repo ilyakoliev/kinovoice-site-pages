@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Doctor Foster”\, season 3
+X-WR-CALNAME:“Doctor Foster”\, season 3
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:doktor-foster-serial-sezon-3-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“Doctor Foster”\, season 3: episode 1
+DESCRIPTION:Where to watch: BBC One\nDates and details: https://kinovoice.c
+ om/en/coming-soon/doktor-foster-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=doktor-foster-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/doktor-foster-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=doktor-foster-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Doctor Foster”\, season 3: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:doktor-foster-serial-sezon-3-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:“Doctor Foster”\, season 3: episode 2
+DESCRIPTION:Where to watch: BBC One\nDates and details: https://kinovoice.c
+ om/en/coming-soon/doktor-foster-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=doktor-foster-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/doktor-foster-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=doktor-foster-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Doctor Foster”\, season 3: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:doktor-foster-serial-sezon-3-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:“Doctor Foster”\, season 3: episode 3
+DESCRIPTION:Where to watch: BBC One\nDates and details: https://kinovoice.c
+ om/en/coming-soon/doktor-foster-serial-sezon-3/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=doktor-foster-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/doktor-foster-serial-sezon-3/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=doktor-foster-serial-sezo
+ n-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Doctor Foster”\, season 3: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

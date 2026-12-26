@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Любопытная Варвара. Тайны востока»
+X-WR-CALNAME:«Любопытная Варвара. Тайны восток
+ а»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lyubopytnaya-varvara-tayny-vostoka-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:«Любопытная Варвара. Тайны востока» 
+ — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/lyubopytnaya-varvara-tayny-vostoka-2027/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=lyubopytnaya-varvara-tayny-vostoka-2027
+URL:https://kinovoice.com/coming-soon/lyubopytnaya-varvara-tayny-vostoka-20
+ 27/?utm_source=calendar&utm_medium=reminder&utm_campaign=lyubopytnaya-varv
+ ara-tayny-vostoka-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Любопытная Варвара. Тайны восток
+ а» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

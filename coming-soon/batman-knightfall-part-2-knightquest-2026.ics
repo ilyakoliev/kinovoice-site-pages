@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Бэтмен: Падение рыцаря. Часть вторая»
+X-WR-CALNAME:«Бэтмен: Падение рыцаря. Часть вто
+ рая»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:batman-knightfall-part-2-knightquest-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:«Бэтмен: Падение рыцаря. Часть втора
+ я» — онлайн
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/batman-knightfall-part-2-knightquest-2026/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=batman-knightfall-part-2-knightquest-2026
+URL:https://kinovoice.com/coming-soon/batman-knightfall-part-2-knightquest-
+ 2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=batman-knightfa
+ ll-part-2-knightquest-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Бэтмен: Падение рыцаря. Часть вто
+ рая» — онлайн
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

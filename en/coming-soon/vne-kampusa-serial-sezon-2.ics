@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Off Campus”\, season 2
+X-WR-CALNAME:“Off Campus”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vne-kampusa-serial-sezon-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:“Off Campus”\, season 2 — premiere
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/vne-kampusa-serial-sezon-2/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=vne-kampusa-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/vne-kampusa-serial-sezon-2/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=vne-kampusa-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Off Campus”\, season 2 — premiere
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

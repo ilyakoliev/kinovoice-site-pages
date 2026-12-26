@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Naughty»
+X-WR-CALNAME:«Naughty»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:naughty-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:«Naughty» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/naughty-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=
+ naughty-2027
+URL:https://kinovoice.com/coming-soon/naughty-2027/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=naughty-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Naughty» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Падение и взлёт Реджи Динкинса»\, 2 се
+ зон
+X-WR-CALNAME:«Падение и взлёт Реджи Динкинса»\,
+  2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:padenie-i-vzlyot-redzhi-dinkinsa-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:«Падение и взлёт Реджи Динкинса»\, 2 с
+ езон: 8 серия
+DESCRIPTION:Где смотреть: NBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/padenie-i-vzlyot-redzhi-dinkinsa-ser
+ ial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=padenie-
+ i-vzlyot-redzhi-dinkinsa-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/padenie-i-vzlyot-redzhi-dinkinsa-seri
+ al-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=padenie-i
+ -vzlyot-redzhi-dinkinsa-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Падение и взлёт Реджи Динкинса»\, 
+ 2 сезон: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:padenie-i-vzlyot-redzhi-dinkinsa-serial-sezon-2-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:«Падение и взлёт Реджи Динкинса»\, 2 с
+ езон: 9–10 серии
+DESCRIPTION:Где смотреть: NBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/padenie-i-vzlyot-redzhi-dinkinsa-ser
+ ial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=padenie-
+ i-vzlyot-redzhi-dinkinsa-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/padenie-i-vzlyot-redzhi-dinkinsa-seri
+ al-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=padenie-i
+ -vzlyot-redzhi-dinkinsa-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Падение и взлёт Реджи Динкинса»\, 
+ 2 сезон: 9–10 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

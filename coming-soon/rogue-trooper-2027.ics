@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Rogue Trooper»
+X-WR-CALNAME:«Rogue Trooper»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rogue-trooper-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:«Rogue Trooper» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/rogue-trooper-2027/?utm_source=calendar&utm_medium=reminder&utm_cam
+ paign=rogue-trooper-2027
+URL:https://kinovoice.com/coming-soon/rogue-trooper-2027/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=rogue-trooper-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Rogue Trooper» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

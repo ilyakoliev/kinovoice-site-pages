@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Beekeeper 2”
+X-WR-CALNAME:“The Beekeeper 2”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pchelovod-2-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:“The Beekeeper 2” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/pchelov
+ od-2-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=pchelovod-
+ 2-2027
+URL:https://kinovoice.com/en/coming-soon/pchelovod-2-2027/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=pchelovod-2-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Beekeeper 2” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

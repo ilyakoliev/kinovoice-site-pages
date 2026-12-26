@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Spider-Man: Beyond the Spider-Verse”
+X-WR-CALNAME:“Spider-Man: Beyond the Spider-Verse”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:chelovek-pauk-za-predelami-vselennoy-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:“Spider-Man: Beyond the Spider-Verse” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/chelove
+ k-pauk-za-predelami-vselennoy-2027/?utm_source=calendar&utm_medium=reminde
+ r&utm_campaign=chelovek-pauk-za-predelami-vselennoy-2027
+URL:https://kinovoice.com/en/coming-soon/chelovek-pauk-za-predelami-vselenn
+ oy-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=chelovek-pau
+ k-za-predelami-vselennoy-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Spider-Man: Beyond the Spider-Verse” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

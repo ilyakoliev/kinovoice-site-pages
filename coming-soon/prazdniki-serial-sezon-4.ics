@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Праздники»\, 4 сезон
+X-WR-CALNAME:«Праздники»\, 4 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:prazdniki-serial-sezon-4-17@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:«Праздники»\, 4 сезон: 17–18 серии
+DESCRIPTION:Где смотреть: ТНТ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/prazdniki-serial-sezon-4/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=prazdniki-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/prazdniki-serial-sezon-4/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=prazdniki-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Праздники»\, 4 сезон: 17–18 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prazdniki-serial-sezon-4-19@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:«Праздники»\, 4 сезон: 19–20 серии
+DESCRIPTION:Где смотреть: ТНТ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/prazdniki-serial-sezon-4/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=prazdniki-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/prazdniki-serial-sezon-4/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=prazdniki-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Праздники»\, 4 сезон: 19–20 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

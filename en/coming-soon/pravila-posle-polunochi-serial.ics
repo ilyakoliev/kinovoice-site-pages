@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Rules”
+X-WR-CALNAME:“The Rules”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pravila-posle-polunochi-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:“The Rules”: episode 8
+DESCRIPTION:Where to watch: Viu\nDates and details: https://kinovoice.com/e
+ n/coming-soon/pravila-posle-polunochi-serial/?utm_source=calendar&utm_medi
+ um=reminder&utm_campaign=pravila-posle-polunochi-serial
+URL:https://kinovoice.com/en/coming-soon/pravila-posle-polunochi-serial/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=pravila-posle-polunochi
+ -serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Rules”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

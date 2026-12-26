@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Bloodaxe”
+X-WR-CALNAME:“Bloodaxe”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bloodaxe-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:“Bloodaxe”: episodes 1–8
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/bloodaxe-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=bloodaxe-serial
+URL:https://kinovoice.com/en/coming-soon/bloodaxe-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=bloodaxe-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Bloodaxe”: episodes 1–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

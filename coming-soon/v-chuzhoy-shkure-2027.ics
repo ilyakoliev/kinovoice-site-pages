@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«В чужой шкуре»
+X-WR-CALNAME:«В чужой шкуре»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:v-chuzhoy-shkure-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:«В чужой шкуре» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/v-chuzhoy-shkure-2027/?utm_source=calendar&utm_medium=reminder&utm_
+ campaign=v-chuzhoy-shkure-2027
+URL:https://kinovoice.com/coming-soon/v-chuzhoy-shkure-2027/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=v-chuzhoy-shkure-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«В чужой шкуре» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

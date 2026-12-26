@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Chosen”\, season 6
+X-WR-CALNAME:“The Chosen”\, season 6
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:izbrannye-serial-sezon-6-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:“The Chosen”\, season 6: episode 6
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/izbrannye-serial-sezon-6/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=izbrannye-serial-sezon-6
+URL:https://kinovoice.com/en/coming-soon/izbrannye-serial-sezon-6/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=izbrannye-serial-sezon-6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Chosen”\, season 6: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

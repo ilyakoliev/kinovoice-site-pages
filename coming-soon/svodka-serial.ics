@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Сводка»
+X-WR-CALNAME:«Сводка»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:svodka-serial@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:«Сводка» — премьера
+DESCRIPTION:Где смотреть: Canal+\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/svodka-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=svodka-serial
+URL:https://kinovoice.com/coming-soon/svodka-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=svodka-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Сводка» — премьера
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

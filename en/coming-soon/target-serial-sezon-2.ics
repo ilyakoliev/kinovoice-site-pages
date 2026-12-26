@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Target”\, season 2
+X-WR-CALNAME:“Target”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:target-serial-sezon-2-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:“Target”\, season 2: episodes 12–13
+DESCRIPTION:Where to watch: START\nDates and details: https://kinovoice.com
+ /en/coming-soon/target-serial-sezon-2/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=target-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/target-serial-sezon-2/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=target-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Target”\, season 2: episodes 12–13
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

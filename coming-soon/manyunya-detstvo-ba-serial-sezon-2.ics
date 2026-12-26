@@ -1,0 +1,220 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Манюня: Детство Ба»\, 2 сезон
+X-WR-CALNAME:«Манюня: Детство Ба»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:manyunya-detstvo-ba-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:«Манюня: Детство Ба»\, 2 сезон: 1 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-se
+ rial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Манюня: Детство Ба»\, 2 сезон: 1 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manyunya-detstvo-ba-serial-sezon-2-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:«Манюня: Детство Ба»\, 2 сезон: 2 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-se
+ rial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Манюня: Детство Ба»\, 2 сезон: 2 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manyunya-detstvo-ba-serial-sezon-2-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:«Манюня: Детство Ба»\, 2 сезон: 3 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-se
+ rial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Манюня: Детство Ба»\, 2 сезон: 3 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manyunya-detstvo-ba-serial-sezon-2-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:«Манюня: Детство Ба»\, 2 сезон: 4 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-se
+ rial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Манюня: Детство Ба»\, 2 сезон: 4 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manyunya-detstvo-ba-serial-sezon-2-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:«Манюня: Детство Ба»\, 2 сезон: 5 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-se
+ rial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Манюня: Детство Ба»\, 2 сезон: 5 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manyunya-detstvo-ba-serial-sezon-2-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:«Манюня: Детство Ба»\, 2 сезон: 6 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-se
+ rial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Манюня: Детство Ба»\, 2 сезон: 6 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manyunya-detstvo-ba-serial-sezon-2-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Манюня: Детство Ба»\, 2 сезон: 7 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-se
+ rial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Манюня: Детство Ба»\, 2 сезон: 7 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manyunya-detstvo-ba-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:«Манюня: Детство Ба»\, 2 сезон: 8 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-se
+ rial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Манюня: Детство Ба»\, 2 сезон: 8 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manyunya-detstvo-ba-serial-sezon-2-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:«Манюня: Детство Ба»\, 2 сезон: 9 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-se
+ rial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Манюня: Детство Ба»\, 2 сезон: 9 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manyunya-detstvo-ba-serial-sezon-2-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:«Манюня: Детство Ба»\, 2 сезон: 10 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/manyunya-detstvo-ba-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=manyunya-detstvo-ba-se
+ rial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Манюня: Детство Ба»\, 2 сезон: 10 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

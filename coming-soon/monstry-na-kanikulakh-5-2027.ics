@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Монстры на каникулах 5»
+X-WR-CALNAME:«Монстры на каникулах 5»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:monstry-na-kanikulakh-5-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:«Монстры на каникулах 5» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/monstry-na-kanikulakh-5-2027/?utm_source=calendar&utm_medium=remind
+ er&utm_campaign=monstry-na-kanikulakh-5-2027
+URL:https://kinovoice.com/coming-soon/monstry-na-kanikulakh-5-2027/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=monstry-na-kanikulakh-5-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Монстры на каникулах 5» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

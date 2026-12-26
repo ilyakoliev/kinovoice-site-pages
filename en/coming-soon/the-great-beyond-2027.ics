@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Great Beyond”
+X-WR-CALNAME:“The Great Beyond”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-great-beyond-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:“The Great Beyond” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/the-gre
+ at-beyond-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=the-g
+ reat-beyond-2027
+URL:https://kinovoice.com/en/coming-soon/the-great-beyond-2027/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-great-beyond-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Great Beyond” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

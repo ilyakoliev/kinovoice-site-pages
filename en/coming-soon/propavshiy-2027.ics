@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Propavshy”
+X-WR-CALNAME:“Propavshy”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:propavshiy-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:“Propavshy” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/propavs
+ hiy-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=propavshiy-
+ 2027
+URL:https://kinovoice.com/en/coming-soon/propavshiy-2027/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=propavshiy-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Propavshy” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

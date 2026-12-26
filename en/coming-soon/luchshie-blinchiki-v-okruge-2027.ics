@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Best Pancakes in the County”
+X-WR-CALNAME:“Best Pancakes in the County”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:luchshie-blinchiki-v-okruge-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:“Best Pancakes in the County” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/luchshi
+ e-blinchiki-v-okruge-2027/?utm_source=calendar&utm_medium=reminder&utm_cam
+ paign=luchshie-blinchiki-v-okruge-2027
+URL:https://kinovoice.com/en/coming-soon/luchshie-blinchiki-v-okruge-2027/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=luchshie-blinchiki-v-
+ okruge-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Best Pancakes in the County” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

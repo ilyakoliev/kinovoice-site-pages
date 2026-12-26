@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“I'm Dating a Dark Summoner”
+X-WR-CALNAME:“I'm Dating a Dark Summoner”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ya-vstrechayus-s-tyomnym-prizyvatelem-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:“I'm Dating a Dark Summoner”: episode 12
+DESCRIPTION:Where to watch: AT-X\nDates and details: https://kinovoice.com/
+ en/coming-soon/ya-vstrechayus-s-tyomnym-prizyvatelem-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=ya-vstrechayus-s-tyomnym-prizyvate
+ lem-serial
+URL:https://kinovoice.com/en/coming-soon/ya-vstrechayus-s-tyomnym-prizyvate
+ lem-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=ya-vstrec
+ hayus-s-tyomnym-prizyvatelem-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“I'm Dating a Dark Summoner”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

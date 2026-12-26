@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«С девяти до шести»
+X-WR-CALNAME:«С девяти до шести»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:s-devyati-do-shesti-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:«С девяти до шести»: 10 серия
+DESCRIPTION:Где смотреть: SBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/s-devyati-do-shesti-serial/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=s-devyati-do-shesti-serial
+URL:https://kinovoice.com/coming-soon/s-devyati-do-shesti-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=s-devyati-do-shesti-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«С девяти до шести»: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

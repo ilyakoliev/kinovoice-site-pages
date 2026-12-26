@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Romanovs: Devotion and Betrayal”
+X-WR-CALNAME:“The Romanovs: Devotion and Betrayal”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:romanovy-predannost-i-predatelstvo-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:“The Romanovs: Devotion and Betrayal” — in cinemas
+DESCRIPTION:Where to watch: Kinopoisk\, Okko\nDates and details: https://ki
+ novoice.com/en/coming-soon/romanovy-predannost-i-predatelstvo-2026/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=romanovy-predannost-i-preda
+ telstvo-2026
+URL:https://kinovoice.com/en/coming-soon/romanovy-predannost-i-predatelstvo
+ -2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=romanovy-preda
+ nnost-i-predatelstvo-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Romanovs: Devotion and Betrayal” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

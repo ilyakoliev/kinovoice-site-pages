@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Страна пожаров»\, 5 сезон
+X-WR-CALNAME:«Страна пожаров»\, 5 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:strana-pozharov-serial-sezon-5-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:«Страна пожаров»\, 5 сезон: 9 серия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/strana-pozharov-serial-sezon-5/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=strana-pozharov-serial-se
+ zon-5
+URL:https://kinovoice.com/coming-soon/strana-pozharov-serial-sezon-5/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=strana-pozharov-serial-sez
+ on-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Страна пожаров»\, 5 сезон: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:strana-pozharov-serial-sezon-5-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:«Страна пожаров»\, 5 сезон: 10 серия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/strana-pozharov-serial-sezon-5/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=strana-pozharov-serial-se
+ zon-5
+URL:https://kinovoice.com/coming-soon/strana-pozharov-serial-sezon-5/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=strana-pozharov-serial-sez
+ on-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Страна пожаров»\, 5 сезон: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:strana-pozharov-serial-sezon-5-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:«Страна пожаров»\, 5 сезон: 11 серия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/strana-pozharov-serial-sezon-5/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=strana-pozharov-serial-se
+ zon-5
+URL:https://kinovoice.com/coming-soon/strana-pozharov-serial-sezon-5/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=strana-pozharov-serial-sez
+ on-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Страна пожаров»\, 5 сезон: 11 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:strana-pozharov-serial-sezon-5-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:«Страна пожаров»\, 5 сезон: 12 серия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/strana-pozharov-serial-sezon-5/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=strana-pozharov-serial-se
+ zon-5
+URL:https://kinovoice.com/coming-soon/strana-pozharov-serial-sezon-5/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=strana-pozharov-serial-sez
+ on-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Страна пожаров»\, 5 сезон: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:strana-pozharov-serial-sezon-5-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:«Страна пожаров»\, 5 сезон: 13 серия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/strana-pozharov-serial-sezon-5/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=strana-pozharov-serial-se
+ zon-5
+URL:https://kinovoice.com/coming-soon/strana-pozharov-serial-sezon-5/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=strana-pozharov-serial-sez
+ on-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Страна пожаров»\, 5 сезон: 13 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

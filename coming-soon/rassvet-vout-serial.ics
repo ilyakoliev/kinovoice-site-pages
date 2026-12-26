@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Рассвет Воут»
+X-WR-CALNAME:«Рассвет Воут»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rassvet-vout-serial@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:«Рассвет Воут» — премьера
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/rassvet-vout-serial/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=rassvet-vout-serial
+URL:https://kinovoice.com/coming-soon/rassvet-vout-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=rassvet-vout-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Рассвет Воут» — премьера
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

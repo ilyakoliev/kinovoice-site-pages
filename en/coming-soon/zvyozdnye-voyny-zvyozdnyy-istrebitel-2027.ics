@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Star Wars: Starfighter”
+X-WR-CALNAME:“Star Wars: Starfighter”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zvyozdnye-voyny-zvyozdnyy-istrebitel-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:“Star Wars: Starfighter” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/zvyozdn
+ ye-voyny-zvyozdnyy-istrebitel-2027/?utm_source=calendar&utm_medium=reminde
+ r&utm_campaign=zvyozdnye-voyny-zvyozdnyy-istrebitel-2027
+URL:https://kinovoice.com/en/coming-soon/zvyozdnye-voyny-zvyozdnyy-istrebit
+ el-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=zvyozdnye-vo
+ yny-zvyozdnyy-istrebitel-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Star Wars: Starfighter” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

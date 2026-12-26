@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Три богатыря и гуси-лебеди»
+X-WR-CALNAME:«Три богатыря и гуси-лебеди»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tri-bogatyrya-i-gusi-lebedi-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:«Три богатыря и гуси-лебеди» — в кин
+ о
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/tri-bogatyrya-i-gusi-lebedi-2026/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=tri-bogatyrya-i-gusi-lebedi-2026
+URL:https://kinovoice.com/coming-soon/tri-bogatyrya-i-gusi-lebedi-2026/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=tri-bogatyrya-i-gusi-leb
+ edi-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Три богатыря и гуси-лебеди» — в к
+ ино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

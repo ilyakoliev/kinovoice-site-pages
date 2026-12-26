@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Волчица и пряности: Торговец встреча
+ ет мудрую волчицу»\, 2 сезон
+X-WR-CALNAME:«Волчица и пряности: Торговец вст
+ речает мудрую волчицу»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:volchitsa-i-pryanosti-torgovets-vstrechaet-mudruyu-serial-sezon-2@kinov
+ oice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:«Волчица и пряности: Торговец встреч
+ ает мудрую волчицу»\, 2 сезон — премьера
+DESCRIPTION:Где смотреть: TV Tokyo\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/volchitsa-i-pryanosti-torgovets-
+ vstrechaet-mudruyu-serial-sezon-2/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=volchitsa-i-pryanosti-torgovets-vstrechaet-mudruyu-serial-se
+ zon-2
+URL:https://kinovoice.com/coming-soon/volchitsa-i-pryanosti-torgovets-vstre
+ chaet-mudruyu-serial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_
+ campaign=volchitsa-i-pryanosti-torgovets-vstrechaet-mudruyu-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Волчица и пряности: Торговец встр
+ ечает мудрую волчицу»\, 2 сезон — премьер
+ а
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

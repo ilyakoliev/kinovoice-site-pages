@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Trigger”\, season 4
+X-WR-CALNAME:“Trigger”\, season 4
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:trigger-serial-sezon-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:“Trigger”\, season 4 — premiere
+DESCRIPTION:Where to watch: Kinopoisk\nDates and details: https://kinovoice
+ .com/en/coming-soon/trigger-serial-sezon-4/?utm_source=calendar&utm_medium
+ =reminder&utm_campaign=trigger-serial-sezon-4
+URL:https://kinovoice.com/en/coming-soon/trigger-serial-sezon-4/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=trigger-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Trigger”\, season 4 — premiere
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

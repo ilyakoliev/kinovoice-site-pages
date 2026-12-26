@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Котовасия»
+X-WR-CALNAME:«Котовасия»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kotovasiya-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:«Котовасия» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/kotovasiya-2027/?utm_source=calendar&utm_medium=reminder&utm_campai
+ gn=kotovasiya-2027
+URL:https://kinovoice.com/coming-soon/kotovasiya-2027/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=kotovasiya-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Котовасия» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

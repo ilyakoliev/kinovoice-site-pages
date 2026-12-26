@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Галеристка»
+X-WR-CALNAME:«Галеристка»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:galeristka-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:«Галеристка» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/galeristka-2026/?utm_source=calendar&utm_medium=reminder&utm_campai
+ gn=galeristka-2026
+URL:https://kinovoice.com/coming-soon/galeristka-2026/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=galeristka-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Галеристка» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

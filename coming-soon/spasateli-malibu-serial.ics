@@ -1,0 +1,226 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Спасатели Малибу»
+X-WR-CALNAME:«Спасатели Малибу»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:«Спасатели Малибу»: 1 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Спасатели Малибу»: 1 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:«Спасатели Малибу»: 2 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Спасатели Малибу»: 2 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:«Спасатели Малибу»: 3 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Спасатели Малибу»: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:«Спасатели Малибу»: 4 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Спасатели Малибу»: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:«Спасатели Малибу»: 5 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Спасатели Малибу»: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:«Спасатели Малибу»: 6 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Спасатели Малибу»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:«Спасатели Малибу»: 7 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Спасатели Малибу»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:«Спасатели Малибу»: 8 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Спасатели Малибу»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:«Спасатели Малибу»: 9 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Спасатели Малибу»: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:«Спасатели Малибу»: 10 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Спасатели Малибу»: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:«Спасатели Малибу»: 11 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Спасатели Малибу»: 11 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spasateli-malibu-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:«Спасатели Малибу»: 12 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+URL:https://kinovoice.com/coming-soon/spasateli-malibu-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=spasateli-malibu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Спасатели Малибу»: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

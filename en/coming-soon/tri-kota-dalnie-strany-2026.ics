@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Tri kota. Dalniye strany”
+X-WR-CALNAME:“Tri kota. Dalniye strany”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tri-kota-dalnie-strany-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:“Tri kota. Dalniye strany” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/tri-kot
+ a-dalnie-strany-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign
+ =tri-kota-dalnie-strany-2026
+URL:https://kinovoice.com/en/coming-soon/tri-kota-dalnie-strany-2026/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=tri-kota-dalnie-strany-202
+ 6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Tri kota. Dalniye strany” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

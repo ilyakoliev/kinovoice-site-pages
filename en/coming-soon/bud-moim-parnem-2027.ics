@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Be My Boyfriend”
+X-WR-CALNAME:“Be My Boyfriend”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bud-moim-parnem-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:“Be My Boyfriend” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/bud-moi
+ m-parnem-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=bud-mo
+ im-parnem-2027
+URL:https://kinovoice.com/en/coming-soon/bud-moim-parnem-2027/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=bud-moim-parnem-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Be My Boyfriend” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Война»
+X-WR-CALNAME:«Война»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:voyna-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:«Война»: 8 серия
+DESCRIPTION:Где смотреть: Sky Atlantic\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/voyna-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=voyna-serial
+URL:https://kinovoice.com/coming-soon/voyna-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=voyna-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Война»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

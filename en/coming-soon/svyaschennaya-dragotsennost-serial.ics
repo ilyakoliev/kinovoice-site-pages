@@ -1,0 +1,162 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Sacred Jewel”
+X-WR-CALNAME:“Sacred Jewel”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:“Sacred Jewel”: episode 7
+DESCRIPTION:Where to watch: JTBC\nDates and details: https://kinovoice.com/
+ en/coming-soon/svyaschennaya-dragotsennost-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=svyaschennaya-dragotsennost-serial
+URL:https://kinovoice.com/en/coming-soon/svyaschennaya-dragotsennost-serial
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-drago
+ tsennost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sacred Jewel”: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:“Sacred Jewel”: episode 8
+DESCRIPTION:Where to watch: JTBC\nDates and details: https://kinovoice.com/
+ en/coming-soon/svyaschennaya-dragotsennost-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=svyaschennaya-dragotsennost-serial
+URL:https://kinovoice.com/en/coming-soon/svyaschennaya-dragotsennost-serial
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-drago
+ tsennost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sacred Jewel”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:“Sacred Jewel”: episode 9
+DESCRIPTION:Where to watch: JTBC\nDates and details: https://kinovoice.com/
+ en/coming-soon/svyaschennaya-dragotsennost-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=svyaschennaya-dragotsennost-serial
+URL:https://kinovoice.com/en/coming-soon/svyaschennaya-dragotsennost-serial
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-drago
+ tsennost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sacred Jewel”: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:“Sacred Jewel”: episode 10
+DESCRIPTION:Where to watch: JTBC\nDates and details: https://kinovoice.com/
+ en/coming-soon/svyaschennaya-dragotsennost-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=svyaschennaya-dragotsennost-serial
+URL:https://kinovoice.com/en/coming-soon/svyaschennaya-dragotsennost-serial
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-drago
+ tsennost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sacred Jewel”: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:“Sacred Jewel”: episode 11
+DESCRIPTION:Where to watch: JTBC\nDates and details: https://kinovoice.com/
+ en/coming-soon/svyaschennaya-dragotsennost-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=svyaschennaya-dragotsennost-serial
+URL:https://kinovoice.com/en/coming-soon/svyaschennaya-dragotsennost-serial
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-drago
+ tsennost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sacred Jewel”: episode 11
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:“Sacred Jewel”: episode 12
+DESCRIPTION:Where to watch: JTBC\nDates and details: https://kinovoice.com/
+ en/coming-soon/svyaschennaya-dragotsennost-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=svyaschennaya-dragotsennost-serial
+URL:https://kinovoice.com/en/coming-soon/svyaschennaya-dragotsennost-serial
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-drago
+ tsennost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sacred Jewel”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:“Sacred Jewel”: episode 13
+DESCRIPTION:Where to watch: JTBC\nDates and details: https://kinovoice.com/
+ en/coming-soon/svyaschennaya-dragotsennost-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=svyaschennaya-dragotsennost-serial
+URL:https://kinovoice.com/en/coming-soon/svyaschennaya-dragotsennost-serial
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-drago
+ tsennost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sacred Jewel”: episode 13
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-14@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:“Sacred Jewel”: episode 14
+DESCRIPTION:Where to watch: JTBC\nDates and details: https://kinovoice.com/
+ en/coming-soon/svyaschennaya-dragotsennost-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=svyaschennaya-dragotsennost-serial
+URL:https://kinovoice.com/en/coming-soon/svyaschennaya-dragotsennost-serial
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-drago
+ tsennost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sacred Jewel”: episode 14
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«По осколкам твоего сердца»
+X-WR-CALNAME:«По осколкам твоего сердца»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:po-oskolkam-tvoego-serdtsa-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:«По осколкам твоего сердца» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/po-oskolkam-tvoego-serdtsa-2027/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=po-oskolkam-tvoego-serdtsa-2027
+URL:https://kinovoice.com/coming-soon/po-oskolkam-tvoego-serdtsa-2027/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=po-oskolkam-tvoego-serdts
+ a-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«По осколкам твоего сердца» — в ки
+ но
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

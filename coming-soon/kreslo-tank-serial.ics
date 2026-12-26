@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Кресло-танк»
+X-WR-CALNAME:«Кресло-танк»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kreslo-tank-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:«Кресло-танк»: 12 серия
+DESCRIPTION:Где смотреть: TOKYO MX\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/kreslo-tank-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=kreslo-tank-serial
+URL:https://kinovoice.com/coming-soon/kreslo-tank-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=kreslo-tank-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Кресло-танк»: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

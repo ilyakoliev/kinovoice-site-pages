@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Финес и Ферб»\, 6 сезон
+X-WR-CALNAME:«Финес и Ферб»\, 6 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fines-i-ferb-serial-sezon-6-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:«Финес и Ферб»\, 6 сезон: 3 серия
+DESCRIPTION:Где смотреть: Disney XD\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/fines-i-ferb-serial-sezon-6/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=fines-i-ferb-serial-se
+ zon-6
+URL:https://kinovoice.com/coming-soon/fines-i-ferb-serial-sezon-6/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=fines-i-ferb-serial-sezon-6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Финес и Ферб»\, 6 сезон: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

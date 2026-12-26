@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“S.W.A.T. Exiles”
+X-WR-CALNAME:“S.W.A.T. Exiles”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:izgnanniki-swat-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:“S.W.A.T. Exiles”: episode 10
+DESCRIPTION:Where to watch: STARZ\nDates and details: https://kinovoice.com
+ /en/coming-soon/izgnanniki-swat-serial/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=izgnanniki-swat-serial
+URL:https://kinovoice.com/en/coming-soon/izgnanniki-swat-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=izgnanniki-swat-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“S.W.A.T. Exiles”: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Убийство Джонбенет Рэмси»
+X-WR-CALNAME:«Убийство Джонбенет Рэмси»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-murder-of-jonbenet-ramsey-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:«Убийство Джонбенет Рэмси»: 1–6 сери
+ и
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/the-murder-of-jonbenet-ramsey-se
+ rial/?utm_source=calendar&utm_medium=reminder&utm_campaign=the-murder-of-j
+ onbenet-ramsey-serial
+URL:https://kinovoice.com/coming-soon/the-murder-of-jonbenet-ramsey-serial/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=the-murder-of-jonben
+ et-ramsey-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Убийство Джонбенет Рэмси»: 1–6 се
+ рии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Баста. Начало игры»
+X-WR-CALNAME:«Баста. Начало игры»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:basta-nachalo-igry-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:«Баста. Начало игры» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/basta-nachalo-igry-2026/?utm_source=calendar&utm_medium=reminder&ut
+ m_campaign=basta-nachalo-igry-2026
+URL:https://kinovoice.com/coming-soon/basta-nachalo-igry-2026/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=basta-nachalo-igry-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Баста. Начало игры» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

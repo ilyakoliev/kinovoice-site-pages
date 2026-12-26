@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“100 Days of Deception”
+X-WR-CALNAME:“100 Days of Deception”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:100-dney-lzhi-serial-16@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:“100 Days of Deception”: episode 16
+DESCRIPTION:Where to watch: tvN\nDates and details: https://kinovoice.com/e
+ n/coming-soon/100-dney-lzhi-serial/?utm_source=calendar&utm_medium=reminde
+ r&utm_campaign=100-dney-lzhi-serial
+URL:https://kinovoice.com/en/coming-soon/100-dney-lzhi-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=100-dney-lzhi-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“100 Days of Deception”: episode 16
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

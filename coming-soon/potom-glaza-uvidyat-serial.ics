@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Потом глаза увидят»
+X-WR-CALNAME:«Потом глаза увидят»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:potom-glaza-uvidyat-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:«Потом глаза увидят»: 1–8 серии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/potom-glaza-uvidyat-serial/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=potom-glaza-uvidyat-seria
+ l
+URL:https://kinovoice.com/coming-soon/potom-glaza-uvidyat-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=potom-glaza-uvidyat-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Потом глаза увидят»: 1–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

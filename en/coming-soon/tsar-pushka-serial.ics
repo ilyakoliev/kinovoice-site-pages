@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Tsar — pushka!”
+X-WR-CALNAME:“Tsar — pushka!”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tsar-pushka-serial@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:“Tsar — pushka!” — premiere
+DESCRIPTION:Where to watch: Kinopoisk\nDates and details: https://kinovoice
+ .com/en/coming-soon/tsar-pushka-serial/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=tsar-pushka-serial
+URL:https://kinovoice.com/en/coming-soon/tsar-pushka-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=tsar-pushka-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Tsar — pushka!” — premiere
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

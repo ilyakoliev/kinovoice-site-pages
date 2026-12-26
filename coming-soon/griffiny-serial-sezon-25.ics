@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Гриффины»\, 25 сезон
+X-WR-CALNAME:«Гриффины»\, 25 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:griffiny-serial-sezon-25-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:«Гриффины»\, 25 сезон: 1 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/griffiny-serial-sezon-25/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=griffiny-serial-sezon-25
+URL:https://kinovoice.com/coming-soon/griffiny-serial-sezon-25/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=griffiny-serial-sezon-25
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Гриффины»\, 25 сезон: 1 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:griffiny-serial-sezon-25-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:«Гриффины»\, 25 сезон: 2 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/griffiny-serial-sezon-25/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=griffiny-serial-sezon-25
+URL:https://kinovoice.com/coming-soon/griffiny-serial-sezon-25/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=griffiny-serial-sezon-25
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Гриффины»\, 25 сезон: 2 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:griffiny-serial-sezon-25-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:«Гриффины»\, 25 сезон: 3–4 серии
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/griffiny-serial-sezon-25/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=griffiny-serial-sezon-25
+URL:https://kinovoice.com/coming-soon/griffiny-serial-sezon-25/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=griffiny-serial-sezon-25
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Гриффины»\, 25 сезон: 3–4 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

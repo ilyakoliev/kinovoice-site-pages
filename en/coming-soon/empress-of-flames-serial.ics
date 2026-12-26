@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Empress of Flames”
+X-WR-CALNAME:“Empress of Flames”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:empress-of-flames-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:“Empress of Flames”: episodes 1–6
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/empress-of-flames-serial/?utm_source=calendar&utm_medium
+ =reminder&utm_campaign=empress-of-flames-serial
+URL:https://kinovoice.com/en/coming-soon/empress-of-flames-serial/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=empress-of-flames-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Empress of Flames”: episodes 1–6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“How to Rob a Bank”
+X-WR-CALNAME:“How to Rob a Bank”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kak-ograbit-bank-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:“How to Rob a Bank” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/kak-ogr
+ abit-bank-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=kak-o
+ grabit-bank-2027
+URL:https://kinovoice.com/en/coming-soon/kak-ograbit-bank-2027/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=kak-ograbit-bank-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“How to Rob a Bank” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

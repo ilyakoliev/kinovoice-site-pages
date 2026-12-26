@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Gravy”
+X-WR-CALNAME:“Gravy”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:navar-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:“Gravy” — in cinemas
+DESCRIPTION:Where to watch: START\nDates and details: https://kinovoice.com
+ /en/coming-soon/navar-2026/?utm_source=calendar&utm_medium=reminder&utm_ca
+ mpaign=navar-2026
+URL:https://kinovoice.com/en/coming-soon/navar-2026/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=navar-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Gravy” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Kennedy Center Honors”\, season 49
+X-WR-CALNAME:“The Kennedy Center Honors”\, season 49
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:premiya-tsentra-kennedi-serial-sezon-49@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:“The Kennedy Center Honors”\, season 49 — premiere
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/premiya-tsentra-kennedi-serial-sezon-49/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=premiya-tsentra-kennedi-serial-sezon-49
+URL:https://kinovoice.com/en/coming-soon/premiya-tsentra-kennedi-serial-sez
+ on-49/?utm_source=calendar&utm_medium=reminder&utm_campaign=premiya-tsentr
+ a-kennedi-serial-sezon-49
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Kennedy Center Honors”\, season 49 — premiere
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

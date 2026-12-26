@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Домовенок Кузя 3»
+X-WR-CALNAME:«Домовенок Кузя 3»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:domovenok-kuzya-3-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:«Домовенок Кузя 3» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/domovenok-kuzya-3-2027/?utm_source=calendar&utm_medium=reminder&utm
+ _campaign=domovenok-kuzya-3-2027
+URL:https://kinovoice.com/coming-soon/domovenok-kuzya-3-2027/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=domovenok-kuzya-3-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Домовенок Кузя 3» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

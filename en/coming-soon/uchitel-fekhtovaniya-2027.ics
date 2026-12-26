@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Fencing Teacher”
+X-WR-CALNAME:“Fencing Teacher”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:uchitel-fekhtovaniya-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:“Fencing Teacher” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/uchitel
+ -fekhtovaniya-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=u
+ chitel-fekhtovaniya-2027
+URL:https://kinovoice.com/en/coming-soon/uchitel-fekhtovaniya-2027/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=uchitel-fekhtovaniya-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Fencing Teacher” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

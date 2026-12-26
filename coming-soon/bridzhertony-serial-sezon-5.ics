@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Бриджертоны»\, 5 сезон
+X-WR-CALNAME:«Бриджертоны»\, 5 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bridzhertony-serial-sezon-5-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:«Бриджертоны»\, 5 сезон: 1–8 серии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bridzhertony-serial-sezon-5/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=bridzhertony-serial-sezo
+ n-5
+URL:https://kinovoice.com/coming-soon/bridzhertony-serial-sezon-5/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=bridzhertony-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Бриджертоны»\, 5 сезон: 1–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Remarried Empress”
+X-WR-CALNAME:“The Remarried Empress”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vtoroy-brak-imperatritsy-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:“The Remarried Empress”: episodes 9–10
+DESCRIPTION:Where to watch: Disney+\nDates and details: https://kinovoice.c
+ om/en/coming-soon/vtoroy-brak-imperatritsy-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=vtoroy-brak-imperatritsy-serial
+URL:https://kinovoice.com/en/coming-soon/vtoroy-brak-imperatritsy-serial/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=vtoroy-brak-imperatrit
+ sy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Remarried Empress”: episodes 9–10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

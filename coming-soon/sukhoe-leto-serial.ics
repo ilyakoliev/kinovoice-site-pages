@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Сухое лето»
+X-WR-CALNAME:«Сухое лето»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sukhoe-leto-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:«Сухое лето»: 5 серия
+DESCRIPTION:Где смотреть: Kanal D\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/sukhoe-leto-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=sukhoe-leto-serial
+URL:https://kinovoice.com/coming-soon/sukhoe-leto-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=sukhoe-leto-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Сухое лето»: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

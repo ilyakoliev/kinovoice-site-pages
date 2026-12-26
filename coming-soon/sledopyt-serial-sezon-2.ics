@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Следопыт»\, 2 сезон
+X-WR-CALNAME:«Следопыт»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sledopyt-serial-sezon-2-19@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:«Следопыт»\, 2 сезон: 19–36 серии
+DESCRIPTION:Где смотреть: Пятый канал\nДаты и п
+ одробности: https://kinovoice.com/coming-soon/sledopyt-serial-se
+ zon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=sledopyt-seria
+ l-sezon-2
+URL:https://kinovoice.com/coming-soon/sledopyt-serial-sezon-2/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=sledopyt-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Следопыт»\, 2 сезон: 19–36 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

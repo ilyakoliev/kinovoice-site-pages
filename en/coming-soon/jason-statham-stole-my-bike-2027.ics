@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Jason Statham Stole My Bike”
+X-WR-CALNAME:“Jason Statham Stole My Bike”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:jason-statham-stole-my-bike-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:“Jason Statham Stole My Bike” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/jason-s
+ tatham-stole-my-bike-2027/?utm_source=calendar&utm_medium=reminder&utm_cam
+ paign=jason-statham-stole-my-bike-2027
+URL:https://kinovoice.com/en/coming-soon/jason-statham-stole-my-bike-2027/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=jason-statham-stole-m
+ y-bike-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Jason Statham Stole My Bike” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

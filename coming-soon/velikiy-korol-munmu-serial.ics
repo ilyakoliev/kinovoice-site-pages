@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Великий король Мунму»
+X-WR-CALNAME:«Великий король Мунму»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:velikiy-korol-munmu-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:«Великий король Мунму»: 12 серия
+DESCRIPTION:Где смотреть: KBS2\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/velikiy-korol-munmu-serial/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=velikiy-korol-munmu-serial
+URL:https://kinovoice.com/coming-soon/velikiy-korol-munmu-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=velikiy-korol-munmu-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Великий король Мунму»: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Hunting Wives”\, season 2
+X-WR-CALNAME:“The Hunting Wives”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zhyony-na-okhote-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:“The Hunting Wives”\, season 2: episodes 1–8
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/zhyony-na-okhote-serial-sezon-2/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=zhyony-na-okhote-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/zhyony-na-okhote-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=zhyony-na-okhote-seria
+ l-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Hunting Wives”\, season 2: episodes 1–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

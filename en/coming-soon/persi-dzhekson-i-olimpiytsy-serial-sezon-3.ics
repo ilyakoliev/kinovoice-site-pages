@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Percy Jackson and the Olympians”\, season 3
+X-WR-CALNAME:“Percy Jackson and the Olympians”\, season 3
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:persi-dzhekson-i-olimpiytsy-serial-sezon-3-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:“Percy Jackson and the Olympians”\, season 3: episodes 7–8
+DESCRIPTION:Where to watch: Disney+\nDates and details: https://kinovoice.c
+ om/en/coming-soon/persi-dzhekson-i-olimpiytsy-serial-sezon-3/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=persi-dzhekson-i-olimpiytsy-seria
+ l-sezon-3
+URL:https://kinovoice.com/en/coming-soon/persi-dzhekson-i-olimpiytsy-serial
+ -sezon-3/?utm_source=calendar&utm_medium=reminder&utm_campaign=persi-dzhek
+ son-i-olimpiytsy-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Percy Jackson and the Olympians”\, season 3: episodes 7–
+ 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

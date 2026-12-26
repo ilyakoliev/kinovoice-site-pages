@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“kiDnap GAME”
+X-WR-CALNAME:“kiDnap GAME”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:igra-v-pokhischenie-serial-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:“kiDnap GAME”: episode 11
+DESCRIPTION:Where to watch: Fuji TV\nDates and details: https://kinovoice.c
+ om/en/coming-soon/igra-v-pokhischenie-serial/?utm_source=calendar&utm_medi
+ um=reminder&utm_campaign=igra-v-pokhischenie-serial
+URL:https://kinovoice.com/en/coming-soon/igra-v-pokhischenie-serial/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=igra-v-pokhischenie-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“kiDnap GAME”: episode 11
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

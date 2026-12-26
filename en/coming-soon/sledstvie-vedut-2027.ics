@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Sledstviye vedut”
+X-WR-CALNAME:“Sledstviye vedut”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sledstvie-vedut-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:“Sledstviye vedut” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/sledstv
+ ie-vedut-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=sledst
+ vie-vedut-2027
+URL:https://kinovoice.com/en/coming-soon/sledstvie-vedut-2027/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=sledstvie-vedut-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sledstviye vedut” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,154 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Invincible”\, season 5
+X-WR-CALNAME:“Invincible”\, season 5
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nepobedimyy-serial-sezon-5-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:“Invincible”\, season 5: episode 1
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Invincible”\, season 5: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nepobedimyy-serial-sezon-5-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:“Invincible”\, season 5: episode 2
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Invincible”\, season 5: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nepobedimyy-serial-sezon-5-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:“Invincible”\, season 5: episode 3
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Invincible”\, season 5: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nepobedimyy-serial-sezon-5-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:“Invincible”\, season 5: episode 4
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Invincible”\, season 5: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nepobedimyy-serial-sezon-5-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:“Invincible”\, season 5: episode 5
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Invincible”\, season 5: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nepobedimyy-serial-sezon-5-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:“Invincible”\, season 5: episode 6
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Invincible”\, season 5: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nepobedimyy-serial-sezon-5-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:“Invincible”\, season 5: episode 7
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Invincible”\, season 5: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nepobedimyy-serial-sezon-5-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:“Invincible”\, season 5: episode 8
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/nepobedimyy-serial-sezon-5/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=nepobedimyy-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Invincible”\, season 5: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Kompashka”
+X-WR-CALNAME:“Kompashka”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kompashka-serial@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:“Kompashka” — premiere
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/kompash
+ ka-serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=kompashka-
+ serial
+URL:https://kinovoice.com/en/coming-soon/kompashka-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=kompashka-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Kompashka” — premiere
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

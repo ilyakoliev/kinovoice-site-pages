@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“A Quiet Place Part III”
+X-WR-CALNAME:“A Quiet Place Part III”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:a-quiet-place-part-iii-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:“A Quiet Place Part III” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/a-quiet
+ -place-part-iii-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign
+ =a-quiet-place-part-iii-2027
+URL:https://kinovoice.com/en/coming-soon/a-quiet-place-part-iii-2027/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=a-quiet-place-part-iii-202
+ 7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“A Quiet Place Part III” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

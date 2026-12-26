@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«ФГУП „ЛУЧ“»
+X-WR-CALNAME:«ФГУП „ЛУЧ“»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fgup-luch-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:«ФГУП „ЛУЧ“»: 5 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/fgup-luch-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=fgup-luch-serial
+URL:https://kinovoice.com/coming-soon/fgup-luch-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=fgup-luch-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«ФГУП „ЛУЧ“»: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fgup-luch-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:«ФГУП „ЛУЧ“»: 6 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/fgup-luch-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=fgup-luch-serial
+URL:https://kinovoice.com/coming-soon/fgup-luch-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=fgup-luch-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«ФГУП „ЛУЧ“»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fgup-luch-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:«ФГУП „ЛУЧ“»: 7 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/fgup-luch-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=fgup-luch-serial
+URL:https://kinovoice.com/coming-soon/fgup-luch-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=fgup-luch-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«ФГУП „ЛУЧ“»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fgup-luch-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:«ФГУП „ЛУЧ“»: 8 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/fgup-luch-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=fgup-luch-serial
+URL:https://kinovoice.com/coming-soon/fgup-luch-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=fgup-luch-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«ФГУП „ЛУЧ“»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

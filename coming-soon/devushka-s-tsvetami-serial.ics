@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Девушка с цветами»
+X-WR-CALNAME:«Девушка с цветами»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:devushka-s-tsvetami-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:«Девушка с цветами»: 12–13 серии
+DESCRIPTION:Где смотреть: TOD\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/devushka-s-tsvetami-serial/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=devushka-s-tsvetami-serial
+URL:https://kinovoice.com/coming-soon/devushka-s-tsvetami-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=devushka-s-tsvetami-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Девушка с цветами»: 12–13 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

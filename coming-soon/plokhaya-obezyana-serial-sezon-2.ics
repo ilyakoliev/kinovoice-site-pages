@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Плохая обезьяна»\, 2 сезон
+X-WR-CALNAME:«Плохая обезьяна»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:plokhaya-obezyana-serial-sezon-2-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:«Плохая обезьяна»\, 2 сезон: 5 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/plokhaya-obezyana-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=plokhaya-obezyana-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/plokhaya-obezyana-serial-sezon-2/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=plokhaya-obezyana-serial
+ -sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Плохая обезьяна»\, 2 сезон: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plokhaya-obezyana-serial-sezon-2-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:«Плохая обезьяна»\, 2 сезон: 6 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/plokhaya-obezyana-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=plokhaya-obezyana-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/plokhaya-obezyana-serial-sezon-2/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=plokhaya-obezyana-serial
+ -sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Плохая обезьяна»\, 2 сезон: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plokhaya-obezyana-serial-sezon-2-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:«Плохая обезьяна»\, 2 сезон: 7 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/plokhaya-obezyana-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=plokhaya-obezyana-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/plokhaya-obezyana-serial-sezon-2/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=plokhaya-obezyana-serial
+ -sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Плохая обезьяна»\, 2 сезон: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plokhaya-obezyana-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:«Плохая обезьяна»\, 2 сезон: 8 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/plokhaya-obezyana-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=plokhaya-obezyana-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/plokhaya-obezyana-serial-sezon-2/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=plokhaya-obezyana-serial
+ -sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Плохая обезьяна»\, 2 сезон: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plokhaya-obezyana-serial-sezon-2-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:«Плохая обезьяна»\, 2 сезон: 9 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/plokhaya-obezyana-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=plokhaya-obezyana-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/plokhaya-obezyana-serial-sezon-2/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=plokhaya-obezyana-serial
+ -sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Плохая обезьяна»\, 2 сезон: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plokhaya-obezyana-serial-sezon-2-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:«Плохая обезьяна»\, 2 сезон: 10 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/plokhaya-obezyana-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=plokhaya-obezyana-s
+ erial-sezon-2
+URL:https://kinovoice.com/coming-soon/plokhaya-obezyana-serial-sezon-2/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=plokhaya-obezyana-serial
+ -sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Плохая обезьяна»\, 2 сезон: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

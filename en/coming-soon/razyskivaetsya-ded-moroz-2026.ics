@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Razyskivayetsya Ded Moroz”
+X-WR-CALNAME:“Razyskivayetsya Ded Moroz”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:razyskivaetsya-ded-moroz-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:“Razyskivayetsya Ded Moroz” — online
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/razyski
+ vaetsya-ded-moroz-2026/?utm_source=calendar&utm_medium=reminder&utm_campai
+ gn=razyskivaetsya-ded-moroz-2026
+URL:https://kinovoice.com/en/coming-soon/razyskivaetsya-ded-moroz-2026/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=razyskivaetsya-ded-moroz
+ -2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Razyskivayetsya Ded Moroz” — online
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

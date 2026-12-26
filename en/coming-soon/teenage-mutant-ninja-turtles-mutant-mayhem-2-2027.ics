@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Teenage Mutant Ninja Turtles: Mutant Mayhem 2”
+X-WR-CALNAME:“Teenage Mutant Ninja Turtles: Mutant Mayhem 2”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:teenage-mutant-ninja-turtles-mutant-mayhem-2-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:“Teenage Mutant Ninja Turtles: Mutant Mayhem 2” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/teenage
+ -mutant-ninja-turtles-mutant-mayhem-2-2027/?utm_source=calendar&utm_medium
+ =reminder&utm_campaign=teenage-mutant-ninja-turtles-mutant-mayhem-2-2027
+URL:https://kinovoice.com/en/coming-soon/teenage-mutant-ninja-turtles-mutan
+ t-mayhem-2-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=teen
+ age-mutant-ninja-turtles-mutant-mayhem-2-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Teenage Mutant Ninja Turtles: Mutant Mayhem 2” — in cine
+ mas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Basta: Start of the Game”
+X-WR-CALNAME:“Basta: Start of the Game”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:basta-nachalo-igry-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:“Basta: Start of the Game” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/basta-n
+ achalo-igry-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=bas
+ ta-nachalo-igry-2026
+URL:https://kinovoice.com/en/coming-soon/basta-nachalo-igry-2026/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=basta-nachalo-igry-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Basta: Start of the Game” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

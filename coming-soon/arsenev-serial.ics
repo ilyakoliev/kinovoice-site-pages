@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Арсеньев»
+X-WR-CALNAME:«Арсеньев»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:arsenev-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:«Арсеньев»: 6 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/arsenev-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=arsenev-serial
+URL:https://kinovoice.com/coming-soon/arsenev-serial/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=arsenev-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Арсеньев»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:arsenev-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:«Арсеньев»: 7 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/arsenev-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=arsenev-serial
+URL:https://kinovoice.com/coming-soon/arsenev-serial/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=arsenev-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Арсеньев»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:arsenev-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:«Арсеньев»: 8 серия
+DESCRIPTION:Где смотреть: Okko\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/arsenev-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=arsenev-serial
+URL:https://kinovoice.com/coming-soon/arsenev-serial/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=arsenev-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Арсеньев»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

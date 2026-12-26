@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Dedmobil”
+X-WR-CALNAME:“Dedmobil”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dedmobil-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:“Dedmobil” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/dedmobi
+ l-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=dedmobil-2026
+URL:https://kinovoice.com/en/coming-soon/dedmobil-2026/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=dedmobil-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dedmobil” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

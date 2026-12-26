@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Ispytaniye schastyem”
+X-WR-CALNAME:“Ispytaniye schastyem”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ispytanie-schastem-serial@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:“Ispytaniye schastyem” — premiere
+DESCRIPTION:Where to watch: Russia-1\nDates and details: https://kinovoice.
+ com/en/coming-soon/ispytanie-schastem-serial/?utm_source=calendar&utm_medi
+ um=reminder&utm_campaign=ispytanie-schastem-serial
+URL:https://kinovoice.com/en/coming-soon/ispytanie-schastem-serial/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=ispytanie-schastem-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ispytaniye schastyem” — premiere
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

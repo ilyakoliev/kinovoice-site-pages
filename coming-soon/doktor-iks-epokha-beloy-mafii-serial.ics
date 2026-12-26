@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Доктор Икс: Эпоха белой мафии»
+X-WR-CALNAME:«Доктор Икс: Эпоха белой мафии»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:doktor-iks-epokha-beloy-mafii-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:«Доктор Икс: Эпоха белой мафии»: 12 се
+ рия
+DESCRIPTION:Где смотреть: SBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/doktor-iks-epokha-beloy-mafii-serial
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=doktor-iks-epokha-b
+ eloy-mafii-serial
+URL:https://kinovoice.com/coming-soon/doktor-iks-epokha-beloy-mafii-serial/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=doktor-iks-epokha-be
+ loy-mafii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Доктор Икс: Эпоха белой мафии»: 12 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

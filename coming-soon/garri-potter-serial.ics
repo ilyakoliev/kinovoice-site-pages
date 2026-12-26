@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Гарри Поттер»
+X-WR-CALNAME:«Гарри Поттер»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:garri-potter-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:«Гарри Поттер»: 1–2 серии
+DESCRIPTION:Где смотреть: HBO\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/garri-potter-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=garri-potter-serial
+URL:https://kinovoice.com/coming-soon/garri-potter-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=garri-potter-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Гарри Поттер»: 1–2 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garri-potter-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:«Гарри Поттер»: 3 серия
+DESCRIPTION:Где смотреть: HBO\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/garri-potter-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=garri-potter-serial
+URL:https://kinovoice.com/coming-soon/garri-potter-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=garri-potter-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Гарри Поттер»: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garri-potter-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:«Гарри Поттер»: 4 серия
+DESCRIPTION:Где смотреть: HBO\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/garri-potter-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=garri-potter-serial
+URL:https://kinovoice.com/coming-soon/garri-potter-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=garri-potter-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Гарри Поттер»: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garri-potter-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:«Гарри Поттер»: 5 серия
+DESCRIPTION:Где смотреть: HBO\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/garri-potter-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=garri-potter-serial
+URL:https://kinovoice.com/coming-soon/garri-potter-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=garri-potter-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Гарри Поттер»: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garri-potter-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:«Гарри Поттер»: 6 серия
+DESCRIPTION:Где смотреть: HBO\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/garri-potter-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=garri-potter-serial
+URL:https://kinovoice.com/coming-soon/garri-potter-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=garri-potter-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Гарри Поттер»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garri-potter-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:«Гарри Поттер»: 7 серия
+DESCRIPTION:Где смотреть: HBO\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/garri-potter-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=garri-potter-serial
+URL:https://kinovoice.com/coming-soon/garri-potter-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=garri-potter-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Гарри Поттер»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garri-potter-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:«Гарри Поттер»: 8 серия
+DESCRIPTION:Где смотреть: HBO\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/garri-potter-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=garri-potter-serial
+URL:https://kinovoice.com/coming-soon/garri-potter-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=garri-potter-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Гарри Поттер»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

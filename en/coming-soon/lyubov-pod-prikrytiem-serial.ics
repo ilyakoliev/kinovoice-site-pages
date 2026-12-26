@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Love in Disguise”
+X-WR-CALNAME:“Love in Disguise”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lyubov-pod-prikrytiem-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:“Love in Disguise”: episode 12
+DESCRIPTION:Where to watch: tvN\nDates and details: https://kinovoice.com/e
+ n/coming-soon/lyubov-pod-prikrytiem-serial/?utm_source=calendar&utm_medium
+ =reminder&utm_campaign=lyubov-pod-prikrytiem-serial
+URL:https://kinovoice.com/en/coming-soon/lyubov-pod-prikrytiem-serial/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=lyubov-pod-prikrytiem-ser
+ ial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Love in Disguise”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

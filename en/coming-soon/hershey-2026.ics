@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Hershey”
+X-WR-CALNAME:“Hershey”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:hershey-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:“Hershey” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/hershey
+ -2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=hershey-2026
+URL:https://kinovoice.com/en/coming-soon/hershey-2026/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=hershey-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Hershey” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

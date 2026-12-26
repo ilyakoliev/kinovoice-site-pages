@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Алиса»
+X-WR-CALNAME:«Алиса»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:alice-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:«Алиса»: 4–6 серии
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/alice-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=alice-serial
+URL:https://kinovoice.com/coming-soon/alice-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=alice-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Алиса»: 4–6 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

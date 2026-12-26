@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“American Dad!”\, season 23
+X-WR-CALNAME:“American Dad!”\, season 23
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:amerikanskiy-papasha-serial-sezon-23-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:“American Dad!”\, season 23: episode 1
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/amerikanskiy-papasha-serial-sezon-23/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=amerikanskiy-papasha-serial-sezon-23
+URL:https://kinovoice.com/en/coming-soon/amerikanskiy-papasha-serial-sezon-
+ 23/?utm_source=calendar&utm_medium=reminder&utm_campaign=amerikanskiy-papa
+ sha-serial-sezon-23
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“American Dad!”\, season 23: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amerikanskiy-papasha-serial-sezon-23-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:“American Dad!”\, season 23: episode 2
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/amerikanskiy-papasha-serial-sezon-23/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=amerikanskiy-papasha-serial-sezon-23
+URL:https://kinovoice.com/en/coming-soon/amerikanskiy-papasha-serial-sezon-
+ 23/?utm_source=calendar&utm_medium=reminder&utm_campaign=amerikanskiy-papa
+ sha-serial-sezon-23
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“American Dad!”\, season 23: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amerikanskiy-papasha-serial-sezon-23-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:“American Dad!”\, season 23: episode 3
+DESCRIPTION:Where to watch: FOX\nDates and details: https://kinovoice.com/e
+ n/coming-soon/amerikanskiy-papasha-serial-sezon-23/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=amerikanskiy-papasha-serial-sezon-23
+URL:https://kinovoice.com/en/coming-soon/amerikanskiy-papasha-serial-sezon-
+ 23/?utm_source=calendar&utm_medium=reminder&utm_campaign=amerikanskiy-papa
+ sha-serial-sezon-23
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“American Dad!”\, season 23: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Поместье с привидениями»
+X-WR-CALNAME:«Поместье с привидениями»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pomeste-s-privideniyami-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:«Поместье с привидениями»: 1–4 серии
+DESCRIPTION:Где смотреть: PREMIER\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/pomeste-s-privideniyami-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=pomeste-s-privideniya
+ mi-serial
+URL:https://kinovoice.com/coming-soon/pomeste-s-privideniyami-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=pomeste-s-privideniyami-se
+ rial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Поместье с привидениями»: 1–4 сер
+ ии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

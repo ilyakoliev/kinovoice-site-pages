@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Shurik and Sharik”\, season 3
+X-WR-CALNAME:“Shurik and Sharik”\, season 3
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:shurik-i-sharik-serial-sezon-3-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“Shurik and Sharik”\, season 3: episode 5
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/shurik-i-sharik-serial-sezon-3/?utm_source=calendar&utm_med
+ ium=reminder&utm_campaign=shurik-i-sharik-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/shurik-i-sharik-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=shurik-i-sharik-serial-
+ sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Shurik and Sharik”\, season 3: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shurik-i-sharik-serial-sezon-3-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:“Shurik and Sharik”\, season 3: episode 6
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/shurik-i-sharik-serial-sezon-3/?utm_source=calendar&utm_med
+ ium=reminder&utm_campaign=shurik-i-sharik-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/shurik-i-sharik-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=shurik-i-sharik-serial-
+ sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Shurik and Sharik”\, season 3: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shurik-i-sharik-serial-sezon-3-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:“Shurik and Sharik”\, season 3: episode 7
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/shurik-i-sharik-serial-sezon-3/?utm_source=calendar&utm_med
+ ium=reminder&utm_campaign=shurik-i-sharik-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/shurik-i-sharik-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=shurik-i-sharik-serial-
+ sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Shurik and Sharik”\, season 3: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shurik-i-sharik-serial-sezon-3-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:“Shurik and Sharik”\, season 3: episode 8
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/shurik-i-sharik-serial-sezon-3/?utm_source=calendar&utm_med
+ ium=reminder&utm_campaign=shurik-i-sharik-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/shurik-i-sharik-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=shurik-i-sharik-serial-
+ sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Shurik and Sharik”\, season 3: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

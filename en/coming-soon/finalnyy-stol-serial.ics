@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Final Table”
+X-WR-CALNAME:“Final Table”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:finalnyy-stol-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:“Final Table”: episode 12
+DESCRIPTION:Where to watch: JTBC\nDates and details: https://kinovoice.com/
+ en/coming-soon/finalnyy-stol-serial/?utm_source=calendar&utm_medium=remind
+ er&utm_campaign=finalnyy-stol-serial
+URL:https://kinovoice.com/en/coming-soon/finalnyy-stol-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=finalnyy-stol-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Final Table”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

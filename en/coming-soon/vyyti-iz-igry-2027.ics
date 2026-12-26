@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Vyyti iz igry”
+X-WR-CALNAME:“Vyyti iz igry”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vyyti-iz-igry-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:“Vyyti iz igry” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/vyyti-i
+ z-igry-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=vyyti-iz
+ -igry-2027
+URL:https://kinovoice.com/en/coming-soon/vyyti-iz-igry-2027/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=vyyti-iz-igry-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Vyyti iz igry” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

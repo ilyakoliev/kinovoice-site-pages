@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Девять жизней кота Нерона»
+X-WR-CALNAME:«Девять жизней кота Нерона»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:devyat-zhizney-kota-nerona-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:«Девять жизней кота Нерона» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/devyat-zhizney-kota-nerona-2027/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=devyat-zhizney-kota-nerona-2027
+URL:https://kinovoice.com/coming-soon/devyat-zhizney-kota-nerona-2027/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=devyat-zhizney-kota-neron
+ a-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Девять жизней кота Нерона» — в ки
+ но
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

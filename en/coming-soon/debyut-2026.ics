@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Debut”
+X-WR-CALNAME:“The Debut”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:debyut-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:“The Debut” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/debyut-
+ 2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=debyut-2026
+URL:https://kinovoice.com/en/coming-soon/debyut-2026/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=debyut-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Debut” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

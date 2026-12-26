@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Юрий Бутусов. Барабаны внутри»
+X-WR-CALNAME:«Юрий Бутусов. Барабаны внутри»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:yuriy-butusov-barabany-vnutri-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:«Юрий Бутусов. Барабаны внутри» — в 
+ кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/yuriy-butusov-barabany-vnutri-2027/?utm_source=calendar&utm_medium=
+ reminder&utm_campaign=yuriy-butusov-barabany-vnutri-2027
+URL:https://kinovoice.com/coming-soon/yuriy-butusov-barabany-vnutri-2027/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=yuriy-butusov-barabany
+ -vnutri-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Юрий Бутусов. Барабаны внутри» — 
+ в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Ягодная любовь»
+X-WR-CALNAME:«Ягодная любовь»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:yagodnaya-lyubov-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:«Ягодная любовь»: 10 серия
+DESCRIPTION:Где смотреть: Nippon TV\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/yagodnaya-lyubov-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=yagodnaya-lyubov-serial
+URL:https://kinovoice.com/coming-soon/yagodnaya-lyubov-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=yagodnaya-lyubov-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Ягодная любовь»: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

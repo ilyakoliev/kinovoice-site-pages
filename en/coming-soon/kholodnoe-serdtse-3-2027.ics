@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Frozen III”
+X-WR-CALNAME:“Frozen III”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kholodnoe-serdtse-3-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:“Frozen III” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/kholodn
+ oe-serdtse-3-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=kh
+ olodnoe-serdtse-3-2027
+URL:https://kinovoice.com/en/coming-soon/kholodnoe-serdtse-3-2027/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=kholodnoe-serdtse-3-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Frozen III” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

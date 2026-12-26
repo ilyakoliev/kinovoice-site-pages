@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«На ход ноги»
+X-WR-CALNAME:«На ход ноги»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:na-khod-nogi-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:«На ход ноги» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/na-khod-nogi-2026/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=na-khod-nogi-2026
+URL:https://kinovoice.com/coming-soon/na-khod-nogi-2026/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=na-khod-nogi-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«На ход ноги» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

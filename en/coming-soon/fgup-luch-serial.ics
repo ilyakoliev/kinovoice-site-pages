@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“FSUE LUCH”
+X-WR-CALNAME:“FSUE LUCH”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fgup-luch-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:“FSUE LUCH”: episode 5
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/fgup-luch-serial/?utm_source=calendar&utm_medium=reminder&u
+ tm_campaign=fgup-luch-serial
+URL:https://kinovoice.com/en/coming-soon/fgup-luch-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=fgup-luch-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“FSUE LUCH”: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fgup-luch-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:“FSUE LUCH”: episode 6
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/fgup-luch-serial/?utm_source=calendar&utm_medium=reminder&u
+ tm_campaign=fgup-luch-serial
+URL:https://kinovoice.com/en/coming-soon/fgup-luch-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=fgup-luch-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“FSUE LUCH”: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fgup-luch-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:“FSUE LUCH”: episode 7
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/fgup-luch-serial/?utm_source=calendar&utm_medium=reminder&u
+ tm_campaign=fgup-luch-serial
+URL:https://kinovoice.com/en/coming-soon/fgup-luch-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=fgup-luch-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“FSUE LUCH”: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fgup-luch-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:“FSUE LUCH”: episode 8
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/fgup-luch-serial/?utm_source=calendar&utm_medium=reminder&u
+ tm_campaign=fgup-luch-serial
+URL:https://kinovoice.com/en/coming-soon/fgup-luch-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=fgup-luch-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“FSUE LUCH”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Голубоглазый самурай»\, 2 сезон
+X-WR-CALNAME:«Голубоглазый самурай»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:goluboglazyy-samuray-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:«Голубоглазый самурай»\, 2 сезон: 1–6 
+ серии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/goluboglazyy-samuray-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=goluboglazyy-sam
+ uray-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/goluboglazyy-samuray-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=goluboglazyy-samuray-
+ serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Голубоглазый самурай»\, 2 сезон: 1
+ –6 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

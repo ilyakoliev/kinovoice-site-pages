@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Pomestye s privideniyami”
+X-WR-CALNAME:“Pomestye s privideniyami”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pomeste-s-privideniyami-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:“Pomestye s privideniyami”: episodes 1–4
+DESCRIPTION:Where to watch: Premier\nDates and details: https://kinovoice.c
+ om/en/coming-soon/pomeste-s-privideniyami-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=pomeste-s-privideniyami-serial
+URL:https://kinovoice.com/en/coming-soon/pomeste-s-privideniyami-serial/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=pomeste-s-privideniyami
+ -serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Pomestye s privideniyami”: episodes 1–4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

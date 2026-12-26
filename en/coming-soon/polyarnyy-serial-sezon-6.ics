@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Territory”\, season 6
+X-WR-CALNAME:“The Territory”\, season 6
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:polyarnyy-serial-sezon-6-15@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:“The Territory”\, season 6: episodes 15–16
+DESCRIPTION:Where to watch: TNT\nDates and details: https://kinovoice.com/e
+ n/coming-soon/polyarnyy-serial-sezon-6/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=polyarnyy-serial-sezon-6
+URL:https://kinovoice.com/en/coming-soon/polyarnyy-serial-sezon-6/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=polyarnyy-serial-sezon-6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Territory”\, season 6: episodes 15–16
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

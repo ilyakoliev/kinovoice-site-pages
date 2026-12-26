@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Волшебник ледяного клинка правит мир
+ ом»\, 2 сезон
+X-WR-CALNAME:«Волшебник ледяного клинка прави
+ т миром»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:volshebnik-ledyanogo-klinka-pravit-mirom-serial-sezon-2-12@kinovoice.co
+ m
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:«Волшебник ледяного клинка правит м
+ иром»\, 2 сезон: 12 серия
+DESCRIPTION:Где смотреть: TBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/volshebnik-ledyanogo-klinka-pravit-m
+ irom-serial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=
+ volshebnik-ledyanogo-klinka-pravit-mirom-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/volshebnik-ledyanogo-klinka-pravit-mi
+ rom-serial-sezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=v
+ olshebnik-ledyanogo-klinka-pravit-mirom-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Волшебник ледяного клинка правит
+  миром»\, 2 сезон: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

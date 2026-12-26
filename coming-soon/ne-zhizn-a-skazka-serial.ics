@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Не жизнь\, а сказка»
+X-WR-CALNAME:«Не жизнь\, а сказка»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ne-zhizn-a-skazka-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:«Не жизнь\, а сказка»: 1–8 серии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/ne-zhizn-a-skazka-serial/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=ne-zhizn-a-skazka-serial
+URL:https://kinovoice.com/coming-soon/ne-zhizn-a-skazka-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=ne-zhizn-a-skazka-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Не жизнь\, а сказка»: 1–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

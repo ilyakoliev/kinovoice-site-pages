@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Разве я вам вру?»\, 20 сезон
+X-WR-CALNAME:«Разве я вам вру?»\, 20 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:razve-ya-vam-vru-serial-sezon-20-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:«Разве я вам вру?»\, 20 сезон: 1 серия
+DESCRIPTION:Где смотреть: BBC One\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/razve-ya-vam-vru-serial-sezon-20
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=razve-ya-vam-vru-se
+ rial-sezon-20
+URL:https://kinovoice.com/coming-soon/razve-ya-vam-vru-serial-sezon-20/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=razve-ya-vam-vru-serial-
+ sezon-20
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Разве я вам вру?»\, 20 сезон: 1 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:razve-ya-vam-vru-serial-sezon-20-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:«Разве я вам вру?»\, 20 сезон: 2 серия
+DESCRIPTION:Где смотреть: BBC One\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/razve-ya-vam-vru-serial-sezon-20
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=razve-ya-vam-vru-se
+ rial-sezon-20
+URL:https://kinovoice.com/coming-soon/razve-ya-vam-vru-serial-sezon-20/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=razve-ya-vam-vru-serial-
+ sezon-20
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Разве я вам вру?»\, 20 сезон: 2 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

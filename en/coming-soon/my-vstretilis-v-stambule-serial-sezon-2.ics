@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Ethos”\, season 2
+X-WR-CALNAME:“Ethos”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:my-vstretilis-v-stambule-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:“Ethos”\, season 2: episodes 1–4
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/my-vstretilis-v-stambule-serial-sezon-2/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=my-vstretilis-v-stambule-serial-sezo
+ n-2
+URL:https://kinovoice.com/en/coming-soon/my-vstretilis-v-stambule-serial-se
+ zon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=my-vstretilis-
+ v-stambule-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ethos”\, season 2: episodes 1–4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

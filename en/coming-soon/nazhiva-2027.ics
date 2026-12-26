@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Take”
+X-WR-CALNAME:“The Take”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nazhiva-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:“The Take” — online
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/nazhiva
+ -2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=nazhiva-2027
+URL:https://kinovoice.com/en/coming-soon/nazhiva-2027/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=nazhiva-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Take” — online
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

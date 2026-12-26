@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Fool Night”
+X-WR-CALNAME:“Fool Night”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:noch-duraka-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:“Fool Night”: episodes 1–12
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/noch-duraka-serial/?utm_source=calendar&utm_medium=remin
+ der&utm_campaign=noch-duraka-serial
+URL:https://kinovoice.com/en/coming-soon/noch-duraka-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=noch-duraka-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Fool Night”: episodes 1–12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

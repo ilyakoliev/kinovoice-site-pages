@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Papiny dochki. Svadby ne budet!”
+X-WR-CALNAME:“Papiny dochki. Svadby ne budet!”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:papiny-dochki-svadby-ne-budet-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:“Papiny dochki. Svadby ne budet!” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/papiny-
+ dochki-svadby-ne-budet-2027/?utm_source=calendar&utm_medium=reminder&utm_c
+ ampaign=papiny-dochki-svadby-ne-budet-2027
+URL:https://kinovoice.com/en/coming-soon/papiny-dochki-svadby-ne-budet-2027
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=papiny-dochki-svadb
+ y-ne-budet-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Papiny dochki. Svadby ne budet!” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

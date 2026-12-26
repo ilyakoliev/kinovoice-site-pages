@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Новый Принц Тенниса: Чемпионат мира U-
+ 17»\, 3 сезон
+X-WR-CALNAME:«Новый Принц Тенниса: Чемпионат м
+ ира U-17»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:novyy-prints-tennisa-chempionat-mira-u-17-serial-sezon-3-13@kinovoice.c
+ om
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:«Новый Принц Тенниса: Чемпионат мира
+  U-17»\, 3 сезон: 13 серия
+DESCRIPTION:Где смотреть: TV Tokyo\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/novyy-prints-tennisa-chempionat-
+ mira-u-17-serial-sezon-3/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=novyy-prints-tennisa-chempionat-mira-u-17-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/novyy-prints-tennisa-chempionat-mira-
+ u-17-serial-sezon-3/?utm_source=calendar&utm_medium=reminder&utm_campaign=
+ novyy-prints-tennisa-chempionat-mira-u-17-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Новый Принц Тенниса: Чемпионат ми
+ ра U-17»\, 3 сезон: 13 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

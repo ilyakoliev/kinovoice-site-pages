@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Reasonable Doubt”\, season 4
+X-WR-CALNAME:“Reasonable Doubt”\, season 4
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:obosnovannoe-somnenie-serial-sezon-4-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:“Reasonable Doubt”\, season 4: episode 10
+DESCRIPTION:Where to watch: Hulu\nDates and details: https://kinovoice.com/
+ en/coming-soon/obosnovannoe-somnenie-serial-sezon-4/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=obosnovannoe-somnenie-serial-sezon-4
+URL:https://kinovoice.com/en/coming-soon/obosnovannoe-somnenie-serial-sezon
+ -4/?utm_source=calendar&utm_medium=reminder&utm_campaign=obosnovannoe-somn
+ enie-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Reasonable Doubt”\, season 4: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

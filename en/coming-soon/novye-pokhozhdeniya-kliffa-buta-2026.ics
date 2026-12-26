@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Further Mis-Adventures of Cliff Booth”
+X-WR-CALNAME:“The Further Mis-Adventures of Cliff Booth”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:novye-pokhozhdeniya-kliffa-buta-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:“The Further Mis-Adventures of Cliff Booth” — on Netflix
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/novye-pokhozhdeniya-kliffa-buta-2026/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=novye-pokhozhdeniya-kliffa-buta-2026
+URL:https://kinovoice.com/en/coming-soon/novye-pokhozhdeniya-kliffa-buta-20
+ 26/?utm_source=calendar&utm_medium=reminder&utm_campaign=novye-pokhozhdeni
+ ya-kliffa-buta-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Further Mis-Adventures of Cliff Booth” — on Netflix
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

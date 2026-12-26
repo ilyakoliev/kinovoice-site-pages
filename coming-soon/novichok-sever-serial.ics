@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Новичок: Север»
+X-WR-CALNAME:«Новичок: Север»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:novichok-sever-serial@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:«Новичок: Север» — премьера
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/novichok-sever-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=novichok-sever-serial
+URL:https://kinovoice.com/coming-soon/novichok-sever-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=novichok-sever-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Новичок: Север» — премьера
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Mummy: Book of the Dead”
+X-WR-CALNAME:“The Mummy: Book of the Dead”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mumiya-kniga-myortvykh-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:“The Mummy: Book of the Dead” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/mumiya-
+ kniga-myortvykh-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign
+ =mumiya-kniga-myortvykh-2027
+URL:https://kinovoice.com/en/coming-soon/mumiya-kniga-myortvykh-2027/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=mumiya-kniga-myortvykh-202
+ 7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Mummy: Book of the Dead” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

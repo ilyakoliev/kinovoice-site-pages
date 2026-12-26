@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Moroz”
+X-WR-CALNAME:“Moroz”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:moroz-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:“Moroz” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/moroz-2
+ 027/?utm_source=calendar&utm_medium=reminder&utm_campaign=moroz-2027
+URL:https://kinovoice.com/en/coming-soon/moroz-2027/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=moroz-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Moroz” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

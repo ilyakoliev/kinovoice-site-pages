@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Эшреф Тек»
+X-WR-CALNAME:«Эшреф Тек»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eshref-tek-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:«Эшреф Тек»: 3 серия
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/eshref-tek-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=eshref-tek-serial
+URL:https://kinovoice.com/coming-soon/eshref-tek-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=eshref-tek-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Эшреф Тек»: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eshref-tek-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:«Эшреф Тек»: 4 серия
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/eshref-tek-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=eshref-tek-serial
+URL:https://kinovoice.com/coming-soon/eshref-tek-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=eshref-tek-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Эшреф Тек»: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eshref-tek-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:«Эшреф Тек»: 5 серия
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/eshref-tek-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=eshref-tek-serial
+URL:https://kinovoice.com/coming-soon/eshref-tek-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=eshref-tek-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Эшреф Тек»: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eshref-tek-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:«Эшреф Тек»: 6 серия
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/eshref-tek-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=eshref-tek-serial
+URL:https://kinovoice.com/coming-soon/eshref-tek-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=eshref-tek-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Эшреф Тек»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eshref-tek-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:«Эшреф Тек»: 7 серия
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/eshref-tek-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=eshref-tek-serial
+URL:https://kinovoice.com/coming-soon/eshref-tek-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=eshref-tek-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Эшреф Тек»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eshref-tek-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:«Эшреф Тек»: 8 серия
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/eshref-tek-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=eshref-tek-serial
+URL:https://kinovoice.com/coming-soon/eshref-tek-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=eshref-tek-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Эшреф Тек»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

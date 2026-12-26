@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Sivka-Burka”
+X-WR-CALNAME:“Sivka-Burka”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sivka-burka-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:“Sivka-Burka” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/sivka-b
+ urka-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=sivka-burk
+ a-2027
+URL:https://kinovoice.com/en/coming-soon/sivka-burka-2027/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=sivka-burka-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sivka-Burka” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

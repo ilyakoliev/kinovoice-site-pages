@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Паникуй осторожно»
+X-WR-CALNAME:«Паникуй осторожно»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:panikuyte-ostorozhno-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:«Паникуй осторожно» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/panikuyte-ostorozhno-2027/?utm_source=calendar&utm_medium=reminder&
+ utm_campaign=panikuyte-ostorozhno-2027
+URL:https://kinovoice.com/coming-soon/panikuyte-ostorozhno-2027/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=panikuyte-ostorozhno-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Паникуй осторожно» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

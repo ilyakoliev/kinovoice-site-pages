@@ -1,0 +1,230 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Когда зовет сердце»\, 14 сезон
+X-WR-CALNAME:«Когда зовет сердце»\, 14 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:«Когда зовет сердце»\, 14 сезон: 1 сери
+ я
+DESCRIPTION:Где смотреть: Hallmark Channel\nДаты и подр
+ обности: https://kinovoice.com/coming-soon/kogda-zovet-serdtse-seri
+ al-sezon-14/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zo
+ vet-serdtse-serial-sezon-14
+URL:https://kinovoice.com/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-s
+ erial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Когда зовет сердце»\, 14 сезон: 1 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:«Когда зовет сердце»\, 14 сезон: 2 сери
+ я
+DESCRIPTION:Где смотреть: Hallmark Channel\nДаты и подр
+ обности: https://kinovoice.com/coming-soon/kogda-zovet-serdtse-seri
+ al-sezon-14/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zo
+ vet-serdtse-serial-sezon-14
+URL:https://kinovoice.com/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-s
+ erial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Когда зовет сердце»\, 14 сезон: 2 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:«Когда зовет сердце»\, 14 сезон: 3 сери
+ я
+DESCRIPTION:Где смотреть: Hallmark Channel\nДаты и подр
+ обности: https://kinovoice.com/coming-soon/kogda-zovet-serdtse-seri
+ al-sezon-14/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zo
+ vet-serdtse-serial-sezon-14
+URL:https://kinovoice.com/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-s
+ erial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Когда зовет сердце»\, 14 сезон: 3 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:«Когда зовет сердце»\, 14 сезон: 4 сери
+ я
+DESCRIPTION:Где смотреть: Hallmark Channel\nДаты и подр
+ обности: https://kinovoice.com/coming-soon/kogda-zovet-serdtse-seri
+ al-sezon-14/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zo
+ vet-serdtse-serial-sezon-14
+URL:https://kinovoice.com/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-s
+ erial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Когда зовет сердце»\, 14 сезон: 4 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:«Когда зовет сердце»\, 14 сезон: 5 сери
+ я
+DESCRIPTION:Где смотреть: Hallmark Channel\nДаты и подр
+ обности: https://kinovoice.com/coming-soon/kogda-zovet-serdtse-seri
+ al-sezon-14/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zo
+ vet-serdtse-serial-sezon-14
+URL:https://kinovoice.com/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-s
+ erial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Когда зовет сердце»\, 14 сезон: 5 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:«Когда зовет сердце»\, 14 сезон: 6 сери
+ я
+DESCRIPTION:Где смотреть: Hallmark Channel\nДаты и подр
+ обности: https://kinovoice.com/coming-soon/kogda-zovet-serdtse-seri
+ al-sezon-14/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zo
+ vet-serdtse-serial-sezon-14
+URL:https://kinovoice.com/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-s
+ erial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Когда зовет сердце»\, 14 сезон: 6 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:«Когда зовет сердце»\, 14 сезон: 7 сери
+ я
+DESCRIPTION:Где смотреть: Hallmark Channel\nДаты и подр
+ обности: https://kinovoice.com/coming-soon/kogda-zovet-serdtse-seri
+ al-sezon-14/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zo
+ vet-serdtse-serial-sezon-14
+URL:https://kinovoice.com/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-s
+ erial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Когда зовет сердце»\, 14 сезон: 7 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:«Когда зовет сердце»\, 14 сезон: 8 сери
+ я
+DESCRIPTION:Где смотреть: Hallmark Channel\nДаты и подр
+ обности: https://kinovoice.com/coming-soon/kogda-zovet-serdtse-seri
+ al-sezon-14/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zo
+ vet-serdtse-serial-sezon-14
+URL:https://kinovoice.com/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-s
+ erial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Когда зовет сердце»\, 14 сезон: 8 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:«Когда зовет сердце»\, 14 сезон: 9 сери
+ я
+DESCRIPTION:Где смотреть: Hallmark Channel\nДаты и подр
+ обности: https://kinovoice.com/coming-soon/kogda-zovet-serdtse-seri
+ al-sezon-14/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zo
+ vet-serdtse-serial-sezon-14
+URL:https://kinovoice.com/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-s
+ erial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Когда зовет сердце»\, 14 сезон: 9 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:«Когда зовет сердце»\, 14 сезон: 10 сери
+ я
+DESCRIPTION:Где смотреть: Hallmark Channel\nДаты и подр
+ обности: https://kinovoice.com/coming-soon/kogda-zovet-serdtse-seri
+ al-sezon-14/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zo
+ vet-serdtse-serial-sezon-14
+URL:https://kinovoice.com/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-s
+ erial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Когда зовет сердце»\, 14 сезон: 10 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

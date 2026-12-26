@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Snow Eight”
+X-WR-CALNAME:“Snow Eight”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:snezhnaya-vosmyorka-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:“Snow Eight” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/snezhna
+ ya-vosmyorka-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=sn
+ ezhnaya-vosmyorka-2027
+URL:https://kinovoice.com/en/coming-soon/snezhnaya-vosmyorka-2027/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=snezhnaya-vosmyorka-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Snow Eight” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

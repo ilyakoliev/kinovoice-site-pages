@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Nightingale”
+X-WR-CALNAME:“The Nightingale”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-nightingale-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:“The Nightingale” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/the-nig
+ htingale-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=the-ni
+ ghtingale-2027
+URL:https://kinovoice.com/en/coming-soon/the-nightingale-2027/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=the-nightingale-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Nightingale” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Без груди нет рая»\, 4 сезон
+X-WR-CALNAME:«Без груди нет рая»\, 4 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bez-grudi-net-raya-serial-sezon-4-24@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:«Без груди нет рая»\, 4 сезон: 24–30 сер
+ ии
+DESCRIPTION:Где смотреть: Telemundo\nДаты и подробн
+ ости: https://kinovoice.com/coming-soon/bez-grudi-net-raya-serial-sezo
+ n-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=bez-grudi-net-ra
+ ya-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/bez-grudi-net-raya-serial-sezon-4/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bez-grudi-net-raya-seri
+ al-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Без груди нет рая»\, 4 сезон: 24–30 с
+ ерии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

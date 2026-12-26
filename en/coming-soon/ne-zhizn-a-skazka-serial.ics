@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Living the Dream”
+X-WR-CALNAME:“Living the Dream”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ne-zhizn-a-skazka-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:“Living the Dream”: episodes 1–8
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/ne-zhizn-a-skazka-serial/?utm_source=calendar&utm_medium
+ =reminder&utm_campaign=ne-zhizn-a-skazka-serial
+URL:https://kinovoice.com/en/coming-soon/ne-zhizn-a-skazka-serial/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=ne-zhizn-a-skazka-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Living the Dream”: episodes 1–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

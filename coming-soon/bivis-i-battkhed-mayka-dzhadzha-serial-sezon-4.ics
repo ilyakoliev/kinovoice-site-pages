@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Бивис и Баттхед Майка Джаджа»\, 4 сезо
+ н
+X-WR-CALNAME:«Бивис и Баттхед Майка Джаджа»\, 4 
+ сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bivis-i-battkhed-mayka-dzhadzha-serial-sezon-4-23@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:«Бивис и Баттхед Майка Джаджа»\, 4 сез
+ он: 23–24 серии
+DESCRIPTION:Где смотреть: Comedy Central\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/bivis-i-battkhed-mayka-dzh
+ adzha-serial-sezon-4/?utm_source=calendar&utm_medium=reminder&utm_campaign
+ =bivis-i-battkhed-mayka-dzhadzha-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/bivis-i-battkhed-mayka-dzhadzha-seria
+ l-sezon-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=bivis-i-ba
+ ttkhed-mayka-dzhadzha-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Бивис и Баттхед Майка Джаджа»\, 4 с
+ езон: 23–24 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

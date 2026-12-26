@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Nochnoy gost”
+X-WR-CALNAME:“Nochnoy gost”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nochnoy-gost-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:“Nochnoy gost” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/nochnoy
+ -gost-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=nochnoy-g
+ ost-2027
+URL:https://kinovoice.com/en/coming-soon/nochnoy-gost-2027/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=nochnoy-gost-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Nochnoy gost” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

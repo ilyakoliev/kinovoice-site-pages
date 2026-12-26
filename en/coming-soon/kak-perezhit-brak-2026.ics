@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“How to Survive a Marriage”
+X-WR-CALNAME:“How to Survive a Marriage”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kak-perezhit-brak-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:“How to Survive a Marriage” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/kak-per
+ ezhit-brak-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=kak-
+ perezhit-brak-2026
+URL:https://kinovoice.com/en/coming-soon/kak-perezhit-brak-2026/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=kak-perezhit-brak-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“How to Survive a Marriage” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

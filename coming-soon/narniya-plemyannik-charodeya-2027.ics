@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Нарния: Племянник чародея»
+X-WR-CALNAME:«Нарния: Племянник чародея»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:narniya-plemyannik-charodeya-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:«Нарния: Племянник чародея» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/narniya-plemyannik-charodeya-2027/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=narniya-plemyannik-charodeya-2027
+URL:https://kinovoice.com/coming-soon/narniya-plemyannik-charodeya-2027/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=narniya-plemyannik-char
+ odeya-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Нарния: Племянник чародея» — в ки
+ но
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

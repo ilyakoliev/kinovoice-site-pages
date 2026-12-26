@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Signal”\, season 2
+X-WR-CALNAME:“Signal”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:signal-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:“Signal”\, season 2: episode 8
+DESCRIPTION:Where to watch: tvN\nDates and details: https://kinovoice.com/e
+ n/coming-soon/signal-serial-sezon-2/?utm_source=calendar&utm_medium=remind
+ er&utm_campaign=signal-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/signal-serial-sezon-2/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=signal-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Signal”\, season 2: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Джинни и Джорджия»\, 4 сезон
+X-WR-CALNAME:«Джинни и Джорджия»\, 4 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dzhinni-i-dzhordzhiya-serial-sezon-4-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:«Джинни и Джорджия»\, 4 сезон: 1–10 сер
+ ии
+DESCRIPTION:Где смотреть: Netflix\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/dzhinni-i-dzhordzhiya-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=dzhinni-i-dzhor
+ dzhiya-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/dzhinni-i-dzhordzhiya-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=dzhinni-i-dzhordzhiy
+ a-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Джинни и Джорджия»\, 4 сезон: 1–10 с
+ ерии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

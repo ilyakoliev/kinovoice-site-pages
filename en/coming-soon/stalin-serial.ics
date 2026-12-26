@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Stalin”
+X-WR-CALNAME:“Stalin”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:stalin-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:“Stalin”: episodes 4–6
+DESCRIPTION:Where to watch: KION\nDates and details: https://kinovoice.com/
+ en/coming-soon/stalin-serial/?utm_source=calendar&utm_medium=reminder&utm_
+ campaign=stalin-serial
+URL:https://kinovoice.com/en/coming-soon/stalin-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=stalin-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Stalin”: episodes 4–6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

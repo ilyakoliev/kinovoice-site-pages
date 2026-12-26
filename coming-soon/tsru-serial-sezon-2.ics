@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«ЦРУ»\, 2 сезон
+X-WR-CALNAME:«ЦРУ»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tsru-serial-sezon-2-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:«ЦРУ»\, 2 сезон: 11 серия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/tsru-serial-sezon-2/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=tsru-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/tsru-serial-sezon-2/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=tsru-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«ЦРУ»\, 2 сезон: 11 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

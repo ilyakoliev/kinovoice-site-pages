@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Изгой»\, 9 сезон
+X-WR-CALNAME:«Изгой»\, 9 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:izgoy-serial-sezon-9-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:«Изгой»\, 9 сезон: 1–4 серии
+DESCRIPTION:Где смотреть: Пятый канал\nДаты и п
+ одробности: https://kinovoice.com/coming-soon/izgoy-serial-sezon
+ -9/?utm_source=calendar&utm_medium=reminder&utm_campaign=izgoy-serial-sezo
+ n-9
+URL:https://kinovoice.com/coming-soon/izgoy-serial-sezon-9/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=izgoy-serial-sezon-9
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Изгой»\, 9 сезон: 1–4 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

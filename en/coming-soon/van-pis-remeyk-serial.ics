@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“THE ONE PIECE”
+X-WR-CALNAME:“THE ONE PIECE”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:van-pis-remeyk-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:“THE ONE PIECE”: episodes 1–7
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/van-pis-remeyk-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=van-pis-remeyk-serial
+URL:https://kinovoice.com/en/coming-soon/van-pis-remeyk-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=van-pis-remeyk-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“THE ONE PIECE”: episodes 1–7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

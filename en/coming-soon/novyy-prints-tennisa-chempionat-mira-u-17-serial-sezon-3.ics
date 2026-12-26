@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Prince of Tennis II U-17 WORLD CUP”\, season 3
+X-WR-CALNAME:“The Prince of Tennis II U-17 WORLD CUP”\, season 3
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:novyy-prints-tennisa-chempionat-mira-u-17-serial-sezon-3-13@kinovoice.c
+ om
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:“The Prince of Tennis II U-17 WORLD CUP”\, season 3: episode 13
+DESCRIPTION:Where to watch: TV Tokyo\nDates and details: https://kinovoice.
+ com/en/coming-soon/novyy-prints-tennisa-chempionat-mira-u-17-serial-sezon-
+ 3/?utm_source=calendar&utm_medium=reminder&utm_campaign=novyy-prints-tenni
+ sa-chempionat-mira-u-17-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/novyy-prints-tennisa-chempionat-mi
+ ra-u-17-serial-sezon-3/?utm_source=calendar&utm_medium=reminder&utm_campai
+ gn=novyy-prints-tennisa-chempionat-mira-u-17-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Prince of Tennis II U-17 WORLD CUP”\, season 3: episod
+ e 13
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

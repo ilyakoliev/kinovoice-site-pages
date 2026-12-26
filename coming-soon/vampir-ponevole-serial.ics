@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Вампир поневоле»
+X-WR-CALNAME:«Вампир поневоле»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vampir-ponevole-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:«Вампир поневоле»: 6 серия
+DESCRIPTION:Где смотреть: BBC One\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/vampir-ponevole-serial/?utm_sour
+ ce=calendar&utm_medium=reminder&utm_campaign=vampir-ponevole-serial
+URL:https://kinovoice.com/coming-soon/vampir-ponevole-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=vampir-ponevole-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Вампир поневоле»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Gift”
+X-WR-CALNAME:“Gift”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dar-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:“Gift”: episode 7
+DESCRIPTION:Where to watch: tvN\nDates and details: https://kinovoice.com/e
+ n/coming-soon/dar-serial/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=dar-serial
+URL:https://kinovoice.com/en/coming-soon/dar-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=dar-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Gift”: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dar-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:“Gift”: episode 8
+DESCRIPTION:Where to watch: tvN\nDates and details: https://kinovoice.com/e
+ n/coming-soon/dar-serial/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=dar-serial
+URL:https://kinovoice.com/en/coming-soon/dar-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=dar-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Gift”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dar-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:“Gift”: episode 9
+DESCRIPTION:Where to watch: tvN\nDates and details: https://kinovoice.com/e
+ n/coming-soon/dar-serial/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=dar-serial
+URL:https://kinovoice.com/en/coming-soon/dar-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=dar-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Gift”: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dar-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:“Gift”: episode 10
+DESCRIPTION:Where to watch: tvN\nDates and details: https://kinovoice.com/e
+ n/coming-soon/dar-serial/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=dar-serial
+URL:https://kinovoice.com/en/coming-soon/dar-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=dar-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Gift”: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dar-serial-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:“Gift”: episode 11
+DESCRIPTION:Where to watch: tvN\nDates and details: https://kinovoice.com/e
+ n/coming-soon/dar-serial/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=dar-serial
+URL:https://kinovoice.com/en/coming-soon/dar-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=dar-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Gift”: episode 11
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dar-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:“Gift”: episode 12
+DESCRIPTION:Where to watch: tvN\nDates and details: https://kinovoice.com/e
+ n/coming-soon/dar-serial/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=dar-serial
+URL:https://kinovoice.com/en/coming-soon/dar-serial/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=dar-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Gift”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Northumbria Mysteries”
+X-WR-CALNAME:“The Northumbria Mysteries”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tayny-nortumbrii-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:“The Northumbria Mysteries”: episode 8
+DESCRIPTION:Where to watch: BBC One\nDates and details: https://kinovoice.c
+ om/en/coming-soon/tayny-nortumbrii-serial/?utm_source=calendar&utm_medium=
+ reminder&utm_campaign=tayny-nortumbrii-serial
+URL:https://kinovoice.com/en/coming-soon/tayny-nortumbrii-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=tayny-nortumbrii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Northumbria Mysteries”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Hard to Be a God”
+X-WR-CALNAME:“Hard to Be a God”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:trudno-byt-bogom-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:“Hard to Be a God”: episode 10
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/trudno-byt-bogom-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=trudno-byt-bogom-serial
+URL:https://kinovoice.com/en/coming-soon/trudno-byt-bogom-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=trudno-byt-bogom-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Hard to Be a God”: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Вечный странник»
+X-WR-CALNAME:«Вечный странник»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vechnyy-strannik-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:«Вечный странник» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/vechnyy-strannik-2027/?utm_source=calendar&utm_medium=reminder&utm_
+ campaign=vechnyy-strannik-2027
+URL:https://kinovoice.com/coming-soon/vechnyy-strannik-2027/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=vechnyy-strannik-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Вечный странник» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

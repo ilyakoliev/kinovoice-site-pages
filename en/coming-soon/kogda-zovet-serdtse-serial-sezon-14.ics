@@ -1,0 +1,210 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“When Calls the Heart”\, season 14
+X-WR-CALNAME:“When Calls the Heart”\, season 14
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:“When Calls the Heart”\, season 14: episode 1
+DESCRIPTION:Where to watch: Hallmark Channel\nDates and details: https://ki
+ novoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-serial-sezo
+ n-14
+URL:https://kinovoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-1
+ 4/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdts
+ e-serial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“When Calls the Heart”\, season 14: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:“When Calls the Heart”\, season 14: episode 2
+DESCRIPTION:Where to watch: Hallmark Channel\nDates and details: https://ki
+ novoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-serial-sezo
+ n-14
+URL:https://kinovoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-1
+ 4/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdts
+ e-serial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“When Calls the Heart”\, season 14: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:“When Calls the Heart”\, season 14: episode 3
+DESCRIPTION:Where to watch: Hallmark Channel\nDates and details: https://ki
+ novoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-serial-sezo
+ n-14
+URL:https://kinovoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-1
+ 4/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdts
+ e-serial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“When Calls the Heart”\, season 14: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:“When Calls the Heart”\, season 14: episode 4
+DESCRIPTION:Where to watch: Hallmark Channel\nDates and details: https://ki
+ novoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-serial-sezo
+ n-14
+URL:https://kinovoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-1
+ 4/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdts
+ e-serial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“When Calls the Heart”\, season 14: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:“When Calls the Heart”\, season 14: episode 5
+DESCRIPTION:Where to watch: Hallmark Channel\nDates and details: https://ki
+ novoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-serial-sezo
+ n-14
+URL:https://kinovoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-1
+ 4/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdts
+ e-serial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“When Calls the Heart”\, season 14: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:“When Calls the Heart”\, season 14: episode 6
+DESCRIPTION:Where to watch: Hallmark Channel\nDates and details: https://ki
+ novoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-serial-sezo
+ n-14
+URL:https://kinovoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-1
+ 4/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdts
+ e-serial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“When Calls the Heart”\, season 14: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:“When Calls the Heart”\, season 14: episode 7
+DESCRIPTION:Where to watch: Hallmark Channel\nDates and details: https://ki
+ novoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-serial-sezo
+ n-14
+URL:https://kinovoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-1
+ 4/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdts
+ e-serial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“When Calls the Heart”\, season 14: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:“When Calls the Heart”\, season 14: episode 8
+DESCRIPTION:Where to watch: Hallmark Channel\nDates and details: https://ki
+ novoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-serial-sezo
+ n-14
+URL:https://kinovoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-1
+ 4/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdts
+ e-serial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“When Calls the Heart”\, season 14: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:“When Calls the Heart”\, season 14: episode 9
+DESCRIPTION:Where to watch: Hallmark Channel\nDates and details: https://ki
+ novoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-serial-sezo
+ n-14
+URL:https://kinovoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-1
+ 4/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdts
+ e-serial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“When Calls the Heart”\, season 14: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kogda-zovet-serdtse-serial-sezon-14-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:“When Calls the Heart”\, season 14: episode 10
+DESCRIPTION:Where to watch: Hallmark Channel\nDates and details: https://ki
+ novoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-14/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdtse-serial-sezo
+ n-14
+URL:https://kinovoice.com/en/coming-soon/kogda-zovet-serdtse-serial-sezon-1
+ 4/?utm_source=calendar&utm_medium=reminder&utm_campaign=kogda-zovet-serdts
+ e-serial-sezon-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“When Calls the Heart”\, season 14: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

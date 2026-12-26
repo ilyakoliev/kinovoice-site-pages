@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Айда!»
+X-WR-CALNAME:«Айда!»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ayda-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:«Айда!»: 8 серия
+DESCRIPTION:Где смотреть: START\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/ayda-serial/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=ayda-serial
+URL:https://kinovoice.com/coming-soon/ayda-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=ayda-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Айда!»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

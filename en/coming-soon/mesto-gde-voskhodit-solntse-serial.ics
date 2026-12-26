@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Where the Sun Rises”
+X-WR-CALNAME:“Where the Sun Rises”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mesto-gde-voskhodit-solntse-serial-15@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:“Where the Sun Rises”: episode 15
+DESCRIPTION:Where to watch: atv\nDates and details: https://kinovoice.com/e
+ n/coming-soon/mesto-gde-voskhodit-solntse-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=mesto-gde-voskhodit-solntse-serial
+URL:https://kinovoice.com/en/coming-soon/mesto-gde-voskhodit-solntse-serial
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=mesto-gde-voskhodit
+ -solntse-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Where the Sun Rises”: episode 15
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

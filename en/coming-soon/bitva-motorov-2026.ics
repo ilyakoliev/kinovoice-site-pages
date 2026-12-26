@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Race to Monte Carlo”
+X-WR-CALNAME:“Race to Monte Carlo”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bitva-motorov-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:“Race to Monte Carlo” — in cinemas
+DESCRIPTION:Where to watch: Kinopoisk\nDates and details: https://kinovoice
+ .com/en/coming-soon/bitva-motorov-2026/?utm_source=calendar&utm_medium=rem
+ inder&utm_campaign=bitva-motorov-2026
+URL:https://kinovoice.com/en/coming-soon/bitva-motorov-2026/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=bitva-motorov-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Race to Monte Carlo” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

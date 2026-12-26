@@ -1,0 +1,124 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Story of His Maid”\, season 2
+X-WR-CALNAME:“The Story of His Maid”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:istoriya-ego-sluzhanki-serial-sezon-2-25@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:“The Story of His Maid”\, season 2: episode 25
+DESCRIPTION:Where to watch: START\nDates and details: https://kinovoice.com
+ /en/coming-soon/istoriya-ego-sluzhanki-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=istoriya-ego-sluzhanki-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/istoriya-ego-sluzhanki-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=istoriya-ego-slu
+ zhanki-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Story of His Maid”\, season 2: episode 25
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:istoriya-ego-sluzhanki-serial-sezon-2-26@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:“The Story of His Maid”\, season 2: episode 26
+DESCRIPTION:Where to watch: START\nDates and details: https://kinovoice.com
+ /en/coming-soon/istoriya-ego-sluzhanki-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=istoriya-ego-sluzhanki-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/istoriya-ego-sluzhanki-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=istoriya-ego-slu
+ zhanki-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Story of His Maid”\, season 2: episode 26
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:istoriya-ego-sluzhanki-serial-sezon-2-27@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“The Story of His Maid”\, season 2: episode 27
+DESCRIPTION:Where to watch: START\nDates and details: https://kinovoice.com
+ /en/coming-soon/istoriya-ego-sluzhanki-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=istoriya-ego-sluzhanki-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/istoriya-ego-sluzhanki-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=istoriya-ego-slu
+ zhanki-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Story of His Maid”\, season 2: episode 27
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:istoriya-ego-sluzhanki-serial-sezon-2-28@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:“The Story of His Maid”\, season 2: episode 28
+DESCRIPTION:Where to watch: START\nDates and details: https://kinovoice.com
+ /en/coming-soon/istoriya-ego-sluzhanki-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=istoriya-ego-sluzhanki-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/istoriya-ego-sluzhanki-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=istoriya-ego-slu
+ zhanki-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Story of His Maid”\, season 2: episode 28
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:istoriya-ego-sluzhanki-serial-sezon-2-29@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:“The Story of His Maid”\, season 2: episode 29
+DESCRIPTION:Where to watch: START\nDates and details: https://kinovoice.com
+ /en/coming-soon/istoriya-ego-sluzhanki-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=istoriya-ego-sluzhanki-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/istoriya-ego-sluzhanki-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=istoriya-ego-slu
+ zhanki-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Story of His Maid”\, season 2: episode 29
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:istoriya-ego-sluzhanki-serial-sezon-2-30@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:“The Story of His Maid”\, season 2: episode 30
+DESCRIPTION:Where to watch: START\nDates and details: https://kinovoice.com
+ /en/coming-soon/istoriya-ego-sluzhanki-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=istoriya-ego-sluzhanki-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/istoriya-ego-sluzhanki-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=istoriya-ego-slu
+ zhanki-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Story of His Maid”\, season 2: episode 30
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

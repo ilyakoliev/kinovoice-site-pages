@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Элли»
+X-WR-CALNAME:«Элли»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:elli-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:«Элли» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/elli-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=ell
+ i-2027
+URL:https://kinovoice.com/coming-soon/elli-2027/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=elli-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Элли» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

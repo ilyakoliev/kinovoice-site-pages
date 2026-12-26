@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«The Land»
+X-WR-CALNAME:«The Land»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-land-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:«The Land»: 1–2 серии
+DESCRIPTION:Где смотреть: Hulu\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/the-land-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=the-land-serial
+URL:https://kinovoice.com/coming-soon/the-land-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=the-land-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«The Land»: 1–2 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-land-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:«The Land»: 3 серия
+DESCRIPTION:Где смотреть: Hulu\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/the-land-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=the-land-serial
+URL:https://kinovoice.com/coming-soon/the-land-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=the-land-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«The Land»: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

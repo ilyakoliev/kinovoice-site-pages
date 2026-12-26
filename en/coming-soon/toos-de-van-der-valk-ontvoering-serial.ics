@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Toos: The Van der Valk Kidnapping”
+X-WR-CALNAME:“Toos: The Van der Valk Kidnapping”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:toos-de-van-der-valk-ontvoering-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:“Toos: The Van der Valk Kidnapping”: episodes 1–6
+DESCRIPTION:Where to watch: Netflix\nDates and details: https://kinovoice.c
+ om/en/coming-soon/toos-de-van-der-valk-ontvoering-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=toos-de-van-der-valk-ontvoering-seria
+ l
+URL:https://kinovoice.com/en/coming-soon/toos-de-van-der-valk-ontvoering-se
+ rial/?utm_source=calendar&utm_medium=reminder&utm_campaign=toos-de-van-der
+ -valk-ontvoering-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Toos: The Van der Valk Kidnapping”: episodes 1–6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

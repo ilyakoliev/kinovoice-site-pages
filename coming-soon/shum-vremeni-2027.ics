@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Шум времени»
+X-WR-CALNAME:«Шум времени»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:shum-vremeni-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:«Шум времени» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/shum-vremeni-2027/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=shum-vremeni-2027
+URL:https://kinovoice.com/coming-soon/shum-vremeni-2027/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=shum-vremeni-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Шум времени» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

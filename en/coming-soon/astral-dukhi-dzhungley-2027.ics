@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Death Whisperer: Saming the Werebeast”
+X-WR-CALNAME:“Death Whisperer: Saming the Werebeast”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:astral-dukhi-dzhungley-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:“Death Whisperer: Saming the Werebeast” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/astral-
+ dukhi-dzhungley-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign
+ =astral-dukhi-dzhungley-2027
+URL:https://kinovoice.com/en/coming-soon/astral-dukhi-dzhungley-2027/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=astral-dukhi-dzhungley-202
+ 7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Death Whisperer: Saming the Werebeast” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

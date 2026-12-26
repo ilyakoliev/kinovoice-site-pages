@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Gilded Age”\, season 4
+X-WR-CALNAME:“The Gilded Age”\, season 4
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pozolochennyy-vek-serial-sezon-4-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:“The Gilded Age”\, season 4: episode 8
+DESCRIPTION:Where to watch: HBO\nDates and details: https://kinovoice.com/e
+ n/coming-soon/pozolochennyy-vek-serial-sezon-4/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=pozolochennyy-vek-serial-sezon-4
+URL:https://kinovoice.com/en/coming-soon/pozolochennyy-vek-serial-sezon-4/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=pozolochennyy-vek-ser
+ ial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Gilded Age”\, season 4: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

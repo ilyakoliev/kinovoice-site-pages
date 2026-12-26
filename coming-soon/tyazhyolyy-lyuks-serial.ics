@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Тяжёлый люкс»
+X-WR-CALNAME:«Тяжёлый люкс»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tyazhyolyy-lyuks-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:«Тяжёлый люкс»: 7 серия
+DESCRIPTION:Где смотреть: Wink\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/tyazhyolyy-lyuks-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=tyazhyolyy-lyuks-serial
+URL:https://kinovoice.com/coming-soon/tyazhyolyy-lyuks-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=tyazhyolyy-lyuks-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Тяжёлый люкс»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tyazhyolyy-lyuks-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Тяжёлый люкс»: 8 серия
+DESCRIPTION:Где смотреть: Wink\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/tyazhyolyy-lyuks-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=tyazhyolyy-lyuks-serial
+URL:https://kinovoice.com/coming-soon/tyazhyolyy-lyuks-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=tyazhyolyy-lyuks-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Тяжёлый люкс»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Невероятная Татьяна Викторовна»
+X-WR-CALNAME:«Невероятная Татьяна Викторовна»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:neveroyatnaya-tatyana-viktorovna-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:«Невероятная Татьяна Викторовна» — 
+ в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/neveroyatnaya-tatyana-viktorovna-2027/?utm_source=calendar&utm_medi
+ um=reminder&utm_campaign=neveroyatnaya-tatyana-viktorovna-2027
+URL:https://kinovoice.com/coming-soon/neveroyatnaya-tatyana-viktorovna-2027
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=neveroyatnaya-tatya
+ na-viktorovna-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Невероятная Татьяна Викторовна» 
+ — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

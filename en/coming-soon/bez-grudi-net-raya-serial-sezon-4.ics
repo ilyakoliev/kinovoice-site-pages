@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Sin senos sí hay paraíso”\, season 4
+X-WR-CALNAME:“Sin senos sí hay paraíso”\, season 4
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bez-grudi-net-raya-serial-sezon-4-24@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:“Sin senos sí hay paraíso”\, season 4: episodes 24–30
+DESCRIPTION:Where to watch: Telemundo\nDates and details: https://kinovoice
+ .com/en/coming-soon/bez-grudi-net-raya-serial-sezon-4/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=bez-grudi-net-raya-serial-sezon-4
+URL:https://kinovoice.com/en/coming-soon/bez-grudi-net-raya-serial-sezon-4/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=bez-grudi-net-raya-s
+ erial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sin senos sí hay paraíso”\, season 4: episodes 24–30
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

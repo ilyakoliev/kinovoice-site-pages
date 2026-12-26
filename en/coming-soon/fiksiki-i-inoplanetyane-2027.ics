@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Fixies: Guardians of the Earth”
+X-WR-CALNAME:“Fixies: Guardians of the Earth”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fiksiki-i-inoplanetyane-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:“Fixies: Guardians of the Earth” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/fiksiki
+ -i-inoplanetyane-2027/?utm_source=calendar&utm_medium=reminder&utm_campaig
+ n=fiksiki-i-inoplanetyane-2027
+URL:https://kinovoice.com/en/coming-soon/fiksiki-i-inoplanetyane-2027/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=fiksiki-i-inoplanetyane-2
+ 027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Fixies: Guardians of the Earth” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

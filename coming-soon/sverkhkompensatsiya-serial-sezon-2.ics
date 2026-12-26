@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Сверхкомпенсация»\, 2 сезон
+X-WR-CALNAME:«Сверхкомпенсация»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sverkhkompensatsiya-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:«Сверхкомпенсация»\, 2 сезон: 1–8 сери
+ и
+DESCRIPTION:Где смотреть: Prime Video\nДаты и подроб
+ ности: https://kinovoice.com/coming-soon/sverkhkompensatsiya-serial-s
+ ezon-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=sverkhkompens
+ atsiya-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/sverkhkompensatsiya-serial-sezon-2/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=sverkhkompensatsiya-se
+ rial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Сверхкомпенсация»\, 2 сезон: 1–8 се
+ рии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

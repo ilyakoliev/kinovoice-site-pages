@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“SAKAMOTO DAYS”\, season 2
+X-WR-CALNAME:“SAKAMOTO DAYS”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dni-sakamoto-serial-sezon-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:“SAKAMOTO DAYS”\, season 2 — premiere
+DESCRIPTION:Where to watch: TV Tokyo\nDates and details: https://kinovoice.
+ com/en/coming-soon/dni-sakamoto-serial-sezon-2/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=dni-sakamoto-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/dni-sakamoto-serial-sezon-2/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=dni-sakamoto-serial-sezon-
+ 2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“SAKAMOTO DAYS”\, season 2 — premiere
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

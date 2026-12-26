@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Batman: Knightfall Part 2: Knightquest”
+X-WR-CALNAME:“Batman: Knightfall Part 2: Knightquest”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:batman-knightfall-part-2-knightquest-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:“Batman: Knightfall Part 2: Knightquest” — online
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/batman-
+ knightfall-part-2-knightquest-2026/?utm_source=calendar&utm_medium=reminde
+ r&utm_campaign=batman-knightfall-part-2-knightquest-2026
+URL:https://kinovoice.com/en/coming-soon/batman-knightfall-part-2-knightque
+ st-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=batman-knigh
+ tfall-part-2-knightquest-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Batman: Knightfall Part 2: Knightquest” — online
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

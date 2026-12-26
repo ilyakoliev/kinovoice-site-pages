@@ -1,0 +1,295 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Больница Питт»\, 3 сезон
+X-WR-CALNAME:«Больница Питт»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:«Больница Питт»\, 3 сезон: 1 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 1 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:«Больница Питт»\, 3 сезон: 2 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 2 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:«Больница Питт»\, 3 сезон: 3 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:«Больница Питт»\, 3 сезон: 4 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:«Больница Питт»\, 3 сезон: 5 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:«Больница Питт»\, 3 сезон: 6 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:«Больница Питт»\, 3 сезон: 7 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:«Больница Питт»\, 3 сезон: 8 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:«Больница Питт»\, 3 сезон: 9 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:«Больница Питт»\, 3 сезон: 10 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:«Больница Питт»\, 3 сезон: 11 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 11 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:«Больница Питт»\, 3 сезон: 12 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:«Больница Питт»\, 3 сезон: 13 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 13 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-14@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:«Больница Питт»\, 3 сезон: 14 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 14 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolnitsa-pitt-serial-sezon-3-15@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:«Больница Питт»\, 3 сезон: 15 серия
+DESCRIPTION:Где смотреть: HBO Max\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-se
+ zon-3
+URL:https://kinovoice.com/coming-soon/bolnitsa-pitt-serial-sezon-3/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=bolnitsa-pitt-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Больница Питт»\, 3 сезон: 15 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

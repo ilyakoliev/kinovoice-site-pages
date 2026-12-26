@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Второй брак императрицы»
+X-WR-CALNAME:«Второй брак императрицы»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vtoroy-brak-imperatritsy-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:«Второй брак императрицы»: 9–10 серии
+DESCRIPTION:Где смотреть: Disney+\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/vtoroy-brak-imperatritsy-serial/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=vtoroy-brak-imperatr
+ itsy-serial
+URL:https://kinovoice.com/coming-soon/vtoroy-brak-imperatritsy-serial/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=vtoroy-brak-imperatritsy-
+ serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Второй брак императрицы»: 9–10 сер
+ ии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

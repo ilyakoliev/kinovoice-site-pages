@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Tulsa King”\, season 4
+X-WR-CALNAME:“Tulsa King”\, season 4
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:korol-talsy-serial-sezon-4-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:“Tulsa King”\, season 4: episode 10
+DESCRIPTION:Where to watch: Paramount+\nDates and details: https://kinovoic
+ e.com/en/coming-soon/korol-talsy-serial-sezon-4/?utm_source=calendar&utm_m
+ edium=reminder&utm_campaign=korol-talsy-serial-sezon-4
+URL:https://kinovoice.com/en/coming-soon/korol-talsy-serial-sezon-4/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=korol-talsy-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Tulsa King”\, season 4: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

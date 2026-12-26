@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Haunting of Hotel Transylvania”
+X-WR-CALNAME:“The Haunting of Hotel Transylvania”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:monstry-na-kanikulakh-5-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:“The Haunting of Hotel Transylvania” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/monstry
+ -na-kanikulakh-5-2027/?utm_source=calendar&utm_medium=reminder&utm_campaig
+ n=monstry-na-kanikulakh-5-2027
+URL:https://kinovoice.com/en/coming-soon/monstry-na-kanikulakh-5-2027/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=monstry-na-kanikulakh-5-2
+ 027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Haunting of Hotel Transylvania” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

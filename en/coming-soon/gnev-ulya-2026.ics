@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Rivals of Amziah King”
+X-WR-CALNAME:“The Rivals of Amziah King”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gnev-ulya-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:“The Rivals of Amziah King” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/gnev-ul
+ ya-2026/?utm_source=calendar&utm_medium=reminder&utm_campaign=gnev-ulya-20
+ 26
+URL:https://kinovoice.com/en/coming-soon/gnev-ulya-2026/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=gnev-ulya-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Rivals of Amziah King” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Obratnaya storona medali”
+X-WR-CALNAME:“Obratnaya storona medali”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:obratnaya-storona-medali-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:“Obratnaya storona medali”: episodes 7–8
+DESCRIPTION:Where to watch: Premier\nDates and details: https://kinovoice.c
+ om/en/coming-soon/obratnaya-storona-medali-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=obratnaya-storona-medali-serial
+URL:https://kinovoice.com/en/coming-soon/obratnaya-storona-medali-serial/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=obratnaya-storona-meda
+ li-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Obratnaya storona medali”: episodes 7–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

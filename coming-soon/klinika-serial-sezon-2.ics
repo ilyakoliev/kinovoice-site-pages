@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Клиника»\, 2 сезон
+X-WR-CALNAME:«Клиника»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:klinika-serial-sezon-2-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:«Клиника»\, 2 сезон: 10 серия
+DESCRIPTION:Где смотреть: ABC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/klinika-serial-sezon-2/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=klinika-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/klinika-serial-sezon-2/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=klinika-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Клиника»\, 2 сезон: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

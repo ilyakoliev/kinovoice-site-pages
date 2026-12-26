@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Как приручить дракона 2»
+X-WR-CALNAME:«Как приручить дракона 2»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kak-priruchit-drakona-2-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:«Как приручить дракона 2» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/kak-priruchit-drakona-2-2027/?utm_source=calendar&utm_medium=remind
+ er&utm_campaign=kak-priruchit-drakona-2-2027
+URL:https://kinovoice.com/coming-soon/kak-priruchit-drakona-2-2027/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=kak-priruchit-drakona-2-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Как приручить дракона 2» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

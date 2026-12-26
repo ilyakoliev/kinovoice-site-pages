@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Zero A.D.: The Birth of Christ”
+X-WR-CALNAME:“Zero A.D.: The Birth of Christ”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:novaya-era-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“Zero A.D.: The Birth of Christ” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/novaya-
+ era-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=novaya-era-
+ 2027
+URL:https://kinovoice.com/en/coming-soon/novaya-era-2027/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=novaya-era-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Zero A.D.: The Birth of Christ” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

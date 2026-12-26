@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Дом у дороги 2»
+X-WR-CALNAME:«Дом у дороги 2»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:road-house-2-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:«Дом у дороги 2» — онлайн
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/road-house-2-2027/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=road-house-2-2027
+URL:https://kinovoice.com/coming-soon/road-house-2-2027/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=road-house-2-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Дом у дороги 2» — онлайн
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

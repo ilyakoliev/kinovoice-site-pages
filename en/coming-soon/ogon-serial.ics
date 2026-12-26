@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Ogon”
+X-WR-CALNAME:“Ogon”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ogon-serial-19@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:“Ogon”: episodes 19–20
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/ogon-serial/?utm_source=calendar&utm_medium=reminder&utm_cam
+ paign=ogon-serial
+URL:https://kinovoice.com/en/coming-soon/ogon-serial/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=ogon-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ogon”: episodes 19–20
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

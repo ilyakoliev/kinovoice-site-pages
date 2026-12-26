@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Legend of Zelda”
+X-WR-CALNAME:“The Legend of Zelda”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:legenda-o-zelde-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:“The Legend of Zelda” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/legenda
+ -o-zelde-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=legend
+ a-o-zelde-2027
+URL:https://kinovoice.com/en/coming-soon/legenda-o-zelde-2027/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=legenda-o-zelde-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Legend of Zelda” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

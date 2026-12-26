@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Священная драгоценность»
+X-WR-CALNAME:«Священная драгоценность»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:«Священная драгоценность»: 7 серия
+DESCRIPTION:Где смотреть: JTBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragots
+ ennost-serial
+URL:https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragotse
+ nnost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Священная драгоценность»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:«Священная драгоценность»: 8 серия
+DESCRIPTION:Где смотреть: JTBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragots
+ ennost-serial
+URL:https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragotse
+ nnost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Священная драгоценность»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:«Священная драгоценность»: 9 серия
+DESCRIPTION:Где смотреть: JTBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragots
+ ennost-serial
+URL:https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragotse
+ nnost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Священная драгоценность»: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:«Священная драгоценность»: 10 серия
+DESCRIPTION:Где смотреть: JTBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragots
+ ennost-serial
+URL:https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragotse
+ nnost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Священная драгоценность»: 10 сери
+ я
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:«Священная драгоценность»: 11 серия
+DESCRIPTION:Где смотреть: JTBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragots
+ ennost-serial
+URL:https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragotse
+ nnost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Священная драгоценность»: 11 сери
+ я
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:«Священная драгоценность»: 12 серия
+DESCRIPTION:Где смотреть: JTBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragots
+ ennost-serial
+URL:https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragotse
+ nnost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Священная драгоценность»: 12 сери
+ я
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:«Священная драгоценность»: 13 серия
+DESCRIPTION:Где смотреть: JTBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragots
+ ennost-serial
+URL:https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragotse
+ nnost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Священная драгоценность»: 13 сери
+ я
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:svyaschennaya-dragotsennost-serial-14@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:«Священная драгоценность»: 14 серия
+DESCRIPTION:Где смотреть: JTBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragots
+ ennost-serial
+URL:https://kinovoice.com/coming-soon/svyaschennaya-dragotsennost-serial/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=svyaschennaya-dragotse
+ nnost-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Священная драгоценность»: 14 сери
+ я
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Day Drinker”
+X-WR-CALNAME:“Day Drinker”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vechnyy-strannik-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:“Day Drinker” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/vechnyy
+ -strannik-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=vechn
+ yy-strannik-2027
+URL:https://kinovoice.com/en/coming-soon/vechnyy-strannik-2027/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=vechnyy-strannik-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Day Drinker” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

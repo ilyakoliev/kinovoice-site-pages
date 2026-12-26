@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Знакомство с Факерами: Новая глава»
+X-WR-CALNAME:«Знакомство с Факерами: Новая гла
+ ва»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:znakomstvo-s-fakerami-novaya-glava-2026@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:«Знакомство с Факерами: Новая глава»
+  — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/znakomstvo-s-fakerami-novaya-glava-2026/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=znakomstvo-s-fakerami-novaya-glava-2026
+URL:https://kinovoice.com/coming-soon/znakomstvo-s-fakerami-novaya-glava-20
+ 26/?utm_source=calendar&utm_medium=reminder&utm_campaign=znakomstvo-s-fake
+ rami-novaya-glava-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Знакомство с Факерами: Новая глав
+ а» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Красота»
+X-WR-CALNAME:«Красота»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:krasota-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:«Красота»: 8 серия
+DESCRIPTION:Где смотреть: KION\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/krasota-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=krasota-serial
+URL:https://kinovoice.com/coming-soon/krasota-serial/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=krasota-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Красота»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

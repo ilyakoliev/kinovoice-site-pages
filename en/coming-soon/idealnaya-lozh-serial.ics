@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Perfect Lie”
+X-WR-CALNAME:“The Perfect Lie”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:idealnaya-lozh-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:“The Perfect Lie”: episode 12
+DESCRIPTION:Where to watch: MBC\nDates and details: https://kinovoice.com/e
+ n/coming-soon/idealnaya-lozh-serial/?utm_source=calendar&utm_medium=remind
+ er&utm_campaign=idealnaya-lozh-serial
+URL:https://kinovoice.com/en/coming-soon/idealnaya-lozh-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=idealnaya-lozh-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Perfect Lie”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

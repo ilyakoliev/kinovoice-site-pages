@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Призрак оперы»
+X-WR-CALNAME:«Призрак оперы»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:prizrak-opery-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:«Призрак оперы» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/prizrak-opery-2027/?utm_source=calendar&utm_medium=reminder&utm_cam
+ paign=prizrak-opery-2027
+URL:https://kinovoice.com/coming-soon/prizrak-opery-2027/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=prizrak-opery-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Призрак оперы» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

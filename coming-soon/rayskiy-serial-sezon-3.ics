@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Райский»\, 3 сезон
+X-WR-CALNAME:«Райский»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rayskiy-serial-sezon-3-25@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:«Райский»\, 3 сезон: 25–26 серии
+DESCRIPTION:Где смотреть: Россия 1\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/rayskiy-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=rayskiy-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/rayskiy-serial-sezon-3/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=rayskiy-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Райский»\, 3 сезон: 25–26 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rayskiy-serial-sezon-3-27@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:«Райский»\, 3 сезон: 27–28 серии
+DESCRIPTION:Где смотреть: Россия 1\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/rayskiy-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=rayskiy-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/rayskiy-serial-sezon-3/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=rayskiy-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Райский»\, 3 сезон: 27–28 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

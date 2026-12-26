@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Свадьба светлячков»
+X-WR-CALNAME:«Свадьба светлячков»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:svadba-svetlyachkov-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:«Свадьба светлячков»: 12 серия
+DESCRIPTION:Где смотреть: Fuji TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/svadba-svetlyachkov-serial/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=svadba-svetlyachkov-seria
+ l
+URL:https://kinovoice.com/coming-soon/svadba-svetlyachkov-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=svadba-svetlyachkov-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Свадьба светлячков»: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

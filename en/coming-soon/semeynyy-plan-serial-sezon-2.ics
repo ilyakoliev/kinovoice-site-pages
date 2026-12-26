@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Family Matters”\, season 2
+X-WR-CALNAME:“Family Matters”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:semeynyy-plan-serial-sezon-2-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:“Family Matters”\, season 2: episodes 3–4
+DESCRIPTION:Where to watch: Coupang Play\nDates and details: https://kinovo
+ ice.com/en/coming-soon/semeynyy-plan-serial-sezon-2/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/semeynyy-plan-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezo
+ n-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Matters”\, season 2: episodes 3–4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:semeynyy-plan-serial-sezon-2-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“Family Matters”\, season 2: episode 5
+DESCRIPTION:Where to watch: Coupang Play\nDates and details: https://kinovo
+ ice.com/en/coming-soon/semeynyy-plan-serial-sezon-2/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/semeynyy-plan-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezo
+ n-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Matters”\, season 2: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:semeynyy-plan-serial-sezon-2-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:“Family Matters”\, season 2: episode 6
+DESCRIPTION:Where to watch: Coupang Play\nDates and details: https://kinovo
+ ice.com/en/coming-soon/semeynyy-plan-serial-sezon-2/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/semeynyy-plan-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezo
+ n-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Matters”\, season 2: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:semeynyy-plan-serial-sezon-2-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:“Family Matters”\, season 2: episode 7
+DESCRIPTION:Where to watch: Coupang Play\nDates and details: https://kinovo
+ ice.com/en/coming-soon/semeynyy-plan-serial-sezon-2/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/semeynyy-plan-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezo
+ n-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Matters”\, season 2: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:semeynyy-plan-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:“Family Matters”\, season 2: episode 8
+DESCRIPTION:Where to watch: Coupang Play\nDates and details: https://kinovo
+ ice.com/en/coming-soon/semeynyy-plan-serial-sezon-2/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/semeynyy-plan-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=semeynyy-plan-serial-sezo
+ n-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Matters”\, season 2: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Summer Vacation”
+X-WR-CALNAME:“Summer Vacation”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:letnie-kanikuly-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:“Summer Vacation”: episode 10
+DESCRIPTION:Where to watch: Lifetime\nDates and details: https://kinovoice.
+ com/en/coming-soon/letnie-kanikuly-serial/?utm_source=calendar&utm_medium=
+ reminder&utm_campaign=letnie-kanikuly-serial
+URL:https://kinovoice.com/en/coming-soon/letnie-kanikuly-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=letnie-kanikuly-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Summer Vacation”: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

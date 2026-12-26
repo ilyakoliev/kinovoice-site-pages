@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Secrets of Investigation”\, season 26
+X-WR-CALNAME:“Secrets of Investigation”\, season 26
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tayny-sledstviya-serial-sezon-26-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:“Secrets of Investigation”\, season 26: episodes 13–16
+DESCRIPTION:Where to watch: Smotrim\nDates and details: https://kinovoice.c
+ om/en/coming-soon/tayny-sledstviya-serial-sezon-26/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=tayny-sledstviya-serial-sezon-26
+URL:https://kinovoice.com/en/coming-soon/tayny-sledstviya-serial-sezon-26/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=tayny-sledstviya-seri
+ al-sezon-26
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Secrets of Investigation”\, season 26: episodes 13–16
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

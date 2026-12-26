@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Падает снег»
+X-WR-CALNAME:«Падает снег»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:padaet-sneg-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:«Падает снег» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/padaet-sneg-2027/?utm_source=calendar&utm_medium=reminder&utm_campa
+ ign=padaet-sneg-2027
+URL:https://kinovoice.com/coming-soon/padaet-sneg-2027/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=padaet-sneg-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Падает снег» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Я призрак»
+X-WR-CALNAME:«Я призрак»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ya-prizrak-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:«Я призрак» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/ya-prizrak-2027/?utm_source=calendar&utm_medium=reminder&utm_campai
+ gn=ya-prizrak-2027
+URL:https://kinovoice.com/coming-soon/ya-prizrak-2027/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=ya-prizrak-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Я призрак» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

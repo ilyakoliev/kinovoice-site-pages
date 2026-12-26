@@ -1,0 +1,172 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Мрачный возлюбленный»
+X-WR-CALNAME:«Мрачный возлюбленный»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-grim-lover-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:«Мрачный возлюбленный»: 5 серия
+DESCRIPTION:Где смотреть: ONE 31\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мрачный возлюбленный»: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:«Мрачный возлюбленный»: 6 серия
+DESCRIPTION:Где смотреть: ONE 31\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мрачный возлюбленный»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:«Мрачный возлюбленный»: 7 серия
+DESCRIPTION:Где смотреть: ONE 31\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мрачный возлюбленный»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:«Мрачный возлюбленный»: 8 серия
+DESCRIPTION:Где смотреть: ONE 31\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мрачный возлюбленный»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:«Мрачный возлюбленный»: 9 серия
+DESCRIPTION:Где смотреть: ONE 31\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мрачный возлюбленный»: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:«Мрачный возлюбленный»: 10 серия
+DESCRIPTION:Где смотреть: ONE 31\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мрачный возлюбленный»: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-11@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:«Мрачный возлюбленный»: 11 серия
+DESCRIPTION:Где смотреть: ONE 31\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мрачный возлюбленный»: 11 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-12@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:«Мрачный возлюбленный»: 12 серия
+DESCRIPTION:Где смотреть: ONE 31\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мрачный возлюбленный»: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-grim-lover-serial-13@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:«Мрачный возлюбленный»: 13 серия
+DESCRIPTION:Где смотреть: ONE 31\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+URL:https://kinovoice.com/coming-soon/the-grim-lover-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=the-grim-lover-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мрачный возлюбленный»: 13 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

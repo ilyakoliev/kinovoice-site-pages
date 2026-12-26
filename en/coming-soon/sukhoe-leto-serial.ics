@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Dry Summer”
+X-WR-CALNAME:“Dry Summer”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sukhoe-leto-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:“Dry Summer”: episode 5
+DESCRIPTION:Where to watch: Kanal D\nDates and details: https://kinovoice.c
+ om/en/coming-soon/sukhoe-leto-serial/?utm_source=calendar&utm_medium=remin
+ der&utm_campaign=sukhoe-leto-serial
+URL:https://kinovoice.com/en/coming-soon/sukhoe-leto-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=sukhoe-leto-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dry Summer”: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

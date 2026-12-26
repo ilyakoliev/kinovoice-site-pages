@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Lily”
+X-WR-CALNAME:“Lily”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lilya-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:“Lily”: episodes 4–5
+DESCRIPTION:Where to watch: START\nDates and details: https://kinovoice.com
+ /en/coming-soon/lilya-serial/?utm_source=calendar&utm_medium=reminder&utm_
+ campaign=lilya-serial
+URL:https://kinovoice.com/en/coming-soon/lilya-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=lilya-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Lily”: episodes 4–5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lilya-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:“Lily”: episodes 6–7
+DESCRIPTION:Where to watch: START\nDates and details: https://kinovoice.com
+ /en/coming-soon/lilya-serial/?utm_source=calendar&utm_medium=reminder&utm_
+ campaign=lilya-serial
+URL:https://kinovoice.com/en/coming-soon/lilya-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=lilya-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Lily”: episodes 6–7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lilya-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:“Lily”: episodes 8–9
+DESCRIPTION:Where to watch: START\nDates and details: https://kinovoice.com
+ /en/coming-soon/lilya-serial/?utm_source=calendar&utm_medium=reminder&utm_
+ campaign=lilya-serial
+URL:https://kinovoice.com/en/coming-soon/lilya-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=lilya-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Lily”: episodes 8–9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

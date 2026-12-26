@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Закусочная Боба»\, 17 сезон
+X-WR-CALNAME:«Закусочная Боба»\, 17 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zakusochnaya-boba-serial-sezon-17-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:«Закусочная Боба»\, 17 сезон: 1 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/zakusochnaya-boba-serial-sezon-17/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=zakusochnaya-boba-seri
+ al-sezon-17
+URL:https://kinovoice.com/coming-soon/zakusochnaya-boba-serial-sezon-17/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=zakusochnaya-boba-seria
+ l-sezon-17
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Закусочная Боба»\, 17 сезон: 1 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zakusochnaya-boba-serial-sezon-17-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:«Закусочная Боба»\, 17 сезон: 2 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/zakusochnaya-boba-serial-sezon-17/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=zakusochnaya-boba-seri
+ al-sezon-17
+URL:https://kinovoice.com/coming-soon/zakusochnaya-boba-serial-sezon-17/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=zakusochnaya-boba-seria
+ l-sezon-17
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Закусочная Боба»\, 17 сезон: 2 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zakusochnaya-boba-serial-sezon-17-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:«Закусочная Боба»\, 17 сезон: 3 серия
+DESCRIPTION:Где смотреть: FOX\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/zakusochnaya-boba-serial-sezon-17/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=zakusochnaya-boba-seri
+ al-sezon-17
+URL:https://kinovoice.com/coming-soon/zakusochnaya-boba-serial-sezon-17/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=zakusochnaya-boba-seria
+ l-sezon-17
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Закусочная Боба»\, 17 сезон: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

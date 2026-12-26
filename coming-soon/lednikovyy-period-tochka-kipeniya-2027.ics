@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Ледниковый период: Точка кипения»
+X-WR-CALNAME:«Ледниковый период: Точка кипения
+ »
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lednikovyy-period-tochka-kipeniya-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:«Ледниковый период: Точка кипения» 
+ — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/lednikovyy-period-tochka-kipeniya-2027/?utm_source=calendar&utm_med
+ ium=reminder&utm_campaign=lednikovyy-period-tochka-kipeniya-2027
+URL:https://kinovoice.com/coming-soon/lednikovyy-period-tochka-kipeniya-202
+ 7/?utm_source=calendar&utm_medium=reminder&utm_campaign=lednikovyy-period-
+ tochka-kipeniya-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Ледниковый период: Точка кипения
+ » — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

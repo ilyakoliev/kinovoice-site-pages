@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Dead Mountaineer's Inn”
+X-WR-CALNAME:“The Dead Mountaineer's Inn”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:otel-u-pogibshego-alpinista-2027@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:“The Dead Mountaineer's Inn” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/otel-u-
+ pogibshego-alpinista-2027/?utm_source=calendar&utm_medium=reminder&utm_cam
+ paign=otel-u-pogibshego-alpinista-2027
+URL:https://kinovoice.com/en/coming-soon/otel-u-pogibshego-alpinista-2027/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=otel-u-pogibshego-alp
+ inista-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Dead Mountaineer's Inn” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

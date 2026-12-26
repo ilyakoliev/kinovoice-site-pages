@@ -1,0 +1,164 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Мэйфейрские ведьмы»\, 3 сезон
+X-WR-CALNAME:«Мэйфейрские ведьмы»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:meyfeyrskie-vedmy-serial-sezon-3-2@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:«Мэйфейрские ведьмы»\, 3 сезон: 2 сери
+ я
+DESCRIPTION:Где смотреть: AMC+\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/meyfeyrskie-vedmy-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=meyfeyrskie-vedmy-seria
+ l-sezon-3
+URL:https://kinovoice.com/coming-soon/meyfeyrskie-vedmy-serial-sezon-3/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=meyfeyrskie-vedmy-serial
+ -sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мэйфейрские ведьмы»\, 3 сезон: 2 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:meyfeyrskie-vedmy-serial-sezon-3-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:«Мэйфейрские ведьмы»\, 3 сезон: 3 сери
+ я
+DESCRIPTION:Где смотреть: AMC+\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/meyfeyrskie-vedmy-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=meyfeyrskie-vedmy-seria
+ l-sezon-3
+URL:https://kinovoice.com/coming-soon/meyfeyrskie-vedmy-serial-sezon-3/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=meyfeyrskie-vedmy-serial
+ -sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мэйфейрские ведьмы»\, 3 сезон: 3 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:meyfeyrskie-vedmy-serial-sezon-3-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:«Мэйфейрские ведьмы»\, 3 сезон: 4 сери
+ я
+DESCRIPTION:Где смотреть: AMC+\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/meyfeyrskie-vedmy-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=meyfeyrskie-vedmy-seria
+ l-sezon-3
+URL:https://kinovoice.com/coming-soon/meyfeyrskie-vedmy-serial-sezon-3/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=meyfeyrskie-vedmy-serial
+ -sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мэйфейрские ведьмы»\, 3 сезон: 4 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:meyfeyrskie-vedmy-serial-sezon-3-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:«Мэйфейрские ведьмы»\, 3 сезон: 5 сери
+ я
+DESCRIPTION:Где смотреть: AMC+\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/meyfeyrskie-vedmy-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=meyfeyrskie-vedmy-seria
+ l-sezon-3
+URL:https://kinovoice.com/coming-soon/meyfeyrskie-vedmy-serial-sezon-3/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=meyfeyrskie-vedmy-serial
+ -sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мэйфейрские ведьмы»\, 3 сезон: 5 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:meyfeyrskie-vedmy-serial-sezon-3-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:«Мэйфейрские ведьмы»\, 3 сезон: 6 сери
+ я
+DESCRIPTION:Где смотреть: AMC+\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/meyfeyrskie-vedmy-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=meyfeyrskie-vedmy-seria
+ l-sezon-3
+URL:https://kinovoice.com/coming-soon/meyfeyrskie-vedmy-serial-sezon-3/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=meyfeyrskie-vedmy-serial
+ -sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мэйфейрские ведьмы»\, 3 сезон: 6 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:meyfeyrskie-vedmy-serial-sezon-3-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:«Мэйфейрские ведьмы»\, 3 сезон: 7 сери
+ я
+DESCRIPTION:Где смотреть: AMC+\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/meyfeyrskie-vedmy-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=meyfeyrskie-vedmy-seria
+ l-sezon-3
+URL:https://kinovoice.com/coming-soon/meyfeyrskie-vedmy-serial-sezon-3/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=meyfeyrskie-vedmy-serial
+ -sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мэйфейрские ведьмы»\, 3 сезон: 7 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:meyfeyrskie-vedmy-serial-sezon-3-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:«Мэйфейрские ведьмы»\, 3 сезон: 8 сери
+ я
+DESCRIPTION:Где смотреть: AMC+\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/meyfeyrskie-vedmy-serial-sezon-3/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=meyfeyrskie-vedmy-seria
+ l-sezon-3
+URL:https://kinovoice.com/coming-soon/meyfeyrskie-vedmy-serial-sezon-3/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=meyfeyrskie-vedmy-serial
+ -sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мэйфейрские ведьмы»\, 3 сезон: 8 се
+ рия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

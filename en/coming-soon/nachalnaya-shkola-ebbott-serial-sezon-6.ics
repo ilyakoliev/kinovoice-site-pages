@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Abbott Elementary”\, season 6
+X-WR-CALNAME:“Abbott Elementary”\, season 6
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nachalnaya-shkola-ebbott-serial-sezon-6-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:“Abbott Elementary”\, season 6: episode 9
+DESCRIPTION:Where to watch: ABC\nDates and details: https://kinovoice.com/e
+ n/coming-soon/nachalnaya-shkola-ebbott-serial-sezon-6/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=nachalnaya-shkola-ebbott-serial-sezon-6
+URL:https://kinovoice.com/en/coming-soon/nachalnaya-shkola-ebbott-serial-se
+ zon-6/?utm_source=calendar&utm_medium=reminder&utm_campaign=nachalnaya-shk
+ ola-ebbott-serial-sezon-6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Abbott Elementary”\, season 6: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

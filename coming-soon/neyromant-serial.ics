@@ -1,0 +1,172 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Нейромант»
+X-WR-CALNAME:«Нейромант»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:neyromant-serial-1@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:«Нейромант»: 1–2 серии
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=neyromant-serial
+URL:https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=neyromant-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Нейромант»: 1–2 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:neyromant-serial-3@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:«Нейромант»: 3 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=neyromant-serial
+URL:https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=neyromant-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Нейромант»: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:neyromant-serial-4@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:«Нейромант»: 4 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=neyromant-serial
+URL:https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=neyromant-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Нейромант»: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:neyromant-serial-5@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:«Нейромант»: 5 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=neyromant-serial
+URL:https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=neyromant-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Нейромант»: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:neyromant-serial-6@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:«Нейромант»: 6 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=neyromant-serial
+URL:https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=neyromant-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Нейромант»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:neyromant-serial-7@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:«Нейромант»: 7 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=neyromant-serial
+URL:https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=neyromant-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Нейромант»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:neyromant-serial-8@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:«Нейромант»: 8 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=neyromant-serial
+URL:https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=neyromant-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Нейромант»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:neyromant-serial-9@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:«Нейромант»: 9 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=neyromant-serial
+URL:https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=neyromant-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Нейромант»: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:neyromant-serial-10@kinovoice.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:«Нейромант»: 10 серия
+DESCRIPTION:Где смотреть: Apple TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=neyromant-serial
+URL:https://kinovoice.com/coming-soon/neyromant-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=neyromant-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Нейромант»: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
