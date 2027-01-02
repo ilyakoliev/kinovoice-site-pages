@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Это море переполнится»\, 2 сезон
+X-WR-CALNAME:«Это море переполнится»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eto-more-perepolnitsya-serial-sezon-2-14@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Это море переполнится»\, 2 сезон: 14 с
+ ерия
+DESCRIPTION:Где смотреть: TRT 1\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/eto-more-perepolnitsya-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=eto-more-perepol
+ nitsya-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/eto-more-perepolnitsya-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=eto-more-perepolnit
+ sya-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Это море переполнится»\, 2 сезон: 14
+  серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eto-more-perepolnitsya-serial-sezon-2-15@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:«Это море переполнится»\, 2 сезон: 15 с
+ ерия
+DESCRIPTION:Где смотреть: TRT 1\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/eto-more-perepolnitsya-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=eto-more-perepol
+ nitsya-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/eto-more-perepolnitsya-serial-sezon-2
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=eto-more-perepolnit
+ sya-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Это море переполнится»\, 2 сезон: 15
+  серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

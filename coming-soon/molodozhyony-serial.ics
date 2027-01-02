@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Молодожёны»
+X-WR-CALNAME:«Молодожёны»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:molodozhyony-serial-7@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:«Молодожёны»: 7 серия
+DESCRIPTION:Где смотреть: NBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/molodozhyony-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+URL:https://kinovoice.com/coming-soon/molodozhyony-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Молодожёны»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:molodozhyony-serial-8@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:«Молодожёны»: 8 серия
+DESCRIPTION:Где смотреть: NBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/molodozhyony-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+URL:https://kinovoice.com/coming-soon/molodozhyony-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Молодожёны»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:molodozhyony-serial-9@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:«Молодожёны»: 9 серия
+DESCRIPTION:Где смотреть: NBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/molodozhyony-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+URL:https://kinovoice.com/coming-soon/molodozhyony-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Молодожёны»: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:molodozhyony-serial-10@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:«Молодожёны»: 10 серия
+DESCRIPTION:Где смотреть: NBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/molodozhyony-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+URL:https://kinovoice.com/coming-soon/molodozhyony-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Молодожёны»: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:molodozhyony-serial-11@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:«Молодожёны»: 11 серия
+DESCRIPTION:Где смотреть: NBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/molodozhyony-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+URL:https://kinovoice.com/coming-soon/molodozhyony-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Молодожёны»: 11 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:molodozhyony-serial-12@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:«Молодожёны»: 12 серия
+DESCRIPTION:Где смотреть: NBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/molodozhyony-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+URL:https://kinovoice.com/coming-soon/molodozhyony-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Молодожёны»: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:molodozhyony-serial-13@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:«Молодожёны»: 13 серия
+DESCRIPTION:Где смотреть: NBC\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/molodozhyony-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+URL:https://kinovoice.com/coming-soon/molodozhyony-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Молодожёны»: 13 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

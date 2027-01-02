@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Двенадцать свиданий до Рождества»
+X-WR-CALNAME:«Двенадцать свиданий до Рождеств
+ а»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dvenadtsat-svidaniy-do-rozhdestva-2026@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:«Двенадцать свиданий до Рождества» 
+ — онлайн
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/dvenadtsat-svidaniy-do-rozhdestva-2026/?utm_source=calendar&utm_med
+ ium=reminder&utm_campaign=dvenadtsat-svidaniy-do-rozhdestva-2026
+URL:https://kinovoice.com/coming-soon/dvenadtsat-svidaniy-do-rozhdestva-202
+ 6/?utm_source=calendar&utm_medium=reminder&utm_campaign=dvenadtsat-svidani
+ y-do-rozhdestva-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Двенадцать свиданий до Рождества
+ » — онлайн
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

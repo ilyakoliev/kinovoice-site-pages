@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Dumas: Black Devil”
+X-WR-CALNAME:“Dumas: Black Devil”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:le-diable-noir-2027@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:“Dumas: Black Devil” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/le-diab
+ le-noir-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=le-diab
+ le-noir-2027
+URL:https://kinovoice.com/en/coming-soon/le-diable-noir-2027/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=le-diable-noir-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dumas: Black Devil” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

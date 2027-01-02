@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Family Movie”
+X-WR-CALNAME:“Family Movie”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:family-movie-2027@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:“Family Movie” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/family-
+ movie-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=family-mo
+ vie-2027
+URL:https://kinovoice.com/en/coming-soon/family-movie-2027/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=family-movie-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Movie” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Лагерь на свежем воздухе»\, 4 сезон
+X-WR-CALNAME:«Лагерь на свежем воздухе»\, 4 сезо
+ н
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lager-na-svezhem-vozdukhe-serial-sezon-4@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:«Лагерь на свежем воздухе»\, 4 сезон 
+ — премьера
+DESCRIPTION:Где смотреть: AT-X\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/lager-na-svezhem-vozdukhe-serial-sez
+ on-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=lager-na-svezhe
+ m-vozdukhe-serial-sezon-4
+URL:https://kinovoice.com/coming-soon/lager-na-svezhem-vozdukhe-serial-sezo
+ n-4/?utm_source=calendar&utm_medium=reminder&utm_campaign=lager-na-svezhem
+ -vozdukhe-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Лагерь на свежем воздухе»\, 4 сезо
+ н — премьера
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

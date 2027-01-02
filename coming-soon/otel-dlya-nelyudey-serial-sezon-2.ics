@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Отель для нелюдей»\, 2 сезон
+X-WR-CALNAME:«Отель для нелюдей»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:otel-dlya-nelyudey-serial-sezon-2-13@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:«Отель для нелюдей»\, 2 сезон: 13 серия
+DESCRIPTION:Где смотреть: TV Tokyo\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/otel-dlya-nelyudey-serial-sezon-
+ 2/?utm_source=calendar&utm_medium=reminder&utm_campaign=otel-dlya-nelyudey
+ -serial-sezon-2
+URL:https://kinovoice.com/coming-soon/otel-dlya-nelyudey-serial-sezon-2/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=otel-dlya-nelyudey-seri
+ al-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Отель для нелюдей»\, 2 сезон: 13 сер
+ ия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

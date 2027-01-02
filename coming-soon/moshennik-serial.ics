@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Мошенник»
+X-WR-CALNAME:«Мошенник»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:moshennik-serial-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:«Мошенник»: 1–2 серии
+DESCRIPTION:Где смотреть: START\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/moshennik-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=moshennik-serial
+URL:https://kinovoice.com/coming-soon/moshennik-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=moshennik-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мошенник»: 1–2 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:moshennik-serial-3@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:«Мошенник»: 3 серия
+DESCRIPTION:Где смотреть: START\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/moshennik-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=moshennik-serial
+URL:https://kinovoice.com/coming-soon/moshennik-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=moshennik-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мошенник»: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:moshennik-serial-4@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:«Мошенник»: 4 серия
+DESCRIPTION:Где смотреть: START\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/moshennik-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=moshennik-serial
+URL:https://kinovoice.com/coming-soon/moshennik-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=moshennik-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мошенник»: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:moshennik-serial-5@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:«Мошенник»: 5 серия
+DESCRIPTION:Где смотреть: START\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/moshennik-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=moshennik-serial
+URL:https://kinovoice.com/coming-soon/moshennik-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=moshennik-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мошенник»: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:moshennik-serial-6@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:«Мошенник»: 6 серия
+DESCRIPTION:Где смотреть: START\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/moshennik-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=moshennik-serial
+URL:https://kinovoice.com/coming-soon/moshennik-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=moshennik-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мошенник»: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:moshennik-serial-7@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:«Мошенник»: 7 серия
+DESCRIPTION:Где смотреть: START\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/moshennik-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=moshennik-serial
+URL:https://kinovoice.com/coming-soon/moshennik-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=moshennik-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мошенник»: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:moshennik-serial-8@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:«Мошенник»: 8 серия
+DESCRIPTION:Где смотреть: START\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/moshennik-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=moshennik-serial
+URL:https://kinovoice.com/coming-soon/moshennik-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=moshennik-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мошенник»: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“I\, Jack Wright”\, season 2
+X-WR-CALNAME:“I\, Jack Wright”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ya-dzhek-rayt-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:“I\, Jack Wright”\, season 2: episodes 1–6
+DESCRIPTION:Where to watch: U&Alibi\nDates and details: https://kinovoice.c
+ om/en/coming-soon/ya-dzhek-rayt-serial-sezon-2/?utm_source=calendar&utm_me
+ dium=reminder&utm_campaign=ya-dzhek-rayt-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/ya-dzhek-rayt-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=ya-dzhek-rayt-serial-sezo
+ n-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“I\, Jack Wright”\, season 2: episodes 1–6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

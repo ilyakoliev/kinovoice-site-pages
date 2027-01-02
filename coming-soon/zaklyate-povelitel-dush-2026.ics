@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Заклятье. Повелитель душ»
+X-WR-CALNAME:«Заклятье. Повелитель душ»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zaklyate-povelitel-dush-2026@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:«Заклятье. Повелитель душ» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/zaklyate-povelitel-dush-2026/?utm_source=calendar&utm_medium=remind
+ er&utm_campaign=zaklyate-povelitel-dush-2026
+URL:https://kinovoice.com/coming-soon/zaklyate-povelitel-dush-2026/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=zaklyate-povelitel-dush-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Заклятье. Повелитель душ» — в кин
+ о
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

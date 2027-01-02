@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Ne budi Likho”
+X-WR-CALNAME:“Ne budi Likho”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ne-budi-likho-serial-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:“Ne budi Likho”: episode 1
+DESCRIPTION:Where to watch: KION\nDates and details: https://kinovoice.com/
+ en/coming-soon/ne-budi-likho-serial/?utm_source=calendar&utm_medium=remind
+ er&utm_campaign=ne-budi-likho-serial
+URL:https://kinovoice.com/en/coming-soon/ne-budi-likho-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=ne-budi-likho-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ne budi Likho”: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ne-budi-likho-serial-2@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:“Ne budi Likho”: episode 2
+DESCRIPTION:Where to watch: KION\nDates and details: https://kinovoice.com/
+ en/coming-soon/ne-budi-likho-serial/?utm_source=calendar&utm_medium=remind
+ er&utm_campaign=ne-budi-likho-serial
+URL:https://kinovoice.com/en/coming-soon/ne-budi-likho-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=ne-budi-likho-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ne budi Likho”: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ne-budi-likho-serial-3@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:“Ne budi Likho”: episode 3
+DESCRIPTION:Where to watch: KION\nDates and details: https://kinovoice.com/
+ en/coming-soon/ne-budi-likho-serial/?utm_source=calendar&utm_medium=remind
+ er&utm_campaign=ne-budi-likho-serial
+URL:https://kinovoice.com/en/coming-soon/ne-budi-likho-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=ne-budi-likho-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ne budi Likho”: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ne-budi-likho-serial-4@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:“Ne budi Likho”: episode 4
+DESCRIPTION:Where to watch: KION\nDates and details: https://kinovoice.com/
+ en/coming-soon/ne-budi-likho-serial/?utm_source=calendar&utm_medium=remind
+ er&utm_campaign=ne-budi-likho-serial
+URL:https://kinovoice.com/en/coming-soon/ne-budi-likho-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=ne-budi-likho-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ne budi Likho”: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

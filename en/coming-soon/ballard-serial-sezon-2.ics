@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Ballard”\, season 2
+X-WR-CALNAME:“Ballard”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ballard-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:“Ballard”\, season 2: episodes 1–8
+DESCRIPTION:Where to watch: Prime Video\nDates and details: https://kinovoi
+ ce.com/en/coming-soon/ballard-serial-sezon-2/?utm_source=calendar&utm_medi
+ um=reminder&utm_campaign=ballard-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/ballard-serial-sezon-2/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=ballard-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Ballard”\, season 2: episodes 1–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

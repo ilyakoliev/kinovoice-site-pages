@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Hamal”
+X-WR-CALNAME:“Hamal”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gruzchik-serial-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“Hamal”: episode 1
+DESCRIPTION:Where to watch: atv\nDates and details: https://kinovoice.com/e
+ n/coming-soon/gruzchik-serial/?utm_source=calendar&utm_medium=reminder&utm
+ _campaign=gruzchik-serial
+URL:https://kinovoice.com/en/coming-soon/gruzchik-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=gruzchik-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Hamal”: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gruzchik-serial-2@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:“Hamal”: episode 2
+DESCRIPTION:Where to watch: atv\nDates and details: https://kinovoice.com/e
+ n/coming-soon/gruzchik-serial/?utm_source=calendar&utm_medium=reminder&utm
+ _campaign=gruzchik-serial
+URL:https://kinovoice.com/en/coming-soon/gruzchik-serial/?utm_source=calend
+ ar&utm_medium=reminder&utm_campaign=gruzchik-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Hamal”: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

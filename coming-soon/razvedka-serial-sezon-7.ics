@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Разведка»\, 7 сезон
+X-WR-CALNAME:«Разведка»\, 7 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:razvedka-serial-sezon-7-15@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:«Разведка»\, 7 сезон: 15 серия
+DESCRIPTION:Где смотреть: TRT 1\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/razvedka-serial-sezon-7/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=razvedka-serial-sezon-7
+URL:https://kinovoice.com/coming-soon/razvedka-serial-sezon-7/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=razvedka-serial-sezon-7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Разведка»\, 7 сезон: 15 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

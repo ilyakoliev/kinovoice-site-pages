@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Dunno”
+X-WR-CALNAME:“Dunno”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:neznayka-2028@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:“Dunno” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/neznayk
+ a-2028/?utm_source=calendar&utm_medium=reminder&utm_campaign=neznayka-2028
+URL:https://kinovoice.com/en/coming-soon/neznayka-2028/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=neznayka-2028
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dunno” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

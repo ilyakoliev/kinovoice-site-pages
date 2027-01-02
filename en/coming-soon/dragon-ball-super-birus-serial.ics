@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Dragon Ball Super: Beerus”
+X-WR-CALNAME:“Dragon Ball Super: Beerus”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dragon-ball-super-birus-serial-13@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:“Dragon Ball Super: Beerus”: episode 13
+DESCRIPTION:Where to watch: Fuji TV\nDates and details: https://kinovoice.c
+ om/en/coming-soon/dragon-ball-super-birus-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=dragon-ball-super-birus-serial
+URL:https://kinovoice.com/en/coming-soon/dragon-ball-super-birus-serial/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-birus
+ -serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dragon Ball Super: Beerus”: episode 13
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-birus-serial-14@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:“Dragon Ball Super: Beerus”: episode 14
+DESCRIPTION:Where to watch: Fuji TV\nDates and details: https://kinovoice.c
+ om/en/coming-soon/dragon-ball-super-birus-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=dragon-ball-super-birus-serial
+URL:https://kinovoice.com/en/coming-soon/dragon-ball-super-birus-serial/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-birus
+ -serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dragon Ball Super: Beerus”: episode 14
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-birus-serial-15@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:“Dragon Ball Super: Beerus”: episode 15
+DESCRIPTION:Where to watch: Fuji TV\nDates and details: https://kinovoice.c
+ om/en/coming-soon/dragon-ball-super-birus-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=dragon-ball-super-birus-serial
+URL:https://kinovoice.com/en/coming-soon/dragon-ball-super-birus-serial/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-birus
+ -serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dragon Ball Super: Beerus”: episode 15
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-birus-serial-16@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:“Dragon Ball Super: Beerus”: episode 16
+DESCRIPTION:Where to watch: Fuji TV\nDates and details: https://kinovoice.c
+ om/en/coming-soon/dragon-ball-super-birus-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=dragon-ball-super-birus-serial
+URL:https://kinovoice.com/en/coming-soon/dragon-ball-super-birus-serial/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-birus
+ -serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dragon Ball Super: Beerus”: episode 16
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-birus-serial-17@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:“Dragon Ball Super: Beerus”: episode 17
+DESCRIPTION:Where to watch: Fuji TV\nDates and details: https://kinovoice.c
+ om/en/coming-soon/dragon-ball-super-birus-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=dragon-ball-super-birus-serial
+URL:https://kinovoice.com/en/coming-soon/dragon-ball-super-birus-serial/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-birus
+ -serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dragon Ball Super: Beerus”: episode 17
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-birus-serial-18@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:“Dragon Ball Super: Beerus”: episode 18
+DESCRIPTION:Where to watch: Fuji TV\nDates and details: https://kinovoice.c
+ om/en/coming-soon/dragon-ball-super-birus-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=dragon-ball-super-birus-serial
+URL:https://kinovoice.com/en/coming-soon/dragon-ball-super-birus-serial/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-birus
+ -serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dragon Ball Super: Beerus”: episode 18
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-birus-serial-19@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:“Dragon Ball Super: Beerus”: episode 19
+DESCRIPTION:Where to watch: Fuji TV\nDates and details: https://kinovoice.c
+ om/en/coming-soon/dragon-ball-super-birus-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=dragon-ball-super-birus-serial
+URL:https://kinovoice.com/en/coming-soon/dragon-ball-super-birus-serial/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-birus
+ -serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Dragon Ball Super: Beerus”: episode 19
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

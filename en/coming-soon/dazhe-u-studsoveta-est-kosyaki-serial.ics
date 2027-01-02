@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Even the Student Council Has Its Holes!”
+X-WR-CALNAME:“Even the Student Council Has Its Holes!”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dazhe-u-studsoveta-est-kosyaki-serial-12@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:“Even the Student Council Has Its Holes!”: episode 12
+DESCRIPTION:Where to watch: Gunma TV\nDates and details: https://kinovoice.
+ com/en/coming-soon/dazhe-u-studsoveta-est-kosyaki-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=dazhe-u-studsoveta-est-kosyaki-serial
+URL:https://kinovoice.com/en/coming-soon/dazhe-u-studsoveta-est-kosyaki-ser
+ ial/?utm_source=calendar&utm_medium=reminder&utm_campaign=dazhe-u-studsove
+ ta-est-kosyaki-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Even the Student Council Has Its Holes!”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

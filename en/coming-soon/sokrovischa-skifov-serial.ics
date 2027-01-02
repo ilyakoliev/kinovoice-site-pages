@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Scythian Gold”
+X-WR-CALNAME:“Scythian Gold”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sokrovischa-skifov-serial-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“Scythian Gold”: episodes 1–8
+DESCRIPTION:Where to watch: STS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/sokrovischa-skifov-serial/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=sokrovischa-skifov-serial
+URL:https://kinovoice.com/en/coming-soon/sokrovischa-skifov-serial/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=sokrovischa-skifov-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Scythian Gold”: episodes 1–8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

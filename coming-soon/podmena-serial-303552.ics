@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Подмена»
+X-WR-CALNAME:«Подмена»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:podmena-serial-303552-9@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:«Подмена»: 9–10 серии
+DESCRIPTION:Где смотреть: TVING\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/podmena-serial-303552/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=podmena-serial-303552
+URL:https://kinovoice.com/coming-soon/podmena-serial-303552/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=podmena-serial-303552
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Подмена»: 9–10 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

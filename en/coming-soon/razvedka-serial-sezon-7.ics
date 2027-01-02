@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Shadow Team”\, season 7
+X-WR-CALNAME:“The Shadow Team”\, season 7
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:razvedka-serial-sezon-7-15@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:“The Shadow Team”\, season 7: episode 15
+DESCRIPTION:Where to watch: TRT 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/razvedka-serial-sezon-7/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=razvedka-serial-sezon-7
+URL:https://kinovoice.com/en/coming-soon/razvedka-serial-sezon-7/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=razvedka-serial-sezon-7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Shadow Team”\, season 7: episode 15
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

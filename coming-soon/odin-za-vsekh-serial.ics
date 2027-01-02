@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Один за всех»
+X-WR-CALNAME:«Один за всех»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:odin-za-vsekh-serial-9@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:«Один за всех»: 9–12 серии
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/odin-za-vsekh-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=odin-za-vsekh-serial
+URL:https://kinovoice.com/coming-soon/odin-za-vsekh-serial/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=odin-za-vsekh-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Один за всех»: 9–12 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

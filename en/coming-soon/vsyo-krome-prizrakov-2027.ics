@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Anything But Ghosts”
+X-WR-CALNAME:“Anything But Ghosts”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vsyo-krome-prizrakov-2027@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:“Anything But Ghosts” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/vsyo-kr
+ ome-prizrakov-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=v
+ syo-krome-prizrakov-2027
+URL:https://kinovoice.com/en/coming-soon/vsyo-krome-prizrakov-2027/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=vsyo-krome-prizrakov-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Anything But Ghosts” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

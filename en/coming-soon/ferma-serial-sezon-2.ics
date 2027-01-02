@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Homestead: The Series”\, season 2
+X-WR-CALNAME:“Homestead: The Series”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ferma-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:“Homestead: The Series”\, season 2: episode 8
+DESCRIPTION:Where to watch: Angel\nDates and details: https://kinovoice.com
+ /en/coming-soon/ferma-serial-sezon-2/?utm_source=calendar&utm_medium=remin
+ der&utm_campaign=ferma-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/ferma-serial-sezon-2/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=ferma-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Homestead: The Series”\, season 2: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

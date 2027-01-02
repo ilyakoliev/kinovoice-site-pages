@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Даже у студсовета есть косяки!»
+X-WR-CALNAME:«Даже у студсовета есть косяки!»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dazhe-u-studsoveta-est-kosyaki-serial-12@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:«Даже у студсовета есть косяки!»: 12 с
+ ерия
+DESCRIPTION:Где смотреть: Gunma TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/dazhe-u-studsoveta-est-kosyaki-s
+ erial/?utm_source=calendar&utm_medium=reminder&utm_campaign=dazhe-u-studso
+ veta-est-kosyaki-serial
+URL:https://kinovoice.com/coming-soon/dazhe-u-studsoveta-est-kosyaki-serial
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=dazhe-u-studsoveta-
+ est-kosyaki-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Даже у студсовета есть косяки!»: 12
+  серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

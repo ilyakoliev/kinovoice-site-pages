@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Месть Плачущей»
+X-WR-CALNAME:«Месть Плачущей»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mest-plachuschey-2027@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:«Месть Плачущей» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/mest-plachuschey-2027/?utm_source=calendar&utm_medium=reminder&utm_
+ campaign=mest-plachuschey-2027
+URL:https://kinovoice.com/coming-soon/mest-plachuschey-2027/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=mest-plachuschey-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Месть Плачущей» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Ещё 17»
+X-WR-CALNAME:«Ещё 17»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eschyo-semnadtsat-serial-31@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:«Ещё 17»: 31 серия
+DESCRIPTION:Где смотреть: Kanal D\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/eschyo-semnadtsat-serial/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=eschyo-semnadtsat-serial
+URL:https://kinovoice.com/coming-soon/eschyo-semnadtsat-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=eschyo-semnadtsat-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Ещё 17»: 31 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

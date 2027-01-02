@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Us in Wonderland”
+X-WR-CALNAME:“Us in Wonderland”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:my-v-strane-chudes-serial-13@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“Us in Wonderland”: episode 13
+DESCRIPTION:Where to watch: Tencent Video\nDates and details: https://kinov
+ oice.com/en/coming-soon/my-v-strane-chudes-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=my-v-strane-chudes-serial
+URL:https://kinovoice.com/en/coming-soon/my-v-strane-chudes-serial/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=my-v-strane-chudes-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Us in Wonderland”: episode 13
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:my-v-strane-chudes-serial-14@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:“Us in Wonderland”: episode 14
+DESCRIPTION:Where to watch: Tencent Video\nDates and details: https://kinov
+ oice.com/en/coming-soon/my-v-strane-chudes-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=my-v-strane-chudes-serial
+URL:https://kinovoice.com/en/coming-soon/my-v-strane-chudes-serial/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=my-v-strane-chudes-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Us in Wonderland”: episode 14
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:my-v-strane-chudes-serial-15@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:“Us in Wonderland”: episodes 15–18
+DESCRIPTION:Where to watch: Tencent Video\nDates and details: https://kinov
+ oice.com/en/coming-soon/my-v-strane-chudes-serial/?utm_source=calendar&utm
+ _medium=reminder&utm_campaign=my-v-strane-chudes-serial
+URL:https://kinovoice.com/en/coming-soon/my-v-strane-chudes-serial/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=my-v-strane-chudes-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Us in Wonderland”: episodes 15–18
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

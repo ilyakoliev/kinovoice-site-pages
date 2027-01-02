@@ -1,0 +1,150 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Dragon Ball Super: Бирус»
+X-WR-CALNAME:«Dragon Ball Super: Бирус»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dragon-ball-super-birus-serial-13@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:«Dragon Ball Super: Бирус»: 13 серия
+DESCRIPTION:Где смотреть: Fuji TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/dragon-ball-super-birus-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-bir
+ us-serial
+URL:https://kinovoice.com/coming-soon/dragon-ball-super-birus-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-birus-se
+ rial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Dragon Ball Super: Бирус»: 13 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-birus-serial-14@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:«Dragon Ball Super: Бирус»: 14 серия
+DESCRIPTION:Где смотреть: Fuji TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/dragon-ball-super-birus-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-bir
+ us-serial
+URL:https://kinovoice.com/coming-soon/dragon-ball-super-birus-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-birus-se
+ rial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Dragon Ball Super: Бирус»: 14 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-birus-serial-15@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:«Dragon Ball Super: Бирус»: 15 серия
+DESCRIPTION:Где смотреть: Fuji TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/dragon-ball-super-birus-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-bir
+ us-serial
+URL:https://kinovoice.com/coming-soon/dragon-ball-super-birus-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-birus-se
+ rial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Dragon Ball Super: Бирус»: 15 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-birus-serial-16@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:«Dragon Ball Super: Бирус»: 16 серия
+DESCRIPTION:Где смотреть: Fuji TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/dragon-ball-super-birus-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-bir
+ us-serial
+URL:https://kinovoice.com/coming-soon/dragon-ball-super-birus-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-birus-se
+ rial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Dragon Ball Super: Бирус»: 16 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-birus-serial-17@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:«Dragon Ball Super: Бирус»: 17 серия
+DESCRIPTION:Где смотреть: Fuji TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/dragon-ball-super-birus-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-bir
+ us-serial
+URL:https://kinovoice.com/coming-soon/dragon-ball-super-birus-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-birus-se
+ rial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Dragon Ball Super: Бирус»: 17 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-birus-serial-18@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:«Dragon Ball Super: Бирус»: 18 серия
+DESCRIPTION:Где смотреть: Fuji TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/dragon-ball-super-birus-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-bir
+ us-serial
+URL:https://kinovoice.com/coming-soon/dragon-ball-super-birus-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-birus-se
+ rial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Dragon Ball Super: Бирус»: 18 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-birus-serial-19@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:«Dragon Ball Super: Бирус»: 19 серия
+DESCRIPTION:Где смотреть: Fuji TV\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/dragon-ball-super-birus-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-bir
+ us-serial
+URL:https://kinovoice.com/coming-soon/dragon-ball-super-birus-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=dragon-ball-super-birus-se
+ rial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Dragon Ball Super: Бирус»: 19 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Щелкунчик»
+X-WR-CALNAME:«Щелкунчик»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:schelkunchik-2028@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:«Щелкунчик» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/schelkunchik-2028/?utm_source=calendar&utm_medium=reminder&utm_camp
+ aign=schelkunchik-2028
+URL:https://kinovoice.com/coming-soon/schelkunchik-2028/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=schelkunchik-2028
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Щелкунчик» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

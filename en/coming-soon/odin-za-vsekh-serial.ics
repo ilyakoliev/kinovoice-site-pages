@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Odin za vsekh”
+X-WR-CALNAME:“Odin za vsekh”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:odin-za-vsekh-serial-9@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:“Odin za vsekh”: episodes 9–12
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/odin-za-vsekh-serial/?utm_source=calendar&utm_medium=reminde
+ r&utm_campaign=odin-za-vsekh-serial
+URL:https://kinovoice.com/en/coming-soon/odin-za-vsekh-serial/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=odin-za-vsekh-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Odin za vsekh”: episodes 9–12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

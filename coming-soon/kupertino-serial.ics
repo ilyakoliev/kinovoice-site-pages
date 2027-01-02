@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Купертино»
+X-WR-CALNAME:«Купертино»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kupertino-serial-10@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:«Купертино»: 10 серия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/kupertino-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=kupertino-serial
+URL:https://kinovoice.com/coming-soon/kupertino-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=kupertino-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Купертино»: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kupertino-serial-11@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:«Купертино»: 11 серия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/kupertino-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=kupertino-serial
+URL:https://kinovoice.com/coming-soon/kupertino-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=kupertino-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Купертино»: 11 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kupertino-serial-12@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:«Купертино»: 12 серия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/kupertino-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=kupertino-serial
+URL:https://kinovoice.com/coming-soon/kupertino-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=kupertino-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Купертино»: 12 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kupertino-serial-13@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:«Купертино»: 13 серия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/kupertino-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=kupertino-serial
+URL:https://kinovoice.com/coming-soon/kupertino-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=kupertino-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Купертино»: 13 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kupertino-serial-14@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:«Купертино»: 14 серия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/kupertino-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=kupertino-serial
+URL:https://kinovoice.com/coming-soon/kupertino-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=kupertino-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Купертино»: 14 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kupertino-serial-15@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:«Купертино»: 15 серия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/kupertino-serial/?utm_source=calenda
+ r&utm_medium=reminder&utm_campaign=kupertino-serial
+URL:https://kinovoice.com/coming-soon/kupertino-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=kupertino-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Купертино»: 15 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

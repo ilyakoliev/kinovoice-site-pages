@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Ферма»\, 2 сезон
+X-WR-CALNAME:«Ферма»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ferma-serial-sezon-2-8@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:«Ферма»\, 2 сезон: 8 серия
+DESCRIPTION:Где смотреть: Angel\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/ferma-serial-sezon-2/?utm_source=c
+ alendar&utm_medium=reminder&utm_campaign=ferma-serial-sezon-2
+URL:https://kinovoice.com/coming-soon/ferma-serial-sezon-2/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=ferma-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Ферма»\, 2 сезон: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

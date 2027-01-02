@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Will Trent”\, season 5
+X-WR-CALNAME:“Will Trent”\, season 5
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:uill-trent-serial-sezon-5-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:“Will Trent”\, season 5: episode 1
+DESCRIPTION:Where to watch: ABC\nDates and details: https://kinovoice.com/e
+ n/coming-soon/uill-trent-serial-sezon-5/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=uill-trent-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/uill-trent-serial-sezon-5/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=uill-trent-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Will Trent”\, season 5: episode 1
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:uill-trent-serial-sezon-5-2@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:“Will Trent”\, season 5: episode 2
+DESCRIPTION:Where to watch: ABC\nDates and details: https://kinovoice.com/e
+ n/coming-soon/uill-trent-serial-sezon-5/?utm_source=calendar&utm_medium=re
+ minder&utm_campaign=uill-trent-serial-sezon-5
+URL:https://kinovoice.com/en/coming-soon/uill-trent-serial-sezon-5/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=uill-trent-serial-sezon-5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Will Trent”\, season 5: episode 2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

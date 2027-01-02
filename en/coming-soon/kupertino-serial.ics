@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Cupertino”
+X-WR-CALNAME:“Cupertino”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kupertino-serial-10@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:“Cupertino”: episode 10
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/kupertino-serial/?utm_source=calendar&utm_medium=reminder&ut
+ m_campaign=kupertino-serial
+URL:https://kinovoice.com/en/coming-soon/kupertino-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=kupertino-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Cupertino”: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kupertino-serial-11@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:“Cupertino”: episode 11
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/kupertino-serial/?utm_source=calendar&utm_medium=reminder&ut
+ m_campaign=kupertino-serial
+URL:https://kinovoice.com/en/coming-soon/kupertino-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=kupertino-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Cupertino”: episode 11
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kupertino-serial-12@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:“Cupertino”: episode 12
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/kupertino-serial/?utm_source=calendar&utm_medium=reminder&ut
+ m_campaign=kupertino-serial
+URL:https://kinovoice.com/en/coming-soon/kupertino-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=kupertino-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Cupertino”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kupertino-serial-13@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:“Cupertino”: episode 13
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/kupertino-serial/?utm_source=calendar&utm_medium=reminder&ut
+ m_campaign=kupertino-serial
+URL:https://kinovoice.com/en/coming-soon/kupertino-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=kupertino-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Cupertino”: episode 13
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kupertino-serial-14@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:“Cupertino”: episode 14
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/kupertino-serial/?utm_source=calendar&utm_medium=reminder&ut
+ m_campaign=kupertino-serial
+URL:https://kinovoice.com/en/coming-soon/kupertino-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=kupertino-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Cupertino”: episode 14
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kupertino-serial-15@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:“Cupertino”: episode 15
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/kupertino-serial/?utm_source=calendar&utm_medium=reminder&ut
+ m_campaign=kupertino-serial
+URL:https://kinovoice.com/en/coming-soon/kupertino-serial/?utm_source=calen
+ dar&utm_medium=reminder&utm_campaign=kupertino-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Cupertino”: episode 15
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

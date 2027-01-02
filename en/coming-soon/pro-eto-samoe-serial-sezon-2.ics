@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“About This Very Thing”\, season 2
+X-WR-CALNAME:“About This Very Thing”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pro-eto-samoe-serial-sezon-2@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:“About This Very Thing”\, season 2 — premiere
+DESCRIPTION:Where to watch: TNT\nDates and details: https://kinovoice.com/e
+ n/coming-soon/pro-eto-samoe-serial-sezon-2/?utm_source=calendar&utm_medium
+ =reminder&utm_campaign=pro-eto-samoe-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/pro-eto-samoe-serial-sezon-2/?utm_
+ source=calendar&utm_medium=reminder&utm_campaign=pro-eto-samoe-serial-sezo
+ n-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“About This Very Thing”\, season 2 — premiere
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Sunny Days”
+X-WR-CALNAME:“Sunny Days”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:solnechnye-dni-serial-4@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:“Sunny Days”: episode 4
+DESCRIPTION:Where to watch: TRT 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/solnechnye-dni-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=solnechnye-dni-serial
+URL:https://kinovoice.com/en/coming-soon/solnechnye-dni-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=solnechnye-dni-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sunny Days”: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:solnechnye-dni-serial-5@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:“Sunny Days”: episode 5
+DESCRIPTION:Where to watch: TRT 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/solnechnye-dni-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=solnechnye-dni-serial
+URL:https://kinovoice.com/en/coming-soon/solnechnye-dni-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=solnechnye-dni-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sunny Days”: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:solnechnye-dni-serial-6@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:“Sunny Days”: episode 6
+DESCRIPTION:Where to watch: TRT 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/solnechnye-dni-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=solnechnye-dni-serial
+URL:https://kinovoice.com/en/coming-soon/solnechnye-dni-serial/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=solnechnye-dni-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Sunny Days”: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

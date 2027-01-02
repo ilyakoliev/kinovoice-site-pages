@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Istanbul Upside Down”
+X-WR-CALNAME:“Istanbul Upside Down”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eto-vsego-lish-stambul-serial-27@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:“Istanbul Upside Down”: episode 27
+DESCRIPTION:Where to watch: atv\nDates and details: https://kinovoice.com/e
+ n/coming-soon/eto-vsego-lish-stambul-serial/?utm_source=calendar&utm_mediu
+ m=reminder&utm_campaign=eto-vsego-lish-stambul-serial
+URL:https://kinovoice.com/en/coming-soon/eto-vsego-lish-stambul-serial/?utm
+ _source=calendar&utm_medium=reminder&utm_campaign=eto-vsego-lish-stambul-s
+ erial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Istanbul Upside Down”: episode 27
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

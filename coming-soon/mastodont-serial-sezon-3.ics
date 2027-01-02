@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Мастодонт»\, 3 сезон
+X-WR-CALNAME:«Мастодонт»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mastodont-serial-sezon-3-7@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:«Мастодонт»\, 3 сезон: 7–8 серии
+DESCRIPTION:Где смотреть: Россия 1\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/mastodont-serial-sezon-3/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=mastodont-serial-sezo
+ n-3
+URL:https://kinovoice.com/coming-soon/mastodont-serial-sezon-3/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=mastodont-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мастодонт»\, 3 сезон: 7–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodont-serial-sezon-3-9@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:«Мастодонт»\, 3 сезон: 9–10 серии
+DESCRIPTION:Где смотреть: Россия 1\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/mastodont-serial-sezon-3/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=mastodont-serial-sezo
+ n-3
+URL:https://kinovoice.com/coming-soon/mastodont-serial-sezon-3/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=mastodont-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мастодонт»\, 3 сезон: 9–10 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodont-serial-sezon-3-11@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:«Мастодонт»\, 3 сезон: 11–12 серии
+DESCRIPTION:Где смотреть: Россия 1\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/mastodont-serial-sezon-3/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=mastodont-serial-sezo
+ n-3
+URL:https://kinovoice.com/coming-soon/mastodont-serial-sezon-3/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=mastodont-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мастодонт»\, 3 сезон: 11–12 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodont-serial-sezon-3-13@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:«Мастодонт»\, 3 сезон: 13–14 серии
+DESCRIPTION:Где смотреть: Россия 1\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/mastodont-serial-sezon-3/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=mastodont-serial-sezo
+ n-3
+URL:https://kinovoice.com/coming-soon/mastodont-serial-sezon-3/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=mastodont-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мастодонт»\, 3 сезон: 13–14 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodont-serial-sezon-3-15@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:«Мастодонт»\, 3 сезон: 15–16 серии
+DESCRIPTION:Где смотреть: Россия 1\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/mastodont-serial-sezon-3/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=mastodont-serial-sezo
+ n-3
+URL:https://kinovoice.com/coming-soon/mastodont-serial-sezon-3/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=mastodont-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мастодонт»\, 3 сезон: 15–16 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

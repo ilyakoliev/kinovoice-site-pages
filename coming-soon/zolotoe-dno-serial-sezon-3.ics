@@ -1,0 +1,172 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Золотое дно»\, 3 сезон
+X-WR-CALNAME:«Золотое дно»\, 3 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:«Золотое дно»\, 3 сезон: 1–2 серии
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Золотое дно»\, 3 сезон: 1–2 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-3@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:«Золотое дно»\, 3 сезон: 3 серия
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Золотое дно»\, 3 сезон: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-4@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:«Золотое дно»\, 3 сезон: 4 серия
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Золотое дно»\, 3 сезон: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-5@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:«Золотое дно»\, 3 сезон: 5 серия
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Золотое дно»\, 3 сезон: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-6@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:«Золотое дно»\, 3 сезон: 6 серия
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Золотое дно»\, 3 сезон: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-7@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:«Золотое дно»\, 3 сезон: 7 серия
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Золотое дно»\, 3 сезон: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-8@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:«Золотое дно»\, 3 сезон: 8 серия
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Золотое дно»\, 3 сезон: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-9@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:«Золотое дно»\, 3 сезон: 9 серия
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Золотое дно»\, 3 сезон: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-10@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:«Золотое дно»\, 3 сезон: 10 серия
+DESCRIPTION:Где смотреть: НТВ\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/coming-soon/zolotoe-dno-serial-sezon-3/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Золотое дно»\, 3 сезон: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

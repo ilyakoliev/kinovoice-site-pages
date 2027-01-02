@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Куколка»
+X-WR-CALNAME:«Куколка»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kukolka-serial-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:«Куколка»: 1–3 серии
+DESCRIPTION:Где смотреть: Россия 1\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/kukolka-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=kukolka-serial
+URL:https://kinovoice.com/coming-soon/kukolka-serial/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=kukolka-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Куколка»: 1–3 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kukolka-serial-4@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:«Куколка»: 4–6 серии
+DESCRIPTION:Где смотреть: Россия 1\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/kukolka-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=kukolka-serial
+URL:https://kinovoice.com/coming-soon/kukolka-serial/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=kukolka-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Куколка»: 4–6 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kukolka-serial-7@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:«Куколка»: 7–8 серии
+DESCRIPTION:Где смотреть: Россия 1\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/kukolka-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=kukolka-serial
+URL:https://kinovoice.com/coming-soon/kukolka-serial/?utm_source=calendar&u
+ tm_medium=reminder&utm_campaign=kukolka-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Куколка»: 7–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

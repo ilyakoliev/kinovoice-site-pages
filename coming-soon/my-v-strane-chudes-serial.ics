@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Мы в стране чудес»
+X-WR-CALNAME:«Мы в стране чудес»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:my-v-strane-chudes-serial-13@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Мы в стране чудес»: 13 серия
+DESCRIPTION:Где смотреть: Tencent Video\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/my-v-strane-chudes-serial/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=my-v-strane-chudes-s
+ erial
+URL:https://kinovoice.com/coming-soon/my-v-strane-chudes-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=my-v-strane-chudes-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мы в стране чудес»: 13 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:my-v-strane-chudes-serial-14@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:«Мы в стране чудес»: 14 серия
+DESCRIPTION:Где смотреть: Tencent Video\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/my-v-strane-chudes-serial/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=my-v-strane-chudes-s
+ erial
+URL:https://kinovoice.com/coming-soon/my-v-strane-chudes-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=my-v-strane-chudes-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мы в стране чудес»: 14 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:my-v-strane-chudes-serial-15@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:«Мы в стране чудес»: 15–18 серии
+DESCRIPTION:Где смотреть: Tencent Video\nДаты и подро
+ бности: https://kinovoice.com/coming-soon/my-v-strane-chudes-serial/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=my-v-strane-chudes-s
+ erial
+URL:https://kinovoice.com/coming-soon/my-v-strane-chudes-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=my-v-strane-chudes-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Мы в стране чудес»: 15–18 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

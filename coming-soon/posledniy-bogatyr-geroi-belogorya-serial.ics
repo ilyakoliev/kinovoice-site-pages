@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Последний богатырь. Герои Белогорья»
+X-WR-CALNAME:«Последний богатырь. Герои Белого
+ рья»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:posledniy-bogatyr-geroi-belogorya-serial-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Последний богатырь. Герои Белогорь
+ я»: 1–3 серии
+DESCRIPTION:Где смотреть: START\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/posledniy-bogatyr-geroi-belogorya-
+ serial/?utm_source=calendar&utm_medium=reminder&utm_campaign=posledniy-bog
+ atyr-geroi-belogorya-serial
+URL:https://kinovoice.com/coming-soon/posledniy-bogatyr-geroi-belogorya-ser
+ ial/?utm_source=calendar&utm_medium=reminder&utm_campaign=posledniy-bogaty
+ r-geroi-belogorya-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Последний богатырь. Герои Белого
+ рья»: 1–3 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

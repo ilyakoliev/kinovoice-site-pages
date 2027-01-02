@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Revenge of La Llorona”
+X-WR-CALNAME:“The Revenge of La Llorona”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mest-plachuschey-2027@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:“The Revenge of La Llorona” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/mest-pl
+ achuschey-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=mest-
+ plachuschey-2027
+URL:https://kinovoice.com/en/coming-soon/mest-plachuschey-2027/?utm_source=
+ calendar&utm_medium=reminder&utm_campaign=mest-plachuschey-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Revenge of La Llorona” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

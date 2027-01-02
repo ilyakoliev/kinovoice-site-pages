@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Bride”\, season 4
+X-WR-CALNAME:“The Bride”\, season 4
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nevesta-serial-sezon-4-81@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:“The Bride”\, season 4: episode 81
+DESCRIPTION:Where to watch: Kanal 7\nDates and details: https://kinovoice.c
+ om/en/coming-soon/nevesta-serial-sezon-4/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=nevesta-serial-sezon-4
+URL:https://kinovoice.com/en/coming-soon/nevesta-serial-sezon-4/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=nevesta-serial-sezon-4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Bride”\, season 4: episode 81
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

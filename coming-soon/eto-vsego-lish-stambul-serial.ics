@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Это всего лишь Стамбул»
+X-WR-CALNAME:«Это всего лишь Стамбул»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eto-vsego-lish-stambul-serial-27@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:«Это всего лишь Стамбул»: 27 серия
+DESCRIPTION:Где смотреть: atv\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/eto-vsego-lish-stambul-serial/?utm_s
+ ource=calendar&utm_medium=reminder&utm_campaign=eto-vsego-lish-stambul-ser
+ ial
+URL:https://kinovoice.com/coming-soon/eto-vsego-lish-stambul-serial/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=eto-vsego-lish-stambul-seri
+ al
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Это всего лишь Стамбул»: 27 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

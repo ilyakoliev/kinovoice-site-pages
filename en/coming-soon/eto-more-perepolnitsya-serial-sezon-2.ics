@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“This Sea Will Overflow”\, season 2
+X-WR-CALNAME:“This Sea Will Overflow”\, season 2
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eto-more-perepolnitsya-serial-sezon-2-14@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“This Sea Will Overflow”\, season 2: episode 14
+DESCRIPTION:Where to watch: TRT 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/eto-more-perepolnitsya-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=eto-more-perepolnitsya-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/eto-more-perepolnitsya-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=eto-more-perepol
+ nitsya-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“This Sea Will Overflow”\, season 2: episode 14
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eto-more-perepolnitsya-serial-sezon-2-15@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:“This Sea Will Overflow”\, season 2: episode 15
+DESCRIPTION:Where to watch: TRT 1\nDates and details: https://kinovoice.com
+ /en/coming-soon/eto-more-perepolnitsya-serial-sezon-2/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=eto-more-perepolnitsya-serial-sezon-2
+URL:https://kinovoice.com/en/coming-soon/eto-more-perepolnitsya-serial-sezo
+ n-2/?utm_source=calendar&utm_medium=reminder&utm_campaign=eto-more-perepol
+ nitsya-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“This Sea Will Overflow”\, season 2: episode 15
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

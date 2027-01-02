@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Nasty”
+X-WR-CALNAME:“Nasty”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nasty-2027@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:“Nasty” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/nasty-2
+ 027/?utm_source=calendar&utm_medium=reminder&utm_campaign=nasty-2027
+URL:https://kinovoice.com/en/coming-soon/nasty-2027/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=nasty-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Nasty” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

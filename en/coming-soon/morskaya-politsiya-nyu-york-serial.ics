@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“NCIS: New York”
+X-WR-CALNAME:“NCIS: New York”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:morskaya-politsiya-nyu-york-serial-9@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:“NCIS: New York”: episode 9
+DESCRIPTION:Where to watch: CBS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/morskaya-politsiya-nyu-york-serial/?utm_source=calendar&utm_
+ medium=reminder&utm_campaign=morskaya-politsiya-nyu-york-serial
+URL:https://kinovoice.com/en/coming-soon/morskaya-politsiya-nyu-york-serial
+ /?utm_source=calendar&utm_medium=reminder&utm_campaign=morskaya-politsiya-
+ nyu-york-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“NCIS: New York”: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

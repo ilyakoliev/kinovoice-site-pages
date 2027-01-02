@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Newlyweds”
+X-WR-CALNAME:“Newlyweds”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:molodozhyony-serial-7@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:“Newlyweds”: episode 7
+DESCRIPTION:Where to watch: NBC\nDates and details: https://kinovoice.com/e
+ n/coming-soon/molodozhyony-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=molodozhyony-serial
+URL:https://kinovoice.com/en/coming-soon/molodozhyony-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Newlyweds”: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:molodozhyony-serial-8@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:“Newlyweds”: episode 8
+DESCRIPTION:Where to watch: NBC\nDates and details: https://kinovoice.com/e
+ n/coming-soon/molodozhyony-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=molodozhyony-serial
+URL:https://kinovoice.com/en/coming-soon/molodozhyony-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Newlyweds”: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:molodozhyony-serial-9@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:“Newlyweds”: episode 9
+DESCRIPTION:Where to watch: NBC\nDates and details: https://kinovoice.com/e
+ n/coming-soon/molodozhyony-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=molodozhyony-serial
+URL:https://kinovoice.com/en/coming-soon/molodozhyony-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Newlyweds”: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:molodozhyony-serial-10@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:“Newlyweds”: episode 10
+DESCRIPTION:Where to watch: NBC\nDates and details: https://kinovoice.com/e
+ n/coming-soon/molodozhyony-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=molodozhyony-serial
+URL:https://kinovoice.com/en/coming-soon/molodozhyony-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Newlyweds”: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:molodozhyony-serial-11@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:“Newlyweds”: episode 11
+DESCRIPTION:Where to watch: NBC\nDates and details: https://kinovoice.com/e
+ n/coming-soon/molodozhyony-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=molodozhyony-serial
+URL:https://kinovoice.com/en/coming-soon/molodozhyony-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Newlyweds”: episode 11
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:molodozhyony-serial-12@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:“Newlyweds”: episode 12
+DESCRIPTION:Where to watch: NBC\nDates and details: https://kinovoice.com/e
+ n/coming-soon/molodozhyony-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=molodozhyony-serial
+URL:https://kinovoice.com/en/coming-soon/molodozhyony-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Newlyweds”: episode 12
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:molodozhyony-serial-13@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:“Newlyweds”: episode 13
+DESCRIPTION:Where to watch: NBC\nDates and details: https://kinovoice.com/e
+ n/coming-soon/molodozhyony-serial/?utm_source=calendar&utm_medium=reminder
+ &utm_campaign=molodozhyony-serial
+URL:https://kinovoice.com/en/coming-soon/molodozhyony-serial/?utm_source=ca
+ lendar&utm_medium=reminder&utm_campaign=molodozhyony-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Newlyweds”: episode 13
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

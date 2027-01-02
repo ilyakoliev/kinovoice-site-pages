@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Paradise Lost”
+X-WR-CALNAME:“Paradise Lost”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ischeznuvshiy-2027@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:“Paradise Lost” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/ischezn
+ uvshiy-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=ischeznu
+ vshiy-2027
+URL:https://kinovoice.com/en/coming-soon/ischeznuvshiy-2027/?utm_source=cal
+ endar&utm_medium=reminder&utm_campaign=ischeznuvshiy-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Paradise Lost” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

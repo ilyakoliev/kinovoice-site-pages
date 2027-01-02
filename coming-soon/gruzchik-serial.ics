@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Грузчик»
+X-WR-CALNAME:«Грузчик»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gruzchik-serial-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Грузчик»: 1 серия
+DESCRIPTION:Где смотреть: atv\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/gruzchik-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=gruzchik-serial
+URL:https://kinovoice.com/coming-soon/gruzchik-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=gruzchik-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Грузчик»: 1 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gruzchik-serial-2@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:«Грузчик»: 2 серия
+DESCRIPTION:Где смотреть: atv\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/gruzchik-serial/?utm_source=calendar
+ &utm_medium=reminder&utm_campaign=gruzchik-serial
+URL:https://kinovoice.com/coming-soon/gruzchik-serial/?utm_source=calendar&
+ utm_medium=reminder&utm_campaign=gruzchik-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Грузчик»: 2 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

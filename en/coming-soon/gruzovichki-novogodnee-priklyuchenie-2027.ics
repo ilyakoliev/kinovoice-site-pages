@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Little Trucks: A New Year's Adventure”
+X-WR-CALNAME:“Little Trucks: A New Year's Adventure”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gruzovichki-novogodnee-priklyuchenie-2027@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:“Little Trucks: A New Year's Adventure” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/gruzovi
+ chki-novogodnee-priklyuchenie-2027/?utm_source=calendar&utm_medium=reminde
+ r&utm_campaign=gruzovichki-novogodnee-priklyuchenie-2027
+URL:https://kinovoice.com/en/coming-soon/gruzovichki-novogodnee-priklyuchen
+ ie-2027/?utm_source=calendar&utm_medium=reminder&utm_campaign=gruzovichki-
+ novogodnee-priklyuchenie-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Little Trucks: A New Year's Adventure” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

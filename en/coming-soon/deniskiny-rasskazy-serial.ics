@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Denis’s Stories”
+X-WR-CALNAME:“Denis’s Stories”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:deniskiny-rasskazy-serial-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:“Denis’s Stories”: episodes 1–15
+DESCRIPTION:Where to watch: Okko\nDates and details: https://kinovoice.com/
+ en/coming-soon/deniskiny-rasskazy-serial/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=deniskiny-rasskazy-serial
+URL:https://kinovoice.com/en/coming-soon/deniskiny-rasskazy-serial/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=deniskiny-rasskazy-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Denis’s Stories”: episodes 1–15
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

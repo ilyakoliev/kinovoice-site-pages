@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“The Nutcracker”
+X-WR-CALNAME:“The Nutcracker”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:schelkunchik-2028@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:“The Nutcracker” — in cinemas
+DESCRIPTION:Dates and details: https://kinovoice.com/en/coming-soon/schelku
+ nchik-2028/?utm_source=calendar&utm_medium=reminder&utm_campaign=schelkunc
+ hik-2028
+URL:https://kinovoice.com/en/coming-soon/schelkunchik-2028/?utm_source=cale
+ ndar&utm_medium=reminder&utm_campaign=schelkunchik-2028
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“The Nutcracker” — in cinemas
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

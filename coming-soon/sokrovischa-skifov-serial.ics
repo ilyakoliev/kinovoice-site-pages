@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Сокровища скифов»
+X-WR-CALNAME:«Сокровища скифов»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sokrovischa-skifov-serial-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:«Сокровища скифов»: 1–8 серии
+DESCRIPTION:Где смотреть: СТС\nДаты и подробнос
+ ти: https://kinovoice.com/coming-soon/sokrovischa-skifov-serial/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=sokrovischa-skifov-serial
+URL:https://kinovoice.com/coming-soon/sokrovischa-skifov-serial/?utm_source
+ =calendar&utm_medium=reminder&utm_campaign=sokrovischa-skifov-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Сокровища скифов»: 1–8 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

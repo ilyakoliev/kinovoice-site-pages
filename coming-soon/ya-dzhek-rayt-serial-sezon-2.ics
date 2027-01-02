@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Я\, Джек Райт»\, 2 сезон
+X-WR-CALNAME:«Я\, Джек Райт»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ya-dzhek-rayt-serial-sezon-2-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:«Я\, Джек Райт»\, 2 сезон: 1–6 серии
+DESCRIPTION:Где смотреть: U&Alibi\nДаты и подробно
+ сти: https://kinovoice.com/coming-soon/ya-dzhek-rayt-serial-sezon-2/?ut
+ m_source=calendar&utm_medium=reminder&utm_campaign=ya-dzhek-rayt-serial-se
+ zon-2
+URL:https://kinovoice.com/coming-soon/ya-dzhek-rayt-serial-sezon-2/?utm_sou
+ rce=calendar&utm_medium=reminder&utm_campaign=ya-dzhek-rayt-serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Я\, Джек Райт»\, 2 сезон: 1–6 серии
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

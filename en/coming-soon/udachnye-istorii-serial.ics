@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Lucky Dacha Stories”
+X-WR-CALNAME:“Lucky Dacha Stories”
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:udachnye-istorii-serial@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:“Lucky Dacha Stories” — premiere
+DESCRIPTION:Where to watch: STS\nDates and details: https://kinovoice.com/e
+ n/coming-soon/udachnye-istorii-serial/?utm_source=calendar&utm_medium=remi
+ nder&utm_campaign=udachnye-istorii-serial
+URL:https://kinovoice.com/en/coming-soon/udachnye-istorii-serial/?utm_sourc
+ e=calendar&utm_medium=reminder&utm_campaign=udachnye-istorii-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Lucky Dacha Stories” — premiere
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

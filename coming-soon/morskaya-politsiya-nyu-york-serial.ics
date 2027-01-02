@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Морская полиция: Нью-Йорк»
+X-WR-CALNAME:«Морская полиция: Нью-Йорк»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:morskaya-politsiya-nyu-york-serial-9@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:«Морская полиция: Нью-Йорк»: 9 серия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/morskaya-politsiya-nyu-york-serial/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=morskaya-politsiya-ny
+ u-york-serial
+URL:https://kinovoice.com/coming-soon/morskaya-politsiya-nyu-york-serial/?u
+ tm_source=calendar&utm_medium=reminder&utm_campaign=morskaya-politsiya-nyu
+ -york-serial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Морская полиция: Нью-Йорк»: 9 сери
+ я
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

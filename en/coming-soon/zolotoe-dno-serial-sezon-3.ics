@@ -1,0 +1,172 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:“Family Fortune”\, season 3
+X-WR-CALNAME:“Family Fortune”\, season 3
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-1@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:“Family Fortune”\, season 3: episodes 1–2
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/zolotoe-dno-serial-sezon-3/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Fortune”\, season 3: episodes 1–2
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-3@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:“Family Fortune”\, season 3: episode 3
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/zolotoe-dno-serial-sezon-3/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Fortune”\, season 3: episode 3
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-4@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:“Family Fortune”\, season 3: episode 4
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/zolotoe-dno-serial-sezon-3/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Fortune”\, season 3: episode 4
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-5@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:“Family Fortune”\, season 3: episode 5
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/zolotoe-dno-serial-sezon-3/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Fortune”\, season 3: episode 5
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-6@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:“Family Fortune”\, season 3: episode 6
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/zolotoe-dno-serial-sezon-3/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Fortune”\, season 3: episode 6
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-7@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:“Family Fortune”\, season 3: episode 7
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/zolotoe-dno-serial-sezon-3/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Fortune”\, season 3: episode 7
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-8@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:“Family Fortune”\, season 3: episode 8
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/zolotoe-dno-serial-sezon-3/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Fortune”\, season 3: episode 8
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-9@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:“Family Fortune”\, season 3: episode 9
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/zolotoe-dno-serial-sezon-3/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Fortune”\, season 3: episode 9
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zolotoe-dno-serial-sezon-3-10@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:“Family Fortune”\, season 3: episode 10
+DESCRIPTION:Where to watch: NTV\nDates and details: https://kinovoice.com/e
+ n/coming-soon/zolotoe-dno-serial-sezon-3/?utm_source=calendar&utm_medium=r
+ eminder&utm_campaign=zolotoe-dno-serial-sezon-3
+URL:https://kinovoice.com/en/coming-soon/zolotoe-dno-serial-sezon-3/?utm_so
+ urce=calendar&utm_medium=reminder&utm_campaign=zolotoe-dno-serial-sezon-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:“Family Fortune”\, season 3: episode 10
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

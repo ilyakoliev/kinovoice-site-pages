@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Незнайка»
+X-WR-CALNAME:«Незнайка»
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:neznayka-2028@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:«Незнайка» — в кино
+DESCRIPTION:Даты и подробности: https://kinovoice.com/comin
+ g-soon/neznayka-2028/?utm_source=calendar&utm_medium=reminder&utm_campaign
+ =neznayka-2028
+URL:https://kinovoice.com/coming-soon/neznayka-2028/?utm_source=calendar&ut
+ m_medium=reminder&utm_campaign=neznayka-2028
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Незнайка» — в кино
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

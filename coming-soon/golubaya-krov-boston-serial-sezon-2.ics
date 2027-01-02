@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinovoice.com//Premieres//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:«Голубая кровь: Бостон»\, 2 сезон
+X-WR-CALNAME:«Голубая кровь: Бостон»\, 2 сезон
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:golubaya-krov-boston-serial-sezon-2-9@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:«Голубая кровь: Бостон»\, 2 сезон: 9 се
+ рия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/golubaya-krov-boston-serial-sezon-2/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=golubaya-krov-boston
+ -serial-sezon-2
+URL:https://kinovoice.com/coming-soon/golubaya-krov-boston-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=golubaya-krov-boston-
+ serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Голубая кровь: Бостон»\, 2 сезон: 9 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:golubaya-krov-boston-serial-sezon-2-10@kinovoice.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:«Голубая кровь: Бостон»\, 2 сезон: 10 се
+ рия
+DESCRIPTION:Где смотреть: CBS\nДаты и подробност
+ и: https://kinovoice.com/coming-soon/golubaya-krov-boston-serial-sezon-2/
+ ?utm_source=calendar&utm_medium=reminder&utm_campaign=golubaya-krov-boston
+ -serial-sezon-2
+URL:https://kinovoice.com/coming-soon/golubaya-krov-boston-serial-sezon-2/?
+ utm_source=calendar&utm_medium=reminder&utm_campaign=golubaya-krov-boston-
+ serial-sezon-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:«Голубая кровь: Бостон»\, 2 сезон: 10 
+ серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
